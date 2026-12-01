@@ -1,0 +1,29 @@
+{
+  "id": "template-004",
+  "name": "Fitness Coach",
+  "industryCategory": "美容健康",
+  "industry": ["健身教練", "肌力訓練", "健身房", "私人教練", "體態改造"],
+  "colors": ["深色底", "酸性螢光綠", "骨白字", "單側硬光黑白攝影"],
+  "backgroundMode": "dark",
+  "features": [
+    "左側固定垂直導覽軌（200px，含小 Logo、頁碼、社群與地址）",
+    "首屏教練人像單側硬光分割，右側疊巨型外框字",
+    "進度條式數據（減脂 -12.4kg / 肌量 +8.2% / 續練率 91%）",
+    "問題四宮格與 FIX 對照標籤",
+    "四步方法論交錯排版（圖左步右）",
+    "學員成果 Ledger 橫列（雙進度條 + 一句話）",
+    "12 項完整價目表（含含與不含對照）",
+    "成果牆篩選（減脂 / 增肌 / 銀髮 / 術後）",
+    "FAQ 單開 accordion（12 題，aria-expanded）",
+    "預約表單 chip 單選群組與日期最小值限制",
+    "表單假送出與成功提示",
+    "桌機與手機雙版首頁 hero"
+  ],
+  "layout": ["Split Trust", "左側導覽軌", "進度條數據", "Ledger 橫列", "巨型外框字頁尾"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

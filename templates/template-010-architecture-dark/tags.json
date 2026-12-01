@@ -1,0 +1,30 @@
+{
+  "id": "template-010",
+  "name": "Architecture Dark",
+  "industryCategory": "建築空間",
+  "industry": ["建築師事務所", "空間設計", "室內設計", "工程顧問", "都市設計"],
+  "colors": ["深色底", "混凝土灰", "冷白", "鏽紅點綴"],
+  "backgroundMode": "dark",
+  "features": [
+    "首屏即案例索引表（非大圖）",
+    "左側固定索引軌",
+    "案例即時篩選（類型）",
+    "24 案完整清單",
+    "圖像版作品牆",
+    "造價明細表",
+    "設計流程八階段",
+    "業主回饋評分表",
+    "FAQ accordion",
+    "委託詢問表單",
+    "版權頁式頁尾（Colophon）",
+    "ProfessionalService Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Case Study Index 案例索引型", "左側索引軌", "表格優先", "版權頁頁尾"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

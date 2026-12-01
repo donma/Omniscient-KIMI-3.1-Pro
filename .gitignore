@@ -1,0 +1,33 @@
+# 忽略：施工文件與所有 Python 工具腳本（使用者要求不納入版控）
+
+# 1. 施工文件
+全職設計視角_24_套輕量化ai施工文件.md
+
+# 2. 所有 Python 腳本（根目錄、data/ 皆排除）
+*.py
+*.pyc
+__pycache__/
+
+# 3. 編輯器 / 系統檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 4. 暫存與中間產物
+.tmp-sheets/
+.tmp-shots/
+*.tmp
+*.bak
+*.log
+
+# 5. Node（本專案不需要）
+node_modules/
+package-lock.json
+
+# 6. 驗收輸出（可由腳本重新產生）
+data/verify-report.txt
+data/verify-report.json
+data/verify-template-*.txt
+data/verify-template-*.json

@@ -1,0 +1,206 @@
+<!--META
+title: 訂米與導覽｜稻埕農場 Dao Cheng Farm・線上訂購與田間報名
+desc: 訂購稻埕農場的米與農產，或報名田間導覽。選品項、數量、配送方式，填寫收件資訊。含運費規則、付款方式與出貨時間。
+ogtitle: 訂米與導覽｜稻埕農場
+ogimg: https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600&q=80
+schema: <script type="application/ld+json">{"@context":"https://schema.org","@type":"OrderAction","name":"稻埕農場訂購","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-021-local-farm/booking.html"}}</script>
+-->
+
+<section class="phead">
+  <div class="shell">
+    <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>訂米與導覽</span></nav>
+    <span class="label">Order / Visit</span>
+    <h1 class="h-xl" style="margin-top:12px">訂米，或來田裡</h1>
+    <p class="phead__sub">
+      訂單成立後我們會回一封 Email 確認，附上匯款帳號。
+      收到匯款後三天內出貨（蔬菜與蛋除外，需配合採收日）。
+    </p>
+    <div class="phead__meta">
+      <div><b>Rice left</b><span>240 包</span></div>
+      <div><b>Ship</b><span>3 個工作日</span></div>
+      <div><b>Free</b><span>滿 NT$ 1,500</span></div>
+      <div><b>Tour</b><span>4 月 / 7 月</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <div class="split" style="align-items:start;gap:clamp(26px,4.4vw,64px)">
+
+      <div data-reveal>
+        <form data-fake data-order data-success="訂單已送出。我們會在一個工作日內寄確認信，附上匯款帳號與出貨日期。">
+          <fieldset>
+            <legend class="label" style="margin-bottom:12px">01 / 選米</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="420" value="white2">
+                <span class="opt__txt"><b>台梗九號白米 · 2kg</b><span>2025 年 7 月收割</span></span>
+                <span class="num">NT$ 420</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="980" value="white5">
+                <span class="opt__txt"><b>台梗九號白米 · 5kg</b><span>家庭號 · 免運</span></span>
+                <span class="num">NT$ 980</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="400" value="brown2">
+                <span class="opt__txt"><b>台南 16 號糙米 · 2kg</b><span>需冷藏</span></span>
+                <span class="num">NT$ 400</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="760" value="combo">
+                <span class="opt__txt"><b>白米 + 糙米組合</b><span>各 2kg · 省 60 元</span></span>
+                <span class="num">NT$ 760</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset style="margin-top:20px">
+            <legend class="label" style="margin-bottom:12px">02 / 加購（產季限定）</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="180" value="egg">
+                <span class="opt__txt"><b>放牧雞蛋 · 10 顆</b><span>每日撿 · 附撿蛋日期</span></span>
+                <span class="num">NT$ 180</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="680" value="veg">
+                <span class="opt__txt"><b>季節蔬菜箱</b><span>6 — 8 樣 · 8 — 10 月限定</span></span>
+                <span class="num">NT$ 680</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="160" value="cracker">
+                <span class="opt__txt"><b>米餅 · 120g</b><span>冬季限定 · 12 — 2 月</span></span>
+                <span class="num">NT$ 160</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row" style="margin-top:22px">
+            <div class="field">
+              <label for="b-name">姓名 <b>*</b></label>
+              <input id="b-name" name="name" type="text" placeholder="王小明" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 <b>*</b></label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-email">Email <b>*</b></label>
+            <input id="b-email" name="email" type="email" placeholder="you@example.com" required>
+            <small>確認信會寄到這裡，請填常用信箱。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-addr">收件地址 <b>*</b></label>
+            <input id="b-addr" name="addr" type="text" placeholder="台北市大安區泰順街 40 巷 12 號 3 樓" required>
+            <small>本島與離島皆可寄，離島運費另計。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-qty">每項數量</label>
+            <select id="b-qty" name="qty">
+              <option value="1">1 份</option>
+              <option value="2">2 份</option>
+              <option value="3">3 份</option>
+              <option value="5">5 份</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="b-note">備註</label>
+            <textarea id="b-note" name="note" rows="3" placeholder="例如：需要統編、指定到貨日、米要碾脆一點、雞蛋請多包一層。"></textarea>
+          </div>
+
+          <div style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;display:flex;justify-content:space-between;align-items:baseline">
+            <span class="label" style="margin:0">小計 · <span data-count>0</span> 項</span>
+            <span class="num" style="font-size:1.7rem">NT$ <span data-total>0</span></span>
+          </div>
+
+          <p class="form-note" style="margin-top:10px">
+            運費另計：本島 80 元，滿 1,500 元免運。確認信會列出含運總額。
+          </p>
+
+          <button class="btn btn--fill btn--lg btn--block" type="submit" style="margin-top:8px">送出訂單</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:18px">
+        <div id="tour">
+          <span class="label">02 / Farm tour</span>
+          <h2 class="h-md" style="margin:10px 0 10px">田間導覽</h2>
+          <p class="muted" style="font-size:13.5px">
+            每年兩次，插秧（4 月）與收割（7 月），每次 30 人。
+            這不是體驗活動，是真的幫忙。會給你工作手套與割稻刀。
+          </p>
+          <table class="tbl" style="margin-top:12px">
+            <thead><tr><th scope="col">場次</th><th class="n" scope="col">名額</th><th class="n" scope="col">費用</th></tr></thead>
+            <tbody>
+              <tr><td>4 月 · 插秧</td><td class="n">剩 8 位</td><td class="n">免費</td></tr>
+              <tr><td>7 月 · 收割</td><td class="n">剩 14 位</td><td class="n">免費</td></tr>
+            </tbody>
+          </table>
+          <p class="tiny" style="margin-top:10px">
+            報名請在備註欄寫「導覽 + 場次 + 人數」。我們會另外回信確認。
+          </p>
+        </div>
+
+        <div class="crate">
+          <span class="label">Payment</span>
+          <h3 class="h-sm" style="margin:10px 0 8px">付款方式</h3>
+          <p class="muted" style="font-size:13px">
+            匯款（確認信附帳號）。收到匯款後三個工作日內出貨。
+            蔬菜與雞蛋配合採收日，可能會晚幾天。
+            我們沒有信用卡、沒有貨到付款、沒有超商取貨。
+          </p>
+        </div>
+
+        <div class="crate" style="background:var(--wheat-pale)">
+          <span class="label">Rice now</span>
+          <p class="muted" style="font-size:13px;margin-top:8px">
+            2025 年 7 月收割的米，現在還有 240 包（2kg 計）。
+            賣完就要等 2026 年 8 月。
+          </p>
+          <a class="link" href="services.html" style="margin-top:12px">看全部品項</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper2 sec--line">
+  <div class="shell">
+    <div class="chap">
+      <div class="chap__txt">
+        <span class="label">03 / After you order</span>
+        <h2 class="h-lg">送出之後</h2>
+      </div>
+    </div>
+    <div class="grid g-3">
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>01 · 一個工作日內收到確認信</dt>
+          <dd>信裡有匯款帳號、總金額（含運）與預計出貨日。如果品項已售完，我們會直接告訴你。</dd>
+        </div>
+      </div>
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>02 · 匯款後回信</dt>
+          <dd>回信告知帳號後五碼即可。我們對到帳就安排出貨，不會另外通知。</dd>
+        </div>
+      </div>
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>03 · 收到米</dt>
+          <dd>米袋上有手寫標籤，寫著田區與碾米日期。開封後請放密封罐或冷藏。</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

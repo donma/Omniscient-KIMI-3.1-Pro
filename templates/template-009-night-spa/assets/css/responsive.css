@@ -1,0 +1,126 @@
+/* ==========================================================================
+   T009 · 苔夜 SPA — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   僅放斷點覆寫。
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{--pad:clamp(20px,4.4vw,68px);--edge:clamp(16px,2.4vw,30px)}
+  .scene-rail{display:none}
+  .menu-overlay__in{grid-template-columns:minmax(0,1fr) minmax(0,.6fr)}
+  .screen__in{padding-left:var(--pad);padding-right:var(--pad)}
+  .trio{gap:16px}
+  .treat__row{grid-template-columns:minmax(0,1.4fr) minmax(0,1.9fr) 92px 88px}
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  .menu-overlay__in{grid-template-columns:1fr;gap:26px;align-items:start;padding-top:clamp(70px,12vh,110px)}
+  .menu-aside{display:none}
+  .menu-overlay nav a{font-size:clamp(1.3rem,3.6vw,1.8rem)}
+  .scene-split{grid-template-columns:1fr;gap:clamp(24px,4vw,38px)}
+  .scene-split__media{aspect-ratio:16/11;max-height:44svh}
+  .scene-split--rev .scene-split__media{order:0}
+  .scene-split__body p{max-width:none}
+  .split{grid-template-columns:1fr;gap:26px}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .rate-band{grid-template-columns:repeat(2,1fr)}
+  .rate-band div:nth-child(2){border-right:0}
+  .rate-band div:nth-child(1),.rate-band div:nth-child(2){border-bottom:1px solid var(--line-2)}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .info-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .screen{min-height:94svh}
+}
+
+/* ---------- 900 ---------- */
+@media (max-width:900px){
+  .corner-list{display:none}
+  .corner--bl{display:none}
+  .scene__no{display:none}
+  .trio{grid-template-columns:1fr;gap:0;max-width:520px}
+  .trio__item{padding:18px 0;border-top:1px solid var(--line-2)}
+  .trio__item:first-child{border-top:1px solid var(--line-3)}
+  .g-2,.g-3{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .gal--tall figure:nth-child(3n+1) img{aspect-ratio:1/1}
+  .treat__row{grid-template-columns:1fr auto;gap:6px 14px;align-items:start}
+  .treat__row h3{grid-column:1}
+  .treat p{grid-column:1/-1;margin-top:6px}
+  .treat__time{grid-column:1;text-align:left;font-size:9.5px;margin-top:8px}
+  .treat__price{grid-column:2;grid-row:1;text-align:right;font-size:11px}
+  .form__row{grid-template-columns:1fr}
+  .faq__a p{padding-left:34px}
+  .phero{min-height:min(64svh,560px);padding-top:clamp(100px,15vh,150px)}
+  .article p{font-size:15px;line-height:2.1}
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  body{font-size:15px;line-height:1.9}
+  :root{--sec-y:clamp(46px,9vw,68px);--pad:clamp(18px,5.4vw,38px);--edge:14px}
+  .h-hero{font-size:clamp(2rem,9vw,2.8rem);letter-spacing:.12em}
+  .h-xl{font-size:clamp(1.62rem,6.6vw,2.2rem);letter-spacing:.1em}
+  .h-lg{font-size:clamp(1.35rem,5.4vw,1.7rem)}
+  .line-1{font-size:clamp(1.35rem,6.4vw,1.95rem);letter-spacing:.16em}
+  .line-2{font-size:13.5px;letter-spacing:.1em}
+  .brand__cn{font-size:12px;letter-spacing:.3em}
+  .brand__en{font-size:7.5px;letter-spacing:.24em}
+  .brand__mark{width:30px;height:30px}
+  .menu-btn{padding:9px 13px;min-height:42px}
+  .menu-btn span{font-size:8.5px;letter-spacing:.2em}
+  .hours{display:none}
+  .corner--br{display:none}
+  .btn{width:100%;min-height:50px;padding:0 24px;font-size:9.5px;letter-spacing:.22em}
+  .screen__in{padding-top:clamp(92px,14vh,120px);padding-bottom:clamp(84px,12vh,110px)}
+  .screen{min-height:92svh}
+  .scene-split__media{aspect-ratio:4/3}
+  .slots{grid-template-columns:1fr 1fr}
+  .info-grid{grid-template-columns:1fr}
+  .gal{gap:6px}
+  .rate-band{gap:0}
+  .rate-band b{font-size:1.5rem}
+  .head-c,.head-l{margin-bottom:30px}
+  .menu-overlay nav a{font-size:1.24rem;letter-spacing:.14em;padding:12px 0}
+  .faq__q{font-size:14.5px;letter-spacing:.06em;grid-template-columns:26px 1fr 18px;gap:10px}
+  .faq__a p{padding:0 0 22px 36px;font-size:13.5px}
+  .byline{grid-template-columns:52px 1fr;gap:14px}
+  .byline img{width:52px;height:52px}
+  .article p{font-size:14.8px}
+  .article blockquote{font-size:1.04rem;padding-left:18px}
+  .phero h1{margin:14px 0 16px}
+  .phero__meta{gap:16px 26px}
+  .map{aspect-ratio:4/3}
+  .site-footer{padding-top:56px}
+  .f-links{gap:12px 20px}
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{--pad:16px;--edge:12px;--sec-y:clamp(40px,10vw,58px)}
+  .h-hero{font-size:1.86rem;letter-spacing:.1em;line-height:1.24}
+  .h-xl{font-size:1.48rem}
+  .line-1{font-size:1.28rem;letter-spacing:.12em}
+  .label{font-size:8.5px;letter-spacing:.24em}
+  .brand__cn{font-size:11px;letter-spacing:.24em}
+  .brand__txt{gap:1px}
+  .menu-btn span{display:none}
+  .menu-btn{padding:10px 12px}
+  .scene-split__meta{gap:16px}
+  .scene-split__meta b{font-size:1.24rem}
+  .screen__no{display:none}
+  .scroll-hint b{display:none}
+  .gal{grid-template-columns:1fr 1fr}
+  .gal__cap{opacity:1;transform:none;font-size:7.5px;padding:12px 10px 9px}
+  .slots{grid-template-columns:1fr}
+  .card{padding:20px 18px}
+  .treat h3{font-size:.98rem}
+  .site-footer{padding:44px 0 26px}
+  .f-mark{font-size:1.35rem;letter-spacing:.26em}
+  .f-en{font-size:7.5px;letter-spacing:.3em}
+  .f-meta{font-size:8px;letter-spacing:.1em}
+  .article p{font-size:14.5px;line-height:2}
+  .faq__q{grid-template-columns:22px 1fr 16px}
+  .trio__item p{font-size:12.5px}
+}

@@ -1,0 +1,260 @@
+/* ==========================================================================
+   T007 Jazz Club — Responsive
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- ≤1240: tighten rail + grids ---------- */
+@media (max-width: 1240px){
+  :root{ --rail:74px; --pad:clamp(20px,4vw,60px); }
+  .foot__grid{ grid-template-columns:1.3fr .8fr .9fr 1fr; gap:24px; }
+  .lineup{ grid-template-columns:repeat(4,1fr); }
+  .wall .poster:nth-child(4),
+  .wall .poster:nth-child(5),
+  .wall .poster:nth-child(6),
+  .wall .poster:nth-child(7){ grid-column:span 3; }
+  .prog{ grid-template-columns:repeat(3,1fr); }
+  .rev-grid{ grid-template-columns:repeat(2,1fr); }
+  .step{ grid-template-columns:80px minmax(0,1fr) minmax(0,.55fr); }
+}
+
+/* ---------- ≤1080: two-column fallback ---------- */
+@media (max-width: 1080px){
+  .hero{ min-height:clamp(640px,88svh,900px); }
+  .hero__bottom{ grid-template-columns:1fr; gap:26px; }
+  .hero__desc{ max-width:none; }
+  .play{ bottom:clamp(330px,44vh,420px); width:96px; height:96px; }
+  .hero__ticket{ max-width:520px; }
+
+  .story{ grid-template-columns:1fr; gap:clamp(26px,4vw,44px); }
+  .story__media{ max-width:480px; }
+  .setlist{ grid-template-columns:1fr; gap:32px; }
+  .setlist__aside{ position:static; display:grid; grid-template-columns:200px 1fr; gap:22px; align-items:end; }
+  .setlist__aside img{ aspect-ratio:1/1; }
+  .setlist__aside figcaption{ margin-top:0; }
+
+  .wall{ grid-template-columns:repeat(6,1fr); }
+  .wall .poster:nth-child(1),
+  .wall .poster:nth-child(2),
+  .wall .poster:nth-child(3){ grid-column:span 3; margin-top:0; }
+  .wall .poster:nth-child(4),
+  .wall .poster:nth-child(5),
+  .wall .poster:nth-child(6),
+  .wall .poster:nth-child(7){ grid-column:span 3; margin-top:0; }
+
+  .lineup{ grid-template-columns:repeat(2,1fr); gap:24px; }
+  .tiers{ grid-template-columns:1fr; }
+  .tier{ display:grid; grid-template-columns:1fr 1fr; gap:0 28px; align-items:start; }
+  .tier__head{ grid-column:1; }
+  .tier ul{ grid-column:2; grid-row:1 / span 3; margin:0; }
+  .tier .btn{ grid-column:1; margin-top:16px; }
+  .tier__price{ margin-bottom:0; }
+
+  .cta-band__inner{ grid-template-columns:1fr; gap:32px; }
+  .cols--sidebar{ grid-template-columns:1fr; }
+  .cols--media{ grid-template-columns:1fr; gap:28px; }
+  .cols--3{ grid-template-columns:repeat(2,1fr); }
+  .facts{ grid-template-columns:repeat(2,1fr); }
+  .facts > div:nth-child(2){ border-right:0; }
+  .facts > div:nth-child(1),
+  .facts > div:nth-child(2){ border-bottom:1px solid var(--line-soft); }
+  .prog{ grid-template-columns:repeat(2,1fr); }
+  .feature-post{ grid-template-columns:1fr; }
+  .feature-post__media{ aspect-ratio:16/9; }
+  .foot__grid{ grid-template-columns:repeat(2,1fr); gap:28px; }
+  .foot__brand{ grid-column:1 / -1; }
+  .foot__brand p{ max-width:none; }
+  .gal .g-3{ grid-column:span 4; }
+  .gal .g-8{ grid-column:span 12; }
+  .score{ grid-template-columns:1fr; gap:22px; }
+}
+
+/* ---------- ≤900: mobile — kill rail, show burger ---------- */
+@media (max-width: 900px){
+  :root{ --rail:0px; }
+  .rail{ display:none; }
+  .burger{ display:flex; }
+  .brandbar{
+    padding-top:14px; padding-bottom:14px;
+    padding-right:74px;
+  }
+  .brandbar.is-scrolled{
+    background:rgba(19,17,16,.94);
+    -webkit-backdrop-filter:blur(12px);
+    backdrop-filter:blur(12px);
+    border-bottom-color:var(--line-soft);
+  }
+  .brandbar__name{ font-size:16px; letter-spacing:.18em; }
+  .brandbar__sub{ font-size:7px; letter-spacing:.2em; }
+
+  .hero{ padding-right:0; min-height:auto; padding-top:0; }
+  .hero__inner{ padding-top:132px; padding-bottom:34px; }
+  .hero h1{ font-size:clamp(46px,13vw,88px); }
+  .hero h1 .script{ font-size:clamp(18px,5vw,30px); }
+  .hero__sub .poster-type{ font-size:14px; letter-spacing:.3em; }
+  .hero__sub i{ display:none; }
+  .play{
+    position:static;
+    width:88px; height:88px;
+    margin-bottom:26px;
+  }
+  .play span{ bottom:-30px; }
+  .hero__scroll{ display:none; }
+
+  .page-head{ padding-right:0; padding-top:124px; }
+  .site-footer{ padding-right:0; }
+  .ticketbar{ right:0; }
+  .to-top{ right:16px; bottom:70px; }
+
+  .drawer{ padding:72px 20px 26px; }
+  .drawer nav a{ font-size:19px; padding:11px 0; }
+  .drawer__head{ padding-bottom:12px; margin-bottom:14px; }
+
+  .play-wrap{ display:flex; }
+  .hero__topline{ margin-bottom:24px; }
+  .hero__bottom{ margin-top:26px; padding-top:22px; }
+}
+
+/* ---------- ≤760: single column ---------- */
+@media (max-width: 760px){
+  :root{ --pad:20px; }
+  body{ font-size:15px; }
+  .section{ padding-block:clamp(52px,11vw,74px); }
+  .section--tight{ padding-block:clamp(42px,8vw,58px); }
+
+  .head__row{ flex-direction:column; align-items:flex-start; gap:10px; }
+  .head__side{ order:-1; }
+  .head__row h2 em{ margin-top:8px; }
+  .head__note{ font-size:13px; }
+
+  .hero__topline span:nth-child(n+3){ display:none; }
+  .hero h1{ font-size:clamp(40px,12.4vw,66px); letter-spacing:.02em; }
+  .hero__actions .btn{ flex:1 1 auto; }
+  .hero__ticket{ padding:16px 16px 14px; }
+  .hero__ticket dl > div{ gap:12px; }
+  .hero__ticket dd{ font-size:12.5px; }
+
+  .story__facts{ grid-template-columns:1fr; border-top:0; }
+  .story__facts > div{
+    border-right:0; border-top:1px solid var(--line-soft);
+    padding:14px 0 0;
+    display:flex; align-items:baseline; gap:14px;
+  }
+  .story__facts b{ font-size:26px; }
+  .story__facts span{ margin-top:0; }
+
+  .wall{ grid-template-columns:1fr; gap:20px; }
+  .wall .poster:nth-child(n){ grid-column:span 1; margin-top:0; }
+  .poster:hover{ transform:translateY(-4px) rotate(0); }
+
+  .setlist__aside{ grid-template-columns:1fr; gap:14px; }
+  .setlist__aside img{ aspect-ratio:16/10; }
+  .track{ grid-template-columns:32px minmax(0,1fr); gap:5px 12px; padding:16px 0; }
+  .track__meta{ grid-column:2; text-align:left; }
+  .track__desc{ display:none; }
+
+  .lineup{ grid-template-columns:repeat(2,1fr); gap:18px; }
+  .musician__name{ font-size:15px; }
+  .musician__desc{ font-size:11.5px; }
+
+  .tier{ display:block; }
+  .tier ul{ margin:18px 0 22px; }
+  .tier__price{ margin-bottom:0; }
+
+  .rev-grid{ grid-template-columns:1fr; }
+  .prog{ grid-template-columns:1fr; }
+  .cols--3,.cols--2{ grid-template-columns:1fr; }
+  .row2,.row3{ grid-template-columns:1fr; }
+  .facts{ grid-template-columns:1fr 1fr; }
+
+  .gal{ grid-template-columns:1fr 1fr; gap:10px; }
+  .gal figure{ grid-column:span 1 !important; aspect-ratio:1/1 !important; }
+  .gal .g-12{ grid-column:span 2 !important; aspect-ratio:16/9 !important; }
+  .gal figcaption{ font-size:7.5px; padding:10px 11px; }
+
+  .step{ grid-template-columns:52px minmax(0,1fr); gap:6px 16px; }
+  .step__meta{ grid-column:2; text-align:left; }
+  .step__no{ font-size:30px; }
+  .step h3{ font-size:16px; }
+
+  .post-row{
+    grid-template-columns:92px minmax(0,1fr);
+    grid-template-areas:"img body" "img side";
+    gap:10px 14px; padding:16px 0;
+  }
+  .post-row__img{ grid-area:img; aspect-ratio:1/1; align-self:start; }
+  .post-row__body{ grid-area:body; }
+  .post-row__side{ grid-area:side; text-align:left; }
+  .post-row p{ display:none; }
+  .post-row h3{ font-size:15px; }
+
+  .faq__q{ font-size:15px; gap:12px; padding:18px 0; }
+  .faq__q i{ width:20px; }
+  .faq__a p{ padding-left:32px; font-size:13px; }
+
+  .article > p,.article li{ font-size:14.5px; line-height:2.02; }
+  .article blockquote{ padding-left:16px; font-size:17px; }
+
+  .contact-list > div{ grid-template-columns:1fr; gap:4px; padding:13px 0; }
+  .contact-list dt{ padding-top:0; }
+
+  .foot__grid{ grid-template-columns:1fr 1fr; gap:24px 20px; }
+  .foot__stack{ height:auto; gap:0; }
+  .foot__stack figure{ width:31%; padding:7px 8px 10px; }
+  .foot__stack figcaption{ font-size:9px; }
+  .foot__stack figcaption small{ font-size:6px; }
+  .foot__word{ font-size:clamp(38px,14vw,84px); }
+  .foot__bottom{ flex-direction:column; gap:8px; font-size:8.5px; }
+
+  .score{ padding:20px 18px; }
+  .bar{ grid-template-columns:74px 1fr 30px; }
+
+  .ticketbar{ padding:9px 16px; gap:10px; }
+  .ticketbar__txt b{ font-size:12px; }
+  .ticketbar__label{ gap:9px; }
+  .ticketbar__cta{ padding:10px 16px; font-size:9px; min-height:40px; }
+
+  .form-card{ padding:20px 18px; }
+  .divider{ margin-block:28px; }
+  .marquee__track span{ font-size:12px; padding-inline:18px; gap:18px; }
+}
+
+/* ---------- ≤420 ---------- */
+@media (max-width: 420px){
+  .brandbar__sub{ display:none; }
+  .hero h1{ font-size:clamp(36px,12.6vw,50px); }
+  .hero h1 .script{ font-size:16px; }
+  .lineup{ grid-template-columns:1fr; }
+  .facts{ grid-template-columns:1fr; }
+  .facts > div{ border-right:0; }
+  .facts > div + div{ border-top:1px solid var(--line-soft); }
+  .foot__grid{ grid-template-columns:1fr; }
+  .foot__stack figure{ width:34%; }
+  .gal{ grid-template-columns:1fr; }
+  .gal figure{ aspect-ratio:4/3 !important; }
+  .gal .g-12{ grid-column:span 1 !important; }
+  .chips label{ font-size:11px; padding:8px 11px; }
+  .btn{ padding:13px 20px; font-size:9.5px; letter-spacing:.18em; }
+  .poster__name{ font-size:19px; }
+  .rev__text{ font-size:14px; }
+  .ticketbar__txt span{ display:none; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  [data-reveal]{ opacity:1; transform:none; }
+  .hero__media img{ animation:none; }
+  .marquee__track{ animation:none; }
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .brandbar,.rail,.burger,.drawer,.ticketbar,.to-top,.marquee,.site-footer,.play{ display:none !important; }
+  body{ background:#fff; color:#111; }
+  .hero{ min-height:auto; padding-top:20px; }
+}

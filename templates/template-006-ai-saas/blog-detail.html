@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我們如何讓 AI 承認「我不知道」｜HALO AI 可回溯檢索的設計取捨</title>
+<meta name="description" content="企業導入 AI 最常失敗的地方不是模型不夠強，是它太會編。這篇說明 HALO AI 如何用檢索門檻、信心分數與出處強制三層機制，把不可回答的問題變成明確的「查不到」。">
+<link rel="canonical" href="https://example.com/templates/template-006-ai-saas/blog-detail.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="我們如何讓 AI 承認「我不知道」">
+<meta property="og:description" content="檢索門檻、信心分數與出處強制：把不可回答的問題變成明確的查不到。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-006-ai-saas/blog-detail.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"我們如何讓 AI 承認「我不知道」：可回溯檢索的設計取捨",
+  "description":"HALO AI 用檢索門檻、信心分數與出處強制三層機制，把不可回答的問題變成明確的查不到。",
+  "image":"https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1600&q=80",
+  "datePublished":"2026-02-18",
+  "dateModified":"2026-02-18",
+  "author":{"@type":"Person","name":"黃思婷","jobTitle":"Co-founder / CTO","url":"https://example.com/templates/template-006-ai-saas/about.html"},
+  "publisher":{"@type":"Organization","name":"HALO AI","logo":{"@type":"ImageObject","url":"https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80"}},
+  "mainEntityOfPage":"https://example.com/templates/template-006-ai-saas/blog-detail.html",
+  "wordCount":2100,
+  "inLanguage":"zh-Hant"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="pill">
+    <a class="brand" href="index.html" aria-label="HALO AI 首頁">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+      <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+    </a>
+    <nav class="pill__links" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html">產品功能</a>
+      <a href="process.html">解決方案</a>
+      <a href="portfolio.html">客戶案例</a>
+      <a href="services.html#pricing">定價方案</a>
+      <a href="blog.html" class="is-active">技術文件</a>
+      <a href="booking.html">免費試用</a>
+    </nav>
+    <a class="pill__cta" href="booking.html">預約 Demo</a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Menu · HALO AI 團隊智慧工作台</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>關於 HALO</a>
+    <a href="services.html"><small>03</small>產品功能</a>
+    <a href="service-detail.html"><small>04</small>會議摘要</a>
+    <a href="process.html"><small>05</small>解決方案</a>
+    <a href="portfolio.html"><small>06</small>客戶案例</a>
+    <a href="reviews.html"><small>07</small>客戶評價</a>
+    <a href="services.html#pricing"><small>08</small>定價方案</a>
+    <a href="booking.html"><small>09</small>預約 Demo</a>
+    <a href="faq.html"><small>10</small>常見問題</a>
+    <a href="blog.html"><small>11</small>技術文件</a>
+    <a href="contact.html"><small>12</small>聯絡我們</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+    <a href="tel:+886277001688">02 7700 1688</a>
+    <span>台北市信義區松高路 1 號 12 樓</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <article>
+    <section class="page-head">
+      <div class="shell page-head__inner">
+        <div>
+          <nav class="crumbs" aria-label="麵包屑">
+            <a href="index.html">首頁</a><i>/</i><a href="blog.html">技術文件</a><i>/</i><span>治理</span>
+          </nav>
+          <div class="post-meta" style="margin-top:18px">
+            <span>治理</span><i></i><span>2026.02.18</span><i></i><span>14 分鐘閱讀</span><i></i><span>黃思婷</span>
+          </div>
+          <h1 style="margin-top:16px">我們如何讓 AI 承認<br>「我不知道」。</h1>
+          <p class="lede" style="margin-top:16px">
+            這是我們在 2024 年做過最不討喜、但也最重要的產品決定。
+            它讓 HALO 的「回答率」下降了 18%，卻讓導入三個月後的留存率上升了 31%。
+          </p>
+        </div>
+        <div class="page-head__side">
+          <dl>
+            <div><dt>Author</dt><dd>黃思婷 · CTO</dd></div>
+            <div><dt>Published</dt><dd>2026.02.18</dd></div>
+            <div><dt>Length</dt><dd>約 2,100 字</dd></div>
+            <div><dt>Topics</dt><dd>檢索 · 幻覺 · 治理</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="shell">
+        <figure class="article" style="margin:0 auto">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1600&q=80"
+               alt="程式碼編輯器畫面，顯示帶有語法高亮的檢索邏輯實作" loading="lazy"
+               style="width:100%;border-radius:16px;border:1px solid var(--line)">
+          <figcaption style="font-family:var(--ff-mono);font-size:11.5px;color:var(--muted);margin-top:12px;letter-spacing:.04em">
+            圖說：HALO 檢索層的核心判斷邏輯，2026 Q1 版本。所有低於門檻的候選段落都會被丟棄，而不是交給生成模型「湊答案」。
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tight" style="padding-top:0">
+      <div class="shell">
+        <div class="article">
+
+          <p>
+            2023 年底，我們收到一封客訴信。內容大致是：HALO 回答了一個關於退款政策的問題，
+            講得有條有理、條列清楚、還附上編號——但那個政策在 2022 年就已經改掉了。
+            客戶拿著這個答案去跟消費者溝通，結果當然是錯的。
+          </p>
+          <p>
+            那封信最後一句話我到現在還記得：「你們的 AI 不是不聰明，是太有自信。」
+          </p>
+          <p>
+            這件事之後，我們把整個檢索層打掉重做。不是為了讓它更聰明，而是為了讓它在不知道的時候，
+            願意說不知道。這篇想講的就是我們怎麼做、付出什麼代價、以及後來發現的代價比想像中值得。
+          </p>
+
+          <blockquote>
+            一個會說「查不到」的系統，在企業裡的可信度，遠高於一個什麼都答得出來的系統。
+          </blockquote>
+
+          <h2>問題不在模型，在我們給它的指令</h2>
+
+          <p>
+            最直覺的做法是：找到相關段落 → 丟給生成模型 → 產生答案。這是 99% 的 RAG（檢索增強生成）
+            系統在做的事。問題是，這個流程假設「一定找得到相關段落」。當你問一個資料庫裡根本沒有的問題時，
+            向量搜尋仍然會回傳前 K 個最相似的段落——即使它們的相似度只有 0.31。
+          </p>
+          <p>
+            生成模型收到這些段落，會用它的語言能力把不相關的內容「縫」成一個看起來合理的答案。
+            這個過程有一個很貼切的名字：<strong>合理化的幻覺</strong>。它不是隨機亂講，它是太努力地想幫你。
+          </p>
+          <p>
+            所以我們的第一個決定很簡單也很痛苦：<strong>設定檢索門檻，低於門檻就直接回「查不到」</strong>。
+            我們試了 0.68、0.72、0.78 幾個值，最後定在 0.72。這個數字不是調出來的，是從 1,400 筆
+            人工標註的問答對裡算出來的——在 0.72 以下，模型答錯的機率是答對的 3.2 倍。
+          </p>
+
+          <figure>
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1400&q=80"
+                 alt="螢幕上密集排列的數位矩陣圖案，象徵向量空間中的資料分佈" loading="lazy">
+            <figcaption>圖說：向量空間裡，「相關」與「不相關」的邊界並不是一條線，而是一片模糊地帶。門檻的作用是拒絕走進那片地帶。</figcaption>
+          </figure>
+
+          <h2>三層機制：門檻、信心分數、出處強制</h2>
+
+          <p>
+            只有門檻不夠。門檻只能過濾「完全不相關」，但對於「有點相關但不足以回答」的情況，它無能為力。
+            所以我們加了第二層：<strong>信心分數</strong>。
+          </p>
+          <p>
+            信心分數不是模型自己說的「我很有信心」（那通常不準）。我們的算法是：
+            取回的前 5 個段落，計算它們彼此之間的一致性。如果 5 個段落講的是同一件事，信心高；
+            如果 5 個段落各說各話，信心低。這個方法的缺點是計算成本較高，優點是它抓得到
+            「文件之間互相矛盾」這種最容易產生錯誤答案的情況。
+          </p>
+          <ul>
+            <li><strong>信心 &gt; 0.85</strong>：直接回答，附上主要出處。</li>
+            <li><strong>0.72 – 0.85</strong>：回答，但標註「此答案基於 N 份文件，其中 M 份可能存在版本差異」。</li>
+            <li><strong>&lt; 0.72</strong>：不回答。改為列出「最接近的 3 份文件」，讓使用者自己判斷。</li>
+          </ul>
+          <p>
+            第三層是最簡單也最有效的：<strong>出處強制</strong>。我們的生成模型被限制只能使用檢索到的段落內容，
+            每一句陳述都必須對應到一個段落 ID。如果模型想說的話找不到對應段落，它就不能說。
+            這在工程上很麻煩（要處理指代、改寫、跨段落整合），但它是唯一能真正阻止幻覺的方法。
+          </p>
+
+          <h2>代價：回答率下降 18%，客訴下降 74%</h2>
+
+          <p>
+            上線第一週，我們的內部儀表板出現一個很嚇人的數字：回答率從 91% 掉到 73%。
+            也就是說，每四個問題就有一個得到「查不到」。
+          </p>
+          <p>
+            業務部門第一個反應是：「這樣客戶會覺得很難用。」我們也擔心。所以我們做了一件事：
+            把那些「查不到」的問題全部記錄下來，人工分類。
+          </p>
+          <p>
+            結果很有趣。在 2,180 個「查不到」的問題裡：
+          </p>
+          <ul>
+            <li><strong>41%</strong> 是文件裡真的沒有答案（例如「明年會不會調薪」）。這些問題原本會被幻覺硬答。</li>
+            <li><strong>33%</strong> 是文件有答案，但分散在三個以上的來源，檢索沒有串起來。這是我們的技術問題，後來靠改進切塊策略解決了大部分。</li>
+            <li><strong>19%</strong> 是問法太模糊（例如「那個流程」），人類也聽不懂。</li>
+            <li><strong>7%</strong> 是文件本身有錯或過期。</li>
+          </ul>
+          <p>
+            換句話說，那 18% 的「回答率下降」裡，有將近一半本來就不該被回答。
+            三個月後，客服相關的客訴下降了 74%，而導入滿三個月的團隊留存率上升了 31%。
+          </p>
+
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1400&q=80"
+                 alt="筆電螢幕上的數據折線圖與分析儀表板" loading="lazy">
+            <figcaption>圖說：2024 Q4 到 2025 Q2 的內部指標。藍線是回答率，橘線是客訴率。兩者在 2025 年 1 月交叉。</figcaption>
+          </figure>
+
+          <h2>我們還沒解決的兩個問題</h2>
+
+          <p>
+            第一個是<strong>跨文件推理</strong>。如果答案需要結合 A 文件的政策與 B 文件的例外條款，
+            我們的檢索常常只抓到其中一份。信心分數在這種情況下會偏低，所以它會說「查不到」——
+            至少不會答錯，但使用體驗不好。這是 2026 年最主要的技術債。
+          </p>
+          <p>
+            第二個是<strong>時間敏感的問題</strong>。「現在的政策是什麼」這種問題，檢索會同時抓到新舊版本。
+            我們加了時間衰減權重，但對於「舊版仍然適用於某些客戶」的情況，它還是會混淆。
+            目前的解法是在文件的 metadata 裡標記適用範圍，但這需要客戶配合維護，實務上很難做到。
+          </p>
+
+          <blockquote>
+            我們不覺得「AI 什麼都能答」是個值得追求的目標。我們追求的是一個可以被信任的系統——
+            而信任的起點，是它願意承認自己的邊界。
+          </blockquote>
+
+          <h2>給正在評估 AI 工具的人：三個可以問的問題</h2>
+
+          <p>
+            如果你正在看市場上的 AI 知識工具，以下三個問題可以很快區分出「真的在乎準確度」與「只是在賣 demo」的產品：
+          </p>
+          <ul>
+            <li>「當檢索不到相關資料時，你的系統會怎麼做？」——如果答案是「它會用常識推論」，那是幻覺溫床。</li>
+            <li>「我可以看到每一個答案的出處段落嗎？」——如果不能，你無法驗證，也無法除錯。</li>
+            <li>「如果兩份文件互相矛盾，系統會怎麼處理？」——好的系統會告訴你它發現矛盾，而不是選一個。</li>
+          </ul>
+          <p>
+            這三個問題我們自己都答得出來，也都還有改進空間。但至少我們的方向是對的：
+            <strong>把不確定性攤開，而不是藏起來。</strong>
+          </p>
+
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=140&q=80" alt="黃思婷的頭像，長髮女性微笑" loading="lazy">
+            <div>
+              <b>黃思婷</b>
+              <span>Co-founder / CTO · HALO AI　負責檢索架構與權限模型</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <!-- Related -->
+  <section class="section section--tight" style="border-top:1px solid var(--line)" aria-labelledby="rel-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div class="sec-head__l">
+          <span class="label">Read next · 延伸閱讀</span>
+          <h2 class="h2" id="rel-title">同樣主題的其他三篇</h2>
+        </div>
+        <a class="link-arrow" href="blog.html">回文章列表 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid-3">
+        <a class="card" href="blog.html" style="display:block">
+          <span class="card__no">架構 · 11 分鐘</span>
+          <h3>向量檢索不夠用：為什麼我們加了關鍵字召回</h3>
+          <p>純向量在查特定編號時常常失敗。這是加上 BM25 混合召回後的測試數據。</p>
+        </a>
+        <a class="card" href="blog.html" style="display:block">
+          <span class="card__no">治理 · 12 分鐘</span>
+          <h3>稽核軌跡要記到什麼程度</h3>
+          <p>與三家會計師事務所討論後的結論：不只是記錄提問，要記錄權限判定。</p>
+        </a>
+        <a class="card" href="blog.html" style="display:block">
+          <span class="card__no">導入 · 8 分鐘</span>
+          <h3>38 家未續用客戶告訴我們的事</h3>
+          <p>失敗原因幾乎都不是功能不足，而是沒有內部推手與權限盤點沒做完。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cta" data-reveal>
+        <div>
+          <span class="label">Try the real thing</span>
+          <h2 style="margin-top:14px">這些設計，在 Demo 裡看得到</h2>
+          <p class="lede">我們會現場示範「查不到」長什麼樣子，以及為什麼那比一個漂亮但錯誤的答案更有價值。</p>
+        </div>
+        <div class="cta__actions" style="margin-top:0">
+          <a class="btn btn--solid" href="booking.html">預約 Demo</a>
+          <a class="btn" href="faq.html">看資安常見問題</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+          <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+        </a>
+        <p>為繁體中文團隊設計的 AI 智慧工作台。把會議、客服與文件裡的知識，變成每天都能直接使用的答案。</p>
+        <a class="email" href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+      </div>
+      <div class="footer__col"><h4>Product</h4><ul><li><a href="services.html">產品功能</a></li><li><a href="service-detail.html">會議摘要</a></li><li><a href="services.html#pricing">定價方案</a></li><li><a href="process.html">導入流程</a></li><li><a href="faq.html">常見問題</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">關於 HALO</a></li><li><a href="portfolio.html">客戶案例</a></li><li><a href="reviews.html">客戶評價</a></li><li><a href="contact.html">聯絡我們</a></li><li><a href="booking.html">預約 Demo</a></li></ul></div>
+      <div class="footer__col"><h4>Resources</h4><ul><li><a href="blog.html">技術文件</a></li><li><a href="blog-detail.html">治理白皮書</a></li><li><a href="faq.html#security">資安與合規</a></li></ul></div>
+      <div class="footer__col"><h4>Office</h4><ul><li>台北市信義區松高路 1 號 12 樓<span>市政府站 2 號出口</span></li><li><a href="tel:+886277001688">02 7700 1688</a></li></ul></div>
+    </div>
+    <p class="footer__word" aria-hidden="true">HALO AI</p>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> HALO AI · 全職設計視角 T006</span>
+      <span><a href="faq.html">隱私政策</a> · <a href="faq.html">服務條款</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頁首"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

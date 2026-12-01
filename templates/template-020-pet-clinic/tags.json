@@ -1,0 +1,31 @@
+{
+  "id": "template-020",
+  "name": "Pet Clinic",
+  "industryCategory": "寵物服務",
+  "industry": ["寵物診所", "動物醫院", "獸醫", "寵物醫療", "犬貓專科"],
+  "colors": ["暖白底", "深綠", "薄荷綠", "蜜桃橙點綴", "警示紅（急診）"],
+  "backgroundMode": "light",
+  "features": [
+    "頂部急診時間條（綠色，常駐）",
+    "圓角膠囊式主導覽",
+    "左右分割寵物主導 Hero",
+    "急診分級表（紅／黃／綠）",
+    "六個門診卡片與費用",
+    "醫師團隊與每週門診時段表",
+    "就診流程五步驟",
+    "飼主回饋含 3 分以下意見",
+    "FAQ accordion（16 題）",
+    "線上預約表單（選醫師／時段）",
+    "毛孩專欄含關鍵字篩選",
+    "頁尾急診時間條（Emergency Hours Footer）",
+    "VeterinaryCare Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Split Trust 專業信任型", "圓角膠囊導覽", "急診資訊優先", "卡片與表格混用"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

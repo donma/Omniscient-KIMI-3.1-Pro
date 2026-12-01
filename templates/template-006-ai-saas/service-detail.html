@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會議摘要功能拆解｜HALO AI 如何把 68 分鐘錄音變成三欄紀錄</title>
+<meta name="description" content="深入拆解 HALO AI 會議理解引擎：從收音、講者分離、議題切分到決策與待辦萃取的四段工法。含實際處理流程、規格表、六個常見限制與導入建議。">
+<link rel="canonical" href="https://example.com/templates/template-006-ai-saas/service-detail.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="會議摘要功能拆解｜HALO AI">
+<meta property="og:description" content="68 分鐘的會議，如何變成三欄可執行的紀錄。四段工法完整拆解。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-006-ai-saas/service-detail.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"會議摘要功能拆解：HALO AI 如何把 68 分鐘錄音變成三欄紀錄",
+  "description":"深入拆解 HALO AI 會議理解引擎的四段工法、規格表與六個常見限制。",
+  "image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80",
+  "datePublished":"2026-02-18",
+  "dateModified":"2026-02-18",
+  "author":{"@type":"Person","name":"黃思婷","jobTitle":"Co-founder / CTO"},
+  "publisher":{"@type":"Organization","name":"HALO AI"},
+  "mainEntityOfPage":"https://example.com/templates/template-006-ai-saas/service-detail.html"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="pill">
+    <a class="brand" href="index.html" aria-label="HALO AI 首頁">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+      <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+    </a>
+    <nav class="pill__links" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html" class="is-active">產品功能</a>
+      <a href="process.html">解決方案</a>
+      <a href="portfolio.html">客戶案例</a>
+      <a href="services.html#pricing">定價方案</a>
+      <a href="blog.html">技術文件</a>
+      <a href="booking.html">免費試用</a>
+    </nav>
+    <a class="pill__cta" href="booking.html">預約 Demo</a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Menu · HALO AI 團隊智慧工作台</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>關於 HALO</a>
+    <a href="services.html"><small>03</small>產品功能</a>
+    <a href="service-detail.html"><small>04</small>會議摘要</a>
+    <a href="process.html"><small>05</small>解決方案</a>
+    <a href="portfolio.html"><small>06</small>客戶案例</a>
+    <a href="reviews.html"><small>07</small>客戶評價</a>
+    <a href="services.html#pricing"><small>08</small>定價方案</a>
+    <a href="booking.html"><small>09</small>預約 Demo</a>
+    <a href="faq.html"><small>10</small>常見問題</a>
+    <a href="blog.html"><small>11</small>技術文件</a>
+    <a href="contact.html"><small>12</small>聯絡我們</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+    <a href="tel:+886277001688">02 7700 1688</a>
+    <span>台北市信義區松高路 1 號 12 樓</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell page-head__inner">
+      <div>
+        <nav class="crumbs" aria-label="麵包屑">
+          <a href="index.html">首頁</a><i>/</i><a href="services.html">產品功能</a><i>/</i><span>會議摘要</span>
+        </nav>
+        <h1>68 分鐘的會議，<br>如何變成三欄可執行的紀錄。</h1>
+        <p class="lede" style="margin-top:16px">
+          這是 HALO 最早做、也最多人用的功能。這頁不是行銷文案，而是我們把整個處理流程攤開給你看：
+          收音怎麼做、議題怎麼切、負責人怎麼判斷，以及——它在什麼情況下會失敗。
+        </p>
+      </div>
+      <div class="page-head__side">
+        <dl>
+          <div><dt>Module</dt><dd>01 · Meeting</dd></div>
+          <div><dt>處理時間</dt><dd>60 分鐘 → 28 秒</dd></div>
+          <div><dt>準確率</dt><dd>96.2% 講者分離</dd></div>
+          <div><dt>方案</dt><dd>Starter 以上</dd></div>
+          <div><dt>更新</dt><dd>2026.02.18</dd></div>
+          <div><dt>作者</dt><dd>黃思婷 · CTO</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero shot + intro -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="frame frame--wide" data-reveal>
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80"
+             alt="三位團隊成員圍著筆電，螢幕上顯示會議紀錄與待辦清單" loading="lazy">
+      </div>
+
+      <div class="split mt-l">
+        <div class="prose">
+          <h2 style="margin-top:0">為什麼會議紀錄這麼難做好？</h2>
+          <p>
+            不是因為打字慢。是因為會議的資訊結構跟逐字稿完全相反。
+            逐字稿是線性的——A 說了什麼、B 回了什麼；但決策是跳躍的——某個結論可能在 12 分鐘被提出、
+            在 41 分鐘被推翻、在 58 分鐘以另一個形式復活。
+          </p>
+          <p>
+            所以我們的核心假設是：<strong>不要摘要「說了什麼」，要萃取「決定了什麼」</strong>。
+            這聽起來很簡單，但實作上要處理三件事：誰在說話、哪幾句話屬於同一個議題、以及哪些句子其實是一個承諾。
+          </p>
+          <p>
+            以下把整個管線拆成四段。如果你只想知道結論：HALO 會輸出一份三欄表格（決策 / 待辦 / 風險），
+            每一列都附時間軸連結與信心分數；低於門檻的條目會被標成「待人工確認」，而不是硬猜。
+          </p>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <span class="card__no">OUTPUT SAMPLE</span>
+            <h3>三欄輸出的樣子</h3>
+            <div class="spec" style="margin-top:12px;border-top:0">
+              <div style="grid-template-columns:1fr;border-bottom:0;padding:8px 0"><dt style="color:var(--cyan)">DECISION</dt><dd style="margin-top:4px">Q1 不做 iOS 原生版，先做 PWA（決策者：陳昱安 · 41:12）</dd></div>
+              <div style="grid-template-columns:1fr;border-bottom:0;padding:8px 0"><dt style="color:var(--warn)">ACTION</dt><dd style="margin-top:4px">週五前提供 PWA 效能測試報告 → 吳承翰（58:20）</dd></div>
+              <div style="grid-template-columns:1fr;border-bottom:0;padding:8px 0"><dt style="color:var(--violet)">RISK</dt><dd style="margin-top:4px">Safari 上的推播支援仍未定案，可能影響上線時程（52:04）</dd></div>
+            </div>
+          </div>
+          <p class="notice">信心分數低於 0.72 的條目不會自動寫入 Jira，而是進入「待確認」佇列，由會議主持人一鍵核可。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four stages -->
+  <section class="section" aria-labelledby="stage-title" style="border-top:1px solid var(--line)">
+    <div class="shell">
+      <div class="sec-head">
+        <div class="sec-head__l">
+          <span class="label">Pipeline · 四段工法</span>
+          <h2 class="h2" id="stage-title">從聲音到待辦，中間發生什麼</h2>
+        </div>
+      </div>
+
+      <div class="steps">
+        <article class="step is-on" data-reveal>
+          <span class="step__no">01</span>
+          <div>
+            <h3>收音與前處理</h3>
+            <p>會議開始時，HALO 以虛擬與會者身分加入（需主持人授權），取得獨立音軌。若為實體會議，
+              可用手機或會議麥克風錄音後上傳。前處理包含降噪、回音消除、音量正規化與靜音切段，
+              這一步決定後面所有環節的上限。</p>
+          </div>
+          <div class="step__meta">
+            <b>輸入</b> 多軌音訊 / 單軌錄音<br>
+            <b>耗時</b> 約為音檔長度 8%<br>
+            <b>失敗模式</b> 多人同時說話
+          </div>
+        </article>
+
+        <article class="step" data-reveal>
+          <span class="step__no">02</span>
+          <div>
+            <h3>轉錄與講者分離</h3>
+            <p>使用微調過的繁中語音模型，並針對台灣企業常見的中英夾雜（例如「這個 OKR 的 owner 是誰」）
+              做混合語言解碼。講者分離依聲紋特徵與發言輪替規律判斷，最多支援 12 人。
+              這一步的輸出是帶時間戳與講者標籤的逐字稿。</p>
+          </div>
+          <div class="step__meta">
+            <b>模型</b> halo-speech-tc-3<br>
+            <b>準確率</b> 96.2% / 12 人以內<br>
+            <b>失敗模式</b> 遠端雜音、感冒變聲
+          </div>
+        </article>
+
+        <article class="step" data-reveal>
+          <span class="step__no">03</span>
+          <div>
+            <h3>議題切分與結構化</h3>
+            <p>把線性逐字稿依「話題轉換訊號」切成 6–14 個議題。訊號包含：明確的轉場語（「那我們看下一項」）、
+              關鍵詞重複、發言者切換密度變化。切完後，每個議題會標上主題、參與者與起訖時間。</p>
+          </div>
+          <div class="step__meta">
+            <b>輸出</b> 6–14 個議題區塊<br>
+            <b>耗時</b> 約 6 秒<br>
+            <b>失敗模式</b> 高度跳躍的腦力激盪
+          </div>
+        </article>
+
+        <article class="step" data-reveal>
+          <span class="step__no">04</span>
+          <div>
+            <h3>決策、待辦與風險萃取</h3>
+            <p>在每個議題內，辨識三種語意單元：承諾句（「我週五前給」）、結論句（「那就這樣定」）、
+              風險句（「可是這樣可能會有問題」）。每一條都會被賦予負責人、期限與信心分數，
+              再依你的偏好寫入 Jira、Notion 或直接寄一封摘要信。</p>
+          </div>
+          <div class="step__meta">
+            <b>輸出</b> 決策 / 待辦 / 風險三欄<br>
+            <b>耗時</b> 約 14 秒<br>
+            <b>失敗模式</b> 反諷與假設語氣
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spec table -->
+  <section class="section section--tight" aria-labelledby="spec-title" style="border-top:1px solid var(--line)">
+    <div class="shell">
+      <div class="split">
+        <div>
+          <span class="label">Specification</span>
+          <h2 class="h2" id="spec-title" style="margin-top:14px">完整規格</h2>
+          <div class="spec" style="margin-top:20px">
+            <div><dt>支援平台</dt><dd>Google Meet、Microsoft Teams、Zoom、Webex</dd></div>
+            <div><dt>實體會議</dt><dd>支援 m4a / wav / mp3 上傳，單檔上限 2GB</dd></div>
+            <div><dt>語言</dt><dd>繁體中文、英語、中英夾雜（含台語詞彙）</dd></div>
+            <div><dt>講者上限</dt><dd>12 人（超過則合併為「其他與會者」）</dd></div>
+            <div><dt>處理速度</dt><dd>60 分鐘音檔約 28 秒完成</dd></div>
+            <div><dt>輸出格式</dt><dd>Markdown、PDF、Jira 待辦、Notion 頁面</dd></div>
+            <div><dt>資料保留</dt><dd>音檔 30 天（可設定為立即刪除），逐字稿依方案</dd></div>
+            <div><dt>加密</dt><dd>TLS 1.3 傳輸、AES-256 靜態加密</dd></div>
+          </div>
+        </div>
+        <div class="frame" data-reveal data-delay="80">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1000&q=80"
+               alt="團隊在白板前討論，牆上貼滿便利貼與流程圖" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Limitations -->
+  <section class="section section--tight" aria-labelledby="limit-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div class="sec-head__l">
+          <span class="label">Limitations · 誠實說明</span>
+          <h2 class="h2" id="limit-title">它在這六種情況下會出錯</h2>
+          <p class="lede">我們認為把限制寫清楚，比宣稱 100% 準確更能幫你決定要不要用。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card"><span class="card__no">01</span><h3>多人同時搶話</h3><p>三人以上同時說話時，講者分離會退化成「不確定」，該段落會被標記為待確認。</p></div>
+        <div class="card"><span class="card__no">02</span><h3>反諷與假設語氣</h3><p>「如果我們不做，是不是就完蛋了？」這種句子有時會被誤判為風險項。</p></div>
+        <div class="card"><span class="card__no">03</span><h3>沒有結論的討論</h3><p>純探索性會議不會產出決策欄。HALO 會誠實留白，而不是硬湊一個結論。</p></div>
+        <div class="card"><span class="card__no">04</span><h3>極重的專業術語</h3><p>未在語料中出現的自訂縮寫（例如內部代號）需要先匯入詞庫，否則辨識率下降。</p></div>
+        <div class="card"><span class="card__no">05</span><h3>電話或單聲道錄音</h3><p>單聲道且無講者資訊的錄音無法做講者分離，只能輸出無標籤逐字稿。</p></div>
+        <div class="card"><span class="card__no">06</span><h3>超過 12 人的大型會議</h3><p>超過 12 人時，後續發言者會合併為「其他與會者」，負責人指派需手動調整。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related -->
+  <section class="section section--tight" aria-labelledby="rel-title" style="border-top:1px solid var(--line)">
+    <div class="shell">
+      <div class="sec-head">
+        <div class="sec-head__l">
+          <span class="label">Related · 相關模組</span>
+          <h2 class="h2" id="rel-title">會議之後，知識去哪裡</h2>
+        </div>
+        <a class="link-arrow" href="services.html">回產品功能總覽 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid-3">
+        <a class="card" href="services.html" style="display:block">
+          <span class="card__no">MODULE 02</span>
+          <h3>知識檢索層</h3>
+          <p>會議產出的決策與待辦會被自動索引，下一季有人問「當初為什麼這樣決定」時，找得到。</p>
+          <div class="card__meta"><span>附出處</span><span>權限繼承</span></div>
+        </a>
+        <a class="card" href="services.html" style="display:block">
+          <span class="card__no">MODULE 05</span>
+          <h3>決策儀表板</h3>
+          <p>追蹤待辦完成率與重複討論次數，看出哪一類決策總是被推翻。</p>
+          <div class="card__meta"><span>可匯出</span><span>週報排程</span></div>
+        </a>
+        <a class="card" href="process.html" style="display:block">
+          <span class="card__no">PROCESS</span>
+          <h3>三天導入流程</h3>
+          <p>從授權、匯入語料到第一場真實會議跑完，我們把每一步需要誰配合都寫清楚了。</p>
+          <div class="card__meta"><span>含檢查清單</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cta" data-reveal>
+        <div>
+          <span class="label">Try it</span>
+          <h2 style="margin-top:14px">用你們自己的會議錄音試一次</h2>
+          <p class="lede">Demo 會議時，我們會請你提供一段 10 分鐘的內部會議錄音（可去識別化），現場跑完四段工法，直接看結果。</p>
+        </div>
+        <div class="cta__actions" style="margin-top:0">
+          <a class="btn btn--solid" href="booking.html">預約 Demo</a>
+          <a class="btn" href="services.html#pricing">看方案價格</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+          <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+        </a>
+        <p>為繁體中文團隊設計的 AI 智慧工作台。把會議、客服與文件裡的知識，變成每天都能直接使用的答案。</p>
+        <a class="email" href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+      </div>
+      <div class="footer__col"><h4>Product</h4><ul><li><a href="services.html">產品功能</a></li><li><a href="service-detail.html">會議摘要</a></li><li><a href="services.html#pricing">定價方案</a></li><li><a href="process.html">導入流程</a></li><li><a href="faq.html">常見問題</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">關於 HALO</a></li><li><a href="portfolio.html">客戶案例</a></li><li><a href="reviews.html">客戶評價</a></li><li><a href="contact.html">聯絡我們</a></li><li><a href="booking.html">預約 Demo</a></li></ul></div>
+      <div class="footer__col"><h4>Resources</h4><ul><li><a href="blog.html">技術文件</a></li><li><a href="blog-detail.html">治理白皮書</a></li><li><a href="faq.html#security">資安與合規</a></li></ul></div>
+      <div class="footer__col"><h4>Office</h4><ul><li>台北市信義區松高路 1 號 12 樓<span>市政府站 2 號出口</span></li><li><a href="tel:+886277001688">02 7700 1688</a></li></ul></div>
+    </div>
+    <p class="footer__word" aria-hidden="true">HALO AI</p>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> HALO AI · 全職設計視角 T006</span>
+      <span><a href="faq.html">隱私政策</a> · <a href="faq.html">服務條款</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頁首"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

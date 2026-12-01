@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苔夜 SPA｜台北夜間療程・在山與霧之間把身體放下</title>
+<meta name="description" content="苔夜 SPA 位於台北陽明山腳，以夜間療程為核心，提供深夜舒眠 90 分、苔癬足浴、森林呼吸與單人靜室。全館每日僅接待八位客人，療程從晚上七點開始，營業至凌晨兩點，霧綠與米白的極簡空間。">
+<link rel="canonical" href="https://example.com/templates/template-009-night-spa/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="苔夜 SPA｜在山與霧之間，把身體放下">
+<meta property="og:description" content="台北陽明山腳的夜間 SPA。每日八位，晚上七點至凌晨兩點，霧綠極簡空間與單人靜室。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-009-night-spa/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1410">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+TC:wght@200;300;400&family=Jost:wght@200;300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DaySpa",
+  "name": "苔夜 SPA",
+  "alternateName": "Moss & Night",
+  "image": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=1600&q=80",
+  "description": "台北陽明山腳的夜間 SPA，每日僅接待八位客人，療程自晚間七點至凌晨兩點。",
+  "url": "https://example.com/templates/template-009-night-spa/index.html",
+  "telephone": "+886-2-2861-0720",
+  "email": "stay@mossandnight.tw",
+  "priceRange": "NT$2,800–NT$8,600",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "士林區至善路三段 112 巷 6 號",
+    "addressLocality": "台北市",
+    "addressRegion": "台北市",
+    "postalCode": "111",
+    "addressCountry": "TW"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 25.1042, "longitude": 121.5487 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "19:00", "closes": "02:00" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "186" },
+  "sameAs": ["https://www.instagram.com/", "https://www.pinterest.com/"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ 四角浮動導覽 ============ -->
+<header>
+  <div class="corner corner--tl">
+    <a class="brand" href="index.html" aria-label="苔夜 SPA 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3c0 5-3.4 8.4-8.4 8.4C8.6 11.4 12 14.8 12 19.8c0-5 3.4-8.4 8.4-8.4C15.4 11.4 12 8 12 3Z"/></svg>
+      </span>
+      <span class="brand__txt">
+        <span class="brand__cn">苔夜</span>
+        <span class="brand__en">Moss &amp; Night</span>
+      </span>
+    </a>
+  </div>
+
+  <div class="corner corner--tr">
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="開啟全螢幕選單">
+      <span>選單</span>
+      <i aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <div class="corner corner--bl">
+    <div class="corner-list">
+      <a href="https://www.instagram.com/">Instagram</a>
+      <a href="https://www.pinterest.com/">Pinterest</a>
+      <a href="mailto:stay@mossandnight.tw">Email</a>
+    </div>
+  </div>
+
+  <div class="corner corner--br">
+    <div class="hours">
+      <b>Open</b>
+      <span>19:00 — 02:00</span><br>
+      <span>週三至週日</span>
+    </div>
+  </div>
+
+  <nav class="scene-rail" aria-label="場景索引">
+    <button data-scene="0" class="is-on" aria-current="true" aria-label="場景一：入口"><i></i>01</button>
+    <button data-scene="1" aria-label="場景二：理念"><i></i>02</button>
+    <button data-scene="2" aria-label="場景三：流程"><i></i>03</button>
+    <button data-scene="3" aria-label="場景四：空間"><i></i>04</button>
+    <button data-scene="4" aria-label="場景五：療程"><i></i>05</button>
+    <button data-scene="5" aria-label="場景六：預約"><i></i>06</button>
+  </nav>
+</header>
+
+<!-- 全螢幕選單 -->
+<div class="menu-overlay" id="menu" aria-hidden="true">
+  <button class="menu-close" aria-label="關閉選單">
+    <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <div class="menu-overlay__in">
+    <nav aria-label="主要選單">
+      <a href="index.html" class="is-active"><em>01</em>首頁</a>
+      <a href="about.html"><em>02</em>療程理念</a>
+      <a href="services.html"><em>03</em>療程項目</a>
+      <a href="portfolio.html"><em>04</em>空間環境</a>
+      <a href="reviews.html"><em>05</em>顧客分享</a>
+      <a href="booking.html"><em>06</em>預約療程</a>
+      <a href="contact.html"><em>07</em>聯絡我們</a>
+    </nav>
+    <div class="menu-aside">
+      <div class="menu-aside__img">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700&q=80"
+             alt="霧氣瀰漫的深綠森林，光線從樹冠縫隙垂直落下" loading="lazy">
+      </div>
+      <div>
+        <b>Visit</b>
+        <p>台北市士林區至善路三段 112 巷 6 號<br>週三至週日 · 19:00 — 02:00</p>
+      </div>
+      <div>
+        <b>Contact</b>
+        <p><a href="tel:+886228610720">02 2861 0720</a><br><a href="mailto:stay@mossandnight.tw">stay@mossandnight.tw</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ Scene 01 · 入口 ============ -->
+  <section class="screen" aria-label="入口">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=1800&q=80"
+           alt="晨霧穿過深綠色針葉林的樹幹之間，遠方只剩模糊的光" fetchpriority="high">
+    </div>
+    <span class="screen__no">SCENE 01 / ENTRANCE</span>
+    <div class="screen__in screen__in--c">
+      <p class="label" data-reveal>Moss &amp; Night · Taipei</p>
+      <h1 class="h-hero" style="margin-top:26px" data-reveal data-delay="120">在山與霧之間<br>把身體放下</h1>
+      <p class="line-2" data-reveal data-delay="300">每日八位，晚上七點開門。這裡沒有大廳，只有一條通往靜室的路。</p>
+      <a class="btn btn--solid" href="booking.html" style="margin-top:clamp(30px,5vh,52px)" data-reveal data-delay="420">預約療程</a>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ============ Scene 02 · 理念 ============ -->
+  <section class="screen screen--dim" aria-label="療程理念">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800&q=80"
+           alt="深綠色森林底層的苔蘚與蕨類，霧氣貼近地面" loading="lazy">
+    </div>
+    <span class="screen__no">SCENE 02 / PHILOSOPHY</span>
+    <div class="screen__in">
+      <div class="scene-split">
+        <div class="scene-split__media" data-reveal>
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1000&q=80"
+               alt="療程師以雙手沿著顧客的肩胛緩慢推壓，室內只有一盞低光源的燈" loading="lazy">
+        </div>
+        <div class="scene-split__body" data-reveal data-delay="100">
+          <span class="label">02 / 療程理念</span>
+          <h2 class="h-lg">我們不修復你，<br>只是讓你回到自己的速度。</h2>
+          <p>苔夜沒有療效承諾，也不使用「排毒」或「深層淨化」這類詞。我們做的事很簡單：把燈關暗、把溫度調低、把時間還給你。</p>
+          <div class="scene-split__meta">
+            <div><b>8</b><span>每日人數上限</span></div>
+            <div><b>90</b><span>最短療程分鐘</span></div>
+            <div><b>7h</b><span>每日營業時數</span></div>
+          </div>
+          <a class="link" href="about.html" style="margin-top:26px">閱讀理念</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Scene 03 · 流程 ============ -->
+  <section class="screen screen--dim" aria-label="療程流程">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=1800&q=80"
+           alt="昏黃光線下的按摩床與白色布巾，牆面為深綠色" loading="lazy">
+    </div>
+    <span class="screen__no">SCENE 03 / RITUAL</span>
+    <div class="screen__in screen__in--c">
+      <p class="label" data-reveal>The Ritual</p>
+      <h2 class="h-xl" style="margin:22px 0 clamp(30px,5vh,50px)" data-reveal data-delay="100">進門之後，只有三件事</h2>
+      <div class="trio">
+        <article class="trio__item" data-reveal data-delay="180">
+          <em>Ⅰ</em>
+          <h3>足浴與茶</h3>
+          <p>三十八度的苔癬足浴，配一杯溫熱的焙茶。不急著開始，先讓身體知道已經到了。</p>
+          <span>15 min</span>
+        </article>
+        <article class="trio__item" data-reveal data-delay="280">
+          <em>Ⅱ</em>
+          <h3>靜室療程</h3>
+          <p>單人靜室，只有一張床與一扇窗。療程師不交談，除非你主動開口。</p>
+          <span>60 — 90 min</span>
+        </article>
+        <article class="trio__item" data-reveal data-delay="380">
+          <em>Ⅲ</em>
+          <h3>霧室靜置</h3>
+          <p>療程後不催促離開。在霧室裡坐二十分鐘，讓體溫慢慢降回原本的溫度。</p>
+          <span>20 min</span>
+        </article>
+      </div>
+      <a class="link" href="process.html" style="margin-top:clamp(32px,5vh,54px)" data-reveal data-delay="460">看完整流程</a>
+    </div>
+  </section>
+
+  <!-- ============ Scene 04 · 空間 ============ -->
+  <section class="screen screen--dim" aria-label="空間環境">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1516541196182-6bdb0516ed27?w=1800&q=80"
+           alt="暖灰牆面的室內空間，木質地板與低矮的座椅，光線從側窗進入" loading="lazy">
+    </div>
+    <span class="screen__no">SCENE 04 / SPACE</span>
+    <div class="screen__in">
+      <div class="scene-split scene-split--rev">
+        <div class="scene-split__body" data-reveal>
+          <span class="label">04 / 空間環境</span>
+          <h2 class="h-lg">六間靜室，<br>彼此聽不見對方。</h2>
+          <p>每一間靜室都有獨立的空調與隔音。我們刻意不播放音樂——如果你需要聲音，我們提供雨聲與溪流的現場錄音，而不是合成的水晶缽。</p>
+          <div class="scene-split__meta">
+            <div><b>6</b><span>獨立靜室</span></div>
+            <div><b>24</b><span>坪室內面積</span></div>
+            <div><b>0</b><span>公共休息區</span></div>
+          </div>
+          <a class="link" href="portfolio.html" style="margin-top:26px">走進空間</a>
+        </div>
+        <div class="scene-split__media" data-reveal data-delay="100">
+          <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1000&q=80"
+               alt="深色石質浴缸與霧面玻璃，蒸氣在空間裡形成薄薄的白霧" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Scene 05 · 療程項目 ============ -->
+  <section class="screen" aria-label="療程項目">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1620733723572-11c53f73a416?w=1800&q=80"
+           alt="白色桌面上點燃的蠟燭、擴香瓶與捲起的毛巾，背景為霧面牆" loading="lazy">
+    </div>
+    <span class="screen__no">SCENE 05 / TREATMENTS</span>
+    <div class="screen__in screen__in--c">
+      <p class="label" data-reveal>Three Ways To Stay</p>
+      <h2 class="h-xl" style="margin:22px 0 clamp(28px,4.4vh,44px)" data-reveal data-delay="100">今晚，你想停在哪裡</h2>
+      <div class="trio">
+        <article class="trio__item" data-reveal data-delay="180">
+          <em>Ⅰ</em>
+          <h3>深夜舒眠 90 分</h3>
+          <p>苔癬足浴、背部溫敷、頭頸舒緩。適合什麼都不想決定的晚上。</p>
+          <span>NT$ 4,600</span>
+        </article>
+        <article class="trio__item" data-reveal data-delay="280">
+          <em>Ⅱ</em>
+          <h3>森林呼吸 120 分</h3>
+          <p>全身療程加上霧室靜置。療程師會依你的呼吸節奏調整力道。</p>
+          <span>NT$ 6,200</span>
+        </article>
+        <article class="trio__item" data-reveal data-delay="380">
+          <em>Ⅲ</em>
+          <h3>苔夜整夜 180 分</h3>
+          <p>含靜室過夜至清晨六點。附一壺熱湯與隔日早餐。</p>
+          <span>NT$ 8,600</span>
+        </article>
+      </div>
+      <a class="btn" href="services.html" style="margin-top:clamp(30px,4.6vh,48px)" data-reveal data-delay="460">全部療程項目</a>
+    </div>
+  </section>
+
+  <!-- ============ Scene 06 · 預約 ============ -->
+  <section class="screen" aria-label="預約療程">
+    <div class="screen__bg">
+      <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1800&q=80"
+           alt="夜間湖面上的一艘小船與滿天星斗，水面映出微弱的光" loading="lazy">
+    </div>
+    <span class="screen__no">SCENE 06 / RESERVE</span>
+    <div class="screen__in screen__in--c">
+      <p class="label" data-reveal>Reservation</p>
+      <h2 class="h-xl" style="margin:22px 0 16px" data-reveal data-delay="100">今晚有兩個空位</h2>
+      <p class="line-2" style="text-align:center" data-reveal data-delay="200">週三至週日 19:00 — 02:00。預約後我們會致電確認，並詢問你的體溫與當日狀況。</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:clamp(28px,4.6vh,46px)" data-reveal data-delay="300">
+        <a class="btn btn--solid" href="booking.html">選擇時段</a>
+        <a class="btn" href="contact.html">場館位置</a>
+      </div>
+      <p class="tiny" style="margin-top:clamp(30px,5vh,48px);letter-spacing:.24em" data-reveal data-delay="380">
+        02 2861 0720 &nbsp;·&nbsp; 台北市士林區至善路三段 112 巷 6 號
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="f-in wrap">
+    <span class="f-orn" aria-hidden="true"></span>
+    <p class="f-mark">苔夜</p>
+    <p class="f-en">Moss &amp; Night · Taipei</p>
+    <nav class="f-links" aria-label="頁尾選單">
+      <a href="index.html">首頁</a>
+      <a href="about.html">療程理念</a>
+      <a href="services.html">療程項目</a>
+      <a href="service-detail.html">深夜舒眠 90 分</a>
+      <a href="portfolio.html">空間環境</a>
+      <a href="reviews.html">顧客分享</a>
+      <a href="booking.html">預約療程</a>
+      <a href="process.html">療程流程</a>
+      <a href="blog.html">療癒筆記</a>
+      <a href="faq.html">常見問題</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <p class="muted" style="max-width:38ch;margin:0 auto">台北市士林區至善路三段 112 巷 6 號<br>週三至週日 · 19:00 — 02:00</p>
+    <div class="f-meta">
+      <span>© <span data-year>2026</span> Moss &amp; Night</span>
+      <a href="tel:+886228610720">02 2861 0720</a>
+      <a href="mailto:stay@mossandnight.tw">stay@mossandnight.tw</a>
+      <span>隱私政策</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

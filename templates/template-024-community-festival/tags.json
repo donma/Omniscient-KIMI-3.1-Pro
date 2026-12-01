@@ -1,0 +1,30 @@
+{
+  "id": "template-024",
+  "name": "Community Festival",
+  "industryCategory": "活動組織",
+  "industry": ["社區慶典", "地方生活節", "市集活動", "志工組織", "文化祭"],
+  "colors": ["淺色底", "明亮高彩", "紅黃藍綠", "粗黑邊框"],
+  "backgroundMode": "light",
+  "features": [
+    "色塊拼貼首屏",
+    "日期 Save the Date 卡",
+    "分區地圖（CSS 網格繪製）",
+    "攤位名單分類篩選",
+    "雙日節目時間表",
+    "票種與索票說明",
+    "志工招募表單",
+    "歷年活動回顧",
+    "現場側拍拼貼",
+    "FAQ accordion",
+    "表單假送出",
+    "Event Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Event / Campaign 活動型", "色塊拼貼", "粗黑體導覽", "高彩社區感"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

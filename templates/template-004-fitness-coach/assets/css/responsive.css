@@ -1,0 +1,145 @@
+/* ==========================================================================
+   T004 · FORGE STRENGTH — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   僅放斷點覆寫，不重複定義色彩。
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{--rail:188px;--pad:clamp(18px,3.4vw,44px)}
+  .rail__nav a{padding:10px 20px;font-size:13.5px}
+  .rail__brand{padding:0 20px 22px}
+  .rail__mark{font-size:23px}
+  .rail__foot{padding-left:20px;padding-right:20px}
+  .sec-head{grid-template-columns:44px minmax(0,1fr) minmax(0,.9fr)}
+  .case-row{grid-template-columns:120px minmax(0,1fr) 190px}
+  .wall{grid-template-columns:repeat(4,1fr)}
+  .score-band b{font-size:2rem}
+  .f-brandmark{font-size:clamp(58px,15vw,180px)}
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  :root{--rail:0px}
+  .rail{display:none}
+  .page{margin-left:0}
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    position:fixed;top:0;left:0;right:0;z-index:100;height:64px;
+    padding:0 76px 0 var(--pad);
+    background:rgba(8,9,10,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar__brand{display:flex;align-items:baseline;gap:10px}
+  .topbar__brand b{font-family:var(--ff-display);font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+  .topbar__brand b em{font-style:normal;color:var(--acid)}
+  .topbar__brand span{font-family:var(--ff-cn);font-size:10px;letter-spacing:.34em;color:var(--mute)}
+  .burger{display:grid}
+  .hero__grid{min-height:auto}
+  .hero__media{min-height:52svh}
+  .hero__word{font-size:clamp(76px,15vw,150px);top:8px}
+  .coaches{grid-template-columns:repeat(3,1fr)}
+  .plans{grid-template-columns:1fr;gap:12px}
+  .posts{grid-template-columns:repeat(2,1fr)}
+  .f-cols{grid-template-columns:1fr 1fr}
+  .cta-band__in{grid-template-columns:1fr}
+  .proof__grid{grid-template-columns:1fr;gap:26px}
+  .proof__img{aspect-ratio:16/10}
+  .split{grid-template-columns:1fr;gap:26px}
+  .aside{grid-template-columns:1fr 1fr;grid-column:1/-1}
+}
+
+/* ---------- 900 ---------- */
+@media (max-width:900px){
+  .hero__grid{grid-template-columns:1fr}
+  .hero__media{min-height:min(58svh,460px);order:-1}
+  .hero__media img{object-position:50% 26%}
+  .hero__media::after{background:linear-gradient(0deg,var(--ink-0) 4%,transparent 46%)}
+  .hero__copy{padding:24px var(--pad) 34px}
+  .hero__word{display:none}
+  .g-3,.g-4{grid-template-columns:1fr 1fr}
+  .coaches{grid-template-columns:1fr 1fr}
+  .wall{grid-template-columns:repeat(2,1fr)}
+  .tile--wide{grid-column:span 2}
+  .tile--tall{grid-row:span 1}
+  .case-row{grid-template-columns:1fr;gap:16px;padding:22px 0}
+  .case-row__note{border-left:0;border-top:1px solid var(--line-2);padding-left:0;padding-top:12px}
+  .sec-head{grid-template-columns:1fr;gap:12px}
+  .sec-head__no{padding-bottom:0}
+  .sec-head__n{max-width:none}
+  .score-band{grid-template-columns:1fr 1fr}
+  .score-band div:nth-child(2){border-right:0}
+  .score-band div:nth-child(1),.score-band div:nth-child(2){border-bottom:1px solid var(--line)}
+  .feature-post{grid-template-columns:1fr;gap:18px}
+  .f-profile{grid-template-columns:1fr}
+  .phead__bg{font-size:clamp(80px,22vw,160px);opacity:.7}
+  .faq__a p{padding-left:0}
+  .faq__q{grid-template-columns:34px 1fr 30px}
+  .author{grid-template-columns:64px 1fr}
+  .author img{width:64px;height:64px}
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  body{font-size:15px}
+  :root{--sec-y:clamp(44px,8vw,64px)}
+  .g-2,.g-3,.g-4,.g-12{grid-template-columns:1fr}
+  .coaches{grid-template-columns:1fr}
+  .posts{grid-template-columns:1fr}
+  .form__row{grid-template-columns:1fr}
+  .aside{grid-template-columns:1fr}
+  .h-xxl{font-size:clamp(2.35rem,9vw,3.4rem)}
+  .h-xl{font-size:clamp(1.85rem,6.4vw,2.5rem)}
+  .hero h1{max-width:none}
+  .hero__sub{max-width:none}
+  .hero__stamp{font-size:9px;bottom:14px}
+  .metric{grid-template-columns:64px 1fr 62px;gap:10px}
+  .metric__k{font-size:10px;letter-spacing:.1em}
+  .metric__v{font-size:16px}
+  .btn{width:100%;justify-content:center}
+  .hero__acts .btn,.cta-band__form .btn{width:100%}
+  .proof blockquote{font-size:clamp(1.2rem,5vw,1.5rem)}
+  .f-cols{grid-template-columns:1fr;gap:22px}
+  .f-brandmark{font-size:clamp(46px,19vw,90px)}
+  .sec-head__t small{font-size:9.5px;letter-spacing:.22em}
+  .tbl{font-size:13px}
+  .tbl th,.tbl td{padding:11px 8px}
+  .tbl th{font-size:9px;letter-spacing:.14em}
+  .longform p{font-size:15.5px;line-height:1.95}
+  .longform blockquote{font-size:1.08rem;padding-left:16px}
+  .phead__meta{gap:16px;font-size:12px}
+  .topbar__brand span{display:none}
+  .plan__price{font-size:2.1rem}
+  .score-band{grid-template-columns:1fr 1fr}
+  .score-band b{font-size:1.6rem}
+  .ticker__row span{font-size:12.5px;padding:12px 18px;gap:18px}
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{--pad:16px;--sec-y:clamp(38px,9vw,52px)}
+  .topbar{height:58px;padding-right:68px}
+  .topbar__brand b{font-size:17px}
+  .burger{width:44px;height:44px;top:8px;right:10px}
+  .hero__media{min-height:44svh}
+  .hero__copy{padding:20px var(--pad) 28px;gap:14px}
+  .h-xxl{font-size:clamp(2.05rem,10.6vw,2.7rem);letter-spacing:-.045em}
+  .h-xl{font-size:clamp(1.62rem,7.4vw,2rem)}
+  .eyebrow{font-size:9.5px;letter-spacing:.24em}
+  .metric{grid-template-columns:1fr 56px;gap:6px 10px}
+  .metric__k{grid-column:1/-1}
+  .metric__track{grid-column:1}
+  .metric__v{grid-column:2;grid-row:2}
+  .plan{padding:20px 16px}
+  .case-row__who b{font-size:1rem}
+  .faq__q{font-size:14.5px;grid-template-columns:28px 1fr 26px;gap:8px}
+  .faq__q b{width:20px;height:20px}
+  .f-legal{font-size:8.5px;letter-spacing:.08em;gap:10px 18px}
+  .tagline span{font-size:9px;padding:4px 7px}
+  .chips{gap:6px}
+  .chip{padding:8px 11px;font-size:12px}
+  .drawer{padding:64px var(--pad) 24px}
+  .drawer nav a{font-size:17px;padding:11px 0}
+  .f-brandmark{font-size:clamp(38px,17vw,64px)}
+  .sec-head__t{font-size:clamp(1.4rem,6.6vw,1.9rem)}
+}

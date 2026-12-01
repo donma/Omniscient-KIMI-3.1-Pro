@@ -1,0 +1,106 @@
+/* ==========================================================================
+   T021 · 稻埕農場 Local Farm — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{--pad:clamp(18px,4vw,48px)}
+  .nav a{font-size:12.5px}
+  .foot__top{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.8fr));gap:24px}
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  .nav{display:none}
+  .burger{display:grid}
+  .hdr__end{margin-left:0}
+  .hdr{gap:12px}
+  .brand{margin-right:auto}
+
+  .hero{min-height:92svh}
+  .hero h1{max-width:100%}
+  .split{grid-template-columns:1fr;gap:22px}
+  .split .frame{max-height:56vh}
+
+  .g-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot__top{grid-template-columns:1fr 1fr;gap:22px 28px}
+  .foot__brand{grid-column:1/-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(1),.stats div:nth-child(2){border-bottom:1px solid var(--line-2)}
+
+  .prod-row{grid-template-columns:56px minmax(0,1fr) 80px 92px}
+  .prod-row .size{display:none}
+
+  .chap{grid-template-columns:1fr}
+  .chapno{font-size:clamp(2.6rem,10vw,4.4rem)}
+}
+
+/* ---------- 900 ---------- */
+@media (max-width:900px){
+  .h-hero{font-size:clamp(1.95rem,7vw,3rem)}
+  .h-xl{font-size:clamp(1.42rem,4.6vw,2.05rem)}
+  .g-2,.g-3{grid-template-columns:1fr}
+  .vlist__row{grid-template-columns:1fr;gap:6px}
+  .form__row{grid-template-columns:1fr}
+  .faq__a p{padding-left:36px}
+  .story p{font-size:14.8px;line-height:2.1}
+  .band img{height:clamp(240px,58vw,420px)}
+  .band--tall img{height:clamp(280px,66vw,500px)}
+  .toc__row{grid-template-columns:52px minmax(0,1fr);gap:6px 14px}
+  .toc__side{grid-column:2;text-align:left;margin-top:4px}
+  .progress__label{display:none}
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  :root{--nav-h:58px;--pad:clamp(16px,5vw,26px)}
+  body{font-size:15px;line-height:1.92}
+
+  .brand__cn{font-size:14.5px;letter-spacing:.16em}
+  .brand__en{font-size:7px;letter-spacing:.22em}
+  .hdr__order{font-size:9.5px;padding:6px 10px}
+
+  .hero{min-height:88svh;padding-top:calc(var(--nav-h) + 26px)}
+  .hero__meta{gap:8px 18px;margin-top:26px}
+  .hero__meta span{font-size:12px}
+  .hero__scroll{display:none}
+
+  .prod-row{grid-template-columns:48px minmax(0,1fr) auto;gap:8px 12px;padding:12px 0}
+  .prod-row__img{width:48px;height:48px}
+  .prod-row .price{grid-column:3;grid-row:1;font-size:15px}
+  .prod-row .btn{grid-column:1/-1;margin-top:6px;width:100%}
+  .prod-row h3{font-size:14px}
+
+  .stats b{font-size:1.45rem}
+  .foot__top{grid-template-columns:1fr 1fr;gap:18px}
+  .foot__bottom{flex-direction:column;align-items:flex-start;gap:8px}
+  .cal th,.cal td{padding:7px 3px;font-size:10.5px}
+  .cal td:first-child,.cal th:first-child{font-size:11.5px}
+
+  .sec{padding:clamp(40px,7.6vw,60px) 0}
+  .btn{width:100%}
+  .hero__acts .btn,.hdr__end .btn{width:auto}
+  .faq__q{grid-template-columns:28px 1fr 16px;gap:8px;font-size:14px}
+  .story blockquote{padding-left:18px;font-size:1.04rem}
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{--pad:14px}
+  .h-hero{font-size:1.75rem;letter-spacing:-.03em}
+  .h-xl{font-size:1.35rem}
+  .hero__sub{font-size:13.5px}
+  .label{font-size:9.5px;letter-spacing:.14em}
+  .hero__meta div{gap:0}
+  .hero__meta b{font-size:8px}
+  .hero__meta span{font-size:11.5px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{padding:12px 10px}
+  .foot__top{grid-template-columns:1fr}
+  .cal th:nth-child(n+8),.cal td:nth-child(n+8){display:none}
+  .faq__a p{padding:0 0 18px 34px}
+  .story p{font-size:14.5px}
+  .sec--umber .stats b{font-size:1.3rem}
+}

@@ -1,0 +1,30 @@
+{
+  "id": "template-009",
+  "name": "Night Spa",
+  "industryCategory": "美容健康",
+  "industry": ["夜間 SPA", "療程空間", "芳療工作室", "靜心品牌", "溫泉旅宿"],
+  "colors": ["深色底", "霧綠", "墨綠黑", "米白文字"],
+  "backgroundMode": "dark",
+  "features": [
+    "四角浮動導覽",
+    "全螢幕選單",
+    "每屏一張視覺",
+    "場景索引 rail",
+    "時段卡預約",
+    "療程價目列",
+    "空間圖集（hover 說明）",
+    "顧客回饋與評分帶",
+    "FAQ accordion",
+    "假送出表單",
+    "療癒筆記專欄",
+    "LocalBusiness Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Fullscreen Visual 沉浸視覺型", "每屏一景", "四角導覽", "極簡文字"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

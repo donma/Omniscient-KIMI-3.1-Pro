@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>預約療程｜苔夜 SPA・選擇日期、時段與療程</title>
+<meta name="description" content="苔夜 SPA 線上預約：選日期、時段、療程與力道，填寫聯絡方式。含剩餘名額、遲到與取消規則，以及預約後會發生什麼。">
+<link rel="canonical" href="https://example.com/templates/template-009-night-spa/booking.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="預約療程｜苔夜 SPA">
+<meta property="og:description" content="苔夜 SPA 線上預約：選日期、時段、療程與力道，填寫聯絡方式。含剩餘名額、遲到與取消規則，以及預約後會發生什麼。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-009-night-spa/booking.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1410">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+TC:wght@200;300;400&family=Jost:wght@200;300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DaySpa",
+  "name": "苔夜 SPA",
+  "alternateName": "Moss & Night",
+  "image": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=1600&q=80",
+  "description": "台北陽明山腳的夜間 SPA，每日僅接待八位客人，療程自晚間七點至凌晨兩點。",
+  "url": "https://example.com/templates/template-009-night-spa/index.html",
+  "telephone": "+886-2-2861-0720",
+  "email": "stay@mossandnight.tw",
+  "priceRange": "NT$2,800–NT$8,600",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "士林區至善路三段 112 巷 6 號",
+    "addressLocality": "台北市",
+    "addressRegion": "台北市",
+    "postalCode": "111",
+    "addressCountry": "TW"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 25.1042, "longitude": 121.5487 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "19:00", "closes": "02:00" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "186" },
+  "sameAs": ["https://www.instagram.com/", "https://www.pinterest.com/"]
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ReserveAction","name":"苔夜 SPA 預約","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-009-night-spa/booking.html"}}</script>
+</head>
+<body class="page-inner">
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ 四角浮動導覽 ============ -->
+<header>
+  <div class="corner corner--tl">
+    <a class="brand" href="index.html" aria-label="苔夜 SPA 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3c0 5-3.4 8.4-8.4 8.4C8.6 11.4 12 14.8 12 19.8c0-5 3.4-8.4 8.4-8.4C15.4 11.4 12 8 12 3Z"/></svg>
+      </span>
+      <span class="brand__txt">
+        <span class="brand__cn">苔夜</span>
+        <span class="brand__en">Moss &amp; Night</span>
+      </span>
+    </a>
+  </div>
+
+  <div class="corner corner--tr">
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="開啟全螢幕選單">
+      <span>選單</span>
+      <i aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <div class="corner corner--bl">
+    <div class="corner-list">
+      <a href="https://www.instagram.com/">Instagram</a>
+      <a href="https://www.pinterest.com/">Pinterest</a>
+      <a href="mailto:stay@mossandnight.tw">Email</a>
+    </div>
+  </div>
+
+  <div class="corner corner--br">
+    <div class="hours">
+      <b>Open</b>
+      <span>19:00 — 02:00</span><br>
+      <span>週三至週日</span>
+    </div>
+  </div>
+
+  <nav class="scene-rail" aria-label="場景索引">
+    <button data-scene="0" class="is-on" aria-current="true" aria-label="場景一：入口"><i></i>01</button>
+    <button data-scene="1" aria-label="場景二：理念"><i></i>02</button>
+    <button data-scene="2" aria-label="場景三：流程"><i></i>03</button>
+    <button data-scene="3" aria-label="場景四：空間"><i></i>04</button>
+    <button data-scene="4" aria-label="場景五：療程"><i></i>05</button>
+    <button data-scene="5" aria-label="場景六：預約"><i></i>06</button>
+  </nav>
+</header>
+
+<!-- 全螢幕選單 -->
+<div class="menu-overlay" id="menu" aria-hidden="true">
+  <button class="menu-close" aria-label="關閉選單">
+    <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <div class="menu-overlay__in">
+    <nav aria-label="主要選單">
+      <a href="index.html" class=""><em>01</em>首頁</a>
+      <a href="about.html"><em>02</em>療程理念</a>
+      <a href="services.html"><em>03</em>療程項目</a>
+      <a href="portfolio.html"><em>04</em>空間環境</a>
+      <a href="reviews.html"><em>05</em>顧客分享</a>
+      <a href="booking.html" class="is-active"><em>06</em>預約療程</a>
+      <a href="contact.html"><em>07</em>聯絡我們</a>
+    </nav>
+    <div class="menu-aside">
+      <div class="menu-aside__img">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700&q=80"
+             alt="霧氣瀰漫的深綠森林，光線從樹冠縫隙垂直落下" loading="lazy">
+      </div>
+      <div>
+        <b>Visit</b>
+        <p>台北市士林區至善路三段 112 巷 6 號<br>週三至週日 · 19:00 — 02:00</p>
+      </div>
+      <div>
+        <b>Contact</b>
+        <p><a href="tel:+886228610720">02 2861 0720</a><br><a href="mailto:stay@mossandnight.tw">stay@mossandnight.tw</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<section class="phero phero--short">
+  <div class="phero__bg">
+    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1800&q=80"
+         alt="夜間湖面上的一艘小船與滿天星斗，水面映出微弱的光">
+  </div>
+  <div class="phero__in wrap">
+    <nav class="crumb" aria-label="麵包屑">
+      <a href="index.html">首頁</a><i>/</i><span>預約療程</span>
+    </nav>
+    <h1 class="h-xl" style="margin-top:22px">選一個晚上，<br>把時間還給自己</h1>
+    <p class="phero__lead">
+      每晚八位。送出後我們會致電確認，並詢問你的身體狀況。
+      電話確認完成才算預約成功。
+    </p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="split" style="align-items:start;gap:clamp(28px,4.6vw,64px)">
+
+      <div data-reveal>
+        <h2 class="h-lg" style="margin-bottom:10px">預約資訊</h2>
+        <p class="tiny" style="margin-bottom:clamp(24px,3vw,34px)">＊為必填。送出後兩個小時內會接到確認電話。</p>
+
+        <form class="form" data-fake data-success="收到了。我們會在兩小時內致電確認，若你未接到電話，請回撥 02 2861 0720。">
+          <div class="form__row">
+            <div class="field">
+              <label for="b-name">姓名 *</label>
+              <input id="b-name" name="name" type="text" placeholder="林小姐" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 *</label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="b-date">日期 *</label>
+              <input id="b-date" name="date" type="date" data-today required>
+              <small>週三至週日營業，週一週二公休。</small>
+            </div>
+            <div class="field">
+              <label for="b-people">人數</label>
+              <select id="b-people" name="people">
+                <option>1 位</option>
+                <option>2 位（雙人靜室，加價 1,800）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>時段 *</label>
+            <div class="slots" data-slots>
+              <button type="button" class="slot is-on" aria-pressed="true" data-value="19:00"><b>19:00</b><span>剩 3</span></button>
+              <button type="button" class="slot" aria-pressed="false" data-value="19:30"><b>19:30</b><span>剩 2</span></button>
+              <button type="button" class="slot" aria-pressed="false" data-value="21:00"><b>21:00</b><span>剩 1</span></button>
+              <button type="button" class="slot" aria-pressed="false" data-value="21:30"><b>21:30</b><span>剩 4</span></button>
+              <button type="button" class="slot" aria-pressed="false" data-value="23:00"><b>23:00</b><span>剩 5</span></button>
+              <button type="button" class="slot is-full" aria-pressed="false" aria-disabled="true" data-value="23:30"><b>23:30</b><span>已滿</span></button>
+            </div>
+            <input type="hidden" name="slot" value="19:00">
+          </div>
+
+          <div class="field">
+            <label for="b-treat">療程 *</label>
+            <select id="b-treat" name="treat">
+              <option>深夜舒眠 90 分 · NT$ 4,600</option>
+              <option>森林呼吸 120 分 · NT$ 6,200</option>
+              <option>苔夜整夜 180 分 · NT$ 8,600</option>
+              <option>頭頸舒緩 40 分 · NT$ 2,200</option>
+              <option>腰背深層 60 分 · NT$ 3,200</option>
+              <option>孕期舒緩 60 分 · NT$ 3,600</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>力道偏好</label>
+            <div class="slots" data-chipgroup="pressure">
+              <button type="button" class="slot" aria-pressed="false" data-value="輕"><b>輕</b><span>放鬆</span></button>
+              <button type="button" class="slot is-on" aria-pressed="true" data-value="中"><b>中</b><span>一般</span></button>
+              <button type="button" class="slot" aria-pressed="false" data-value="重"><b>重</b><span>深層</span></button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-note">想先告訴我們的事</label>
+            <textarea id="b-note" name="note" rows="4" placeholder="例如：懷孕 24 週、肩頸特別緊、不想被碰到腳、上次按到一半睡著。"></textarea>
+            <small>如果你有特殊狀況（懷孕、傷口、近期手術），請務必寫在這裡。</small>
+          </div>
+
+          <button class="btn btn--solid btn--block" type="submit">送出預約</button>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:18px">
+        <div class="card">
+          <span class="label">How it works</span>
+          <div class="tl" style="margin-top:18px;gap:22px">
+            <div class="tl__item">
+              <span class="tl__time">Step 01</span>
+              <h3 class="h-sm" style="margin:8px 0 6px">送出表單</h3>
+              <p class="muted" style="font-size:13px">系統不會即時保留位置，先搶先贏。</p>
+            </div>
+            <div class="tl__item">
+              <span class="tl__time">Step 02</span>
+              <h3 class="h-sm" style="margin:8px 0 6px">電話確認</h3>
+              <p class="muted" style="font-size:13px">兩小時內致電，確認身體狀況與療程細節。</p>
+            </div>
+            <div class="tl__item">
+              <span class="tl__time">Step 03</span>
+              <h3 class="h-sm" style="margin:8px 0 6px">收到簡訊</h3>
+              <p class="muted" style="font-size:13px">含地址、交通方式、報到時間與注意事項。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="background:rgba(15,26,21,.42)">
+          <span class="label">Notice</span>
+          <p class="muted" style="margin-top:12px;font-size:13px">
+            ・請提前 15 分鐘到<br>
+            ・遲到超過 20 分鐘，療程縮短<br>
+            ・24 小時前取消不收費<br>
+            ・當日未到收取全額<br>
+            ・酒後、發燒、感冒恕不接待
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="label">Prefer to call?</span>
+          <p class="muted" style="margin-top:12px;font-size:13px">
+            如果你不確定該選哪一種療程，直接打電話最快。晚上七點後都有人在。
+          </p>
+          <a class="link" href="tel:+886228610720" style="margin-top:16px">02 2861 0720</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--line">
+  <div class="wrap">
+    <div class="head-c" data-reveal>
+      <span class="label">Not sure yet?</span>
+      <h2 class="h-lg">先看別人的經驗</h2>
+      <p>412 份問卷裡，最常被提到的是「安靜」與「睡著」。</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center" data-reveal>
+      <a class="btn" href="reviews.html">看顧客分享</a>
+      <a class="btn" href="service-detail.html">深夜舒眠說明</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="f-in wrap">
+    <span class="f-orn" aria-hidden="true"></span>
+    <p class="f-mark">苔夜</p>
+    <p class="f-en">Moss &amp; Night · Taipei</p>
+    <nav class="f-links" aria-label="頁尾選單">
+      <a href="index.html">首頁</a>
+      <a href="about.html">療程理念</a>
+      <a href="services.html">療程項目</a>
+      <a href="service-detail.html">深夜舒眠 90 分</a>
+      <a href="portfolio.html">空間環境</a>
+      <a href="reviews.html">顧客分享</a>
+      <a href="booking.html">預約療程</a>
+      <a href="process.html">療程流程</a>
+      <a href="blog.html">療癒筆記</a>
+      <a href="faq.html">常見問題</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <p class="muted" style="max-width:38ch;margin:0 auto">台北市士林區至善路三段 112 巷 6 號<br>週三至週日 · 19:00 — 02:00</p>
+    <div class="f-meta">
+      <span>© <span data-year>2026</span> Moss &amp; Night</span>
+      <a href="tel:+886228610720">02 2861 0720</a>
+      <a href="mailto:stay@mossandnight.tw">stay@mossandnight.tw</a>
+      <span>隱私政策</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

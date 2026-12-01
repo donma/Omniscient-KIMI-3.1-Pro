@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>訂米與導覽｜稻埕農場 Dao Cheng Farm・線上訂購與田間報名</title>
+<meta name="description" content="訂購稻埕農場的米與農產，或報名田間導覽。選品項、數量、配送方式，填寫收件資訊。含運費規則、付款方式與出貨時間。">
+<link rel="canonical" href="https://example.com/templates/template-021-local-farm/booking.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="訂米與導覽｜稻埕農場">
+<meta property="og:description" content="訂購稻埕農場的米與農產，或報名田間導覽。選品項、數量、配送方式，填寫收件資訊。含運費規則、付款方式與出貨時間。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-021-local-farm/booking.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f1e4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Farm","name":"稻埕農場 Dao Cheng Farm","description":"苗栗苑裡的一期稻作農場，3.2 公頃、五塊田，種稻、種菜、養雞。","telephone":"+886-37-861-240","email":"hello@daochengfarm.tw","address":{"@type":"PostalAddress","streetAddress":"苑裡鎮山腳里 12 鄰 68 號","addressLocality":"苗栗縣","postalCode":"358","addressCountry":"TW"},"openingHours":"Sa-Su 09:00-17:00","priceRange":"NT$120-1800"}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"OrderAction","name":"稻埕農場訂購","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-021-local-farm/booking.html"}}</script>
+</head>
+<body class="page-inner">
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ Header ============ -->
+<header class="site-header">
+  <div class="shell">
+    <div class="hdr">
+      <a class="brand" href="index.html" aria-label="稻埕農場 首頁">
+        <span class="brand__cn">稻埕農場</span>
+        <span class="brand__en">Dao Cheng Farm · Miaoli</span>
+      </a>
+
+      <nav class="nav" aria-label="主要選單">
+        <a href="about.html">農場</a>
+        <a href="services.html">農產</a>
+        <a href="process.html">一年農事</a>
+        <a href="portfolio.html">田區</a>
+        <a href="reviews.html">吃過的人</a>
+        <a href="blog.html">田間筆記</a>
+        <a href="contact.html">來訪</a>
+      </nav>
+
+      <div class="hdr__end">
+        <a class="hdr__order" href="booking.html">訂米 / 預約導覽</a>
+      </div>
+
+      <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="開啟選單">
+        <i aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+<span class="progress__label" aria-hidden="true">0%</span>
+
+<!-- ============ Drawer ============ -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <span class="brand">
+      <span class="brand__cn">稻埕農場</span>
+      <span class="brand__en">Dao Cheng Farm · Miaoli</span>
+    </span>
+    <button class="drawer__close" aria-label="關閉選單">
+      <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <nav class="drawer__nav" aria-label="主要選單">
+    <a href="index.html"><em>01</em>首頁</a>
+    <a href="about.html"><em>02</em>農場與人</a>
+    <a href="services.html"><em>03</em>農產品項</a>
+    <a href="service-detail.html"><em>04</em>稻米</a>
+    <a href="portfolio.html"><em>05</em>田區與季節</a>
+    <a href="reviews.html"><em>06</em>吃過的人</a>
+    <a href="faq.html"><em>07</em>常見問題</a>
+    <a href="booking.html" class="is-active"><em>08</em>訂米與導覽</a>
+    <a href="process.html"><em>09</em>一年農事</a>
+    <a href="blog.html"><em>10</em>田間筆記</a>
+    <a href="contact.html"><em>11</em>來訪</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>農場</b>
+    <p>苗栗縣苑裡鎮山腳里 12 鄰 68 號<br>週六、週日 09:00 — 17:00</p>
+    <b style="margin-top:14px">電話</b>
+    <p><a href="tel:+88637861240">037 861 240</a></p>
+    <a class="btn btn--fill btn--block" href="booking.html">訂米 / 預約導覽</a>
+  </div>
+</div>
+
+<main id="main">
+<section class="phead">
+  <div class="shell">
+    <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>訂米與導覽</span></nav>
+    <span class="label">Order / Visit</span>
+    <h1 class="h-xl" style="margin-top:12px">訂米，或來田裡</h1>
+    <p class="phead__sub">
+      訂單成立後我們會回一封 Email 確認，附上匯款帳號。
+      收到匯款後三天內出貨（蔬菜與蛋除外，需配合採收日）。
+    </p>
+    <div class="phead__meta">
+      <div><b>Rice left</b><span>240 包</span></div>
+      <div><b>Ship</b><span>3 個工作日</span></div>
+      <div><b>Free</b><span>滿 NT$ 1,500</span></div>
+      <div><b>Tour</b><span>4 月 / 7 月</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <div class="split" style="align-items:start;gap:clamp(26px,4.4vw,64px)">
+
+      <div data-reveal>
+        <form data-fake data-order data-success="訂單已送出。我們會在一個工作日內寄確認信，附上匯款帳號與出貨日期。">
+          <fieldset>
+            <legend class="label" style="margin-bottom:12px">01 / 選米</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="420" value="white2">
+                <span class="opt__txt"><b>台梗九號白米 · 2kg</b><span>2025 年 7 月收割</span></span>
+                <span class="num">NT$ 420</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="980" value="white5">
+                <span class="opt__txt"><b>台梗九號白米 · 5kg</b><span>家庭號 · 免運</span></span>
+                <span class="num">NT$ 980</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="400" value="brown2">
+                <span class="opt__txt"><b>台南 16 號糙米 · 2kg</b><span>需冷藏</span></span>
+                <span class="num">NT$ 400</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="760" value="combo">
+                <span class="opt__txt"><b>白米 + 糙米組合</b><span>各 2kg · 省 60 元</span></span>
+                <span class="num">NT$ 760</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset style="margin-top:20px">
+            <legend class="label" style="margin-bottom:12px">02 / 加購（產季限定）</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="180" value="egg">
+                <span class="opt__txt"><b>放牧雞蛋 · 10 顆</b><span>每日撿 · 附撿蛋日期</span></span>
+                <span class="num">NT$ 180</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="680" value="veg">
+                <span class="opt__txt"><b>季節蔬菜箱</b><span>6 — 8 樣 · 8 — 10 月限定</span></span>
+                <span class="num">NT$ 680</span>
+              </label>
+              <label class="opt">
+                <input type="checkbox" name="item" data-price="160" value="cracker">
+                <span class="opt__txt"><b>米餅 · 120g</b><span>冬季限定 · 12 — 2 月</span></span>
+                <span class="num">NT$ 160</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row" style="margin-top:22px">
+            <div class="field">
+              <label for="b-name">姓名 <b>*</b></label>
+              <input id="b-name" name="name" type="text" placeholder="王小明" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 <b>*</b></label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-email">Email <b>*</b></label>
+            <input id="b-email" name="email" type="email" placeholder="you@example.com" required>
+            <small>確認信會寄到這裡，請填常用信箱。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-addr">收件地址 <b>*</b></label>
+            <input id="b-addr" name="addr" type="text" placeholder="台北市大安區泰順街 40 巷 12 號 3 樓" required>
+            <small>本島與離島皆可寄，離島運費另計。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-qty">每項數量</label>
+            <select id="b-qty" name="qty">
+              <option value="1">1 份</option>
+              <option value="2">2 份</option>
+              <option value="3">3 份</option>
+              <option value="5">5 份</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="b-note">備註</label>
+            <textarea id="b-note" name="note" rows="3" placeholder="例如：需要統編、指定到貨日、米要碾脆一點、雞蛋請多包一層。"></textarea>
+          </div>
+
+          <div style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;display:flex;justify-content:space-between;align-items:baseline">
+            <span class="label" style="margin:0">小計 · <span data-count>0</span> 項</span>
+            <span class="num" style="font-size:1.7rem">NT$ <span data-total>0</span></span>
+          </div>
+
+          <p class="form-note" style="margin-top:10px">
+            運費另計：本島 80 元，滿 1,500 元免運。確認信會列出含運總額。
+          </p>
+
+          <button class="btn btn--fill btn--lg btn--block" type="submit" style="margin-top:8px">送出訂單</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:18px">
+        <div id="tour">
+          <span class="label">02 / Farm tour</span>
+          <h2 class="h-md" style="margin:10px 0 10px">田間導覽</h2>
+          <p class="muted" style="font-size:13.5px">
+            每年兩次，插秧（4 月）與收割（7 月），每次 30 人。
+            這不是體驗活動，是真的幫忙。會給你工作手套與割稻刀。
+          </p>
+          <table class="tbl" style="margin-top:12px">
+            <thead><tr><th scope="col">場次</th><th class="n" scope="col">名額</th><th class="n" scope="col">費用</th></tr></thead>
+            <tbody>
+              <tr><td>4 月 · 插秧</td><td class="n">剩 8 位</td><td class="n">免費</td></tr>
+              <tr><td>7 月 · 收割</td><td class="n">剩 14 位</td><td class="n">免費</td></tr>
+            </tbody>
+          </table>
+          <p class="tiny" style="margin-top:10px">
+            報名請在備註欄寫「導覽 + 場次 + 人數」。我們會另外回信確認。
+          </p>
+        </div>
+
+        <div class="crate">
+          <span class="label">Payment</span>
+          <h3 class="h-sm" style="margin:10px 0 8px">付款方式</h3>
+          <p class="muted" style="font-size:13px">
+            匯款（確認信附帳號）。收到匯款後三個工作日內出貨。
+            蔬菜與雞蛋配合採收日，可能會晚幾天。
+            我們沒有信用卡、沒有貨到付款、沒有超商取貨。
+          </p>
+        </div>
+
+        <div class="crate" style="background:var(--wheat-pale)">
+          <span class="label">Rice now</span>
+          <p class="muted" style="font-size:13px;margin-top:8px">
+            2025 年 7 月收割的米，現在還有 240 包（2kg 計）。
+            賣完就要等 2026 年 8 月。
+          </p>
+          <a class="link" href="services.html" style="margin-top:12px">看全部品項</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper2 sec--line">
+  <div class="shell">
+    <div class="chap">
+      <div class="chap__txt">
+        <span class="label">03 / After you order</span>
+        <h2 class="h-lg">送出之後</h2>
+      </div>
+    </div>
+    <div class="grid g-3">
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>01 · 一個工作日內收到確認信</dt>
+          <dd>信裡有匯款帳號、總金額（含運）與預計出貨日。如果品項已售完，我們會直接告訴你。</dd>
+        </div>
+      </div>
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>02 · 匯款後回信</dt>
+          <dd>回信告知帳號後五碼即可。我們對到帳就安排出貨，不會另外通知。</dd>
+        </div>
+      </div>
+      <div class="vlist" style="border-top:1px solid var(--line)">
+        <div class="vlist__row" style="grid-template-columns:1fr">
+          <dt>03 · 收到米</dt>
+          <dd>米袋上有手寫標籤，寫著田區與碾米日期。開封後請放密封罐或冷藏。</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ Footer · harvest calendar ============ -->
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <span class="brand">
+          <span class="brand__cn">稻埕農場</span>
+          <span class="brand__en">Dao Cheng Farm · Miaoli</span>
+        </span>
+        <p>
+          苗栗苑裡的一期稻作農場。3.2 公頃、五塊田，
+          種稻、種菜、養 120 隻雞。每年七月收割。
+        </p>
+      </div>
+      <div class="foot__col">
+        <h4>看</h4>
+        <a href="services.html">農產品項</a>
+        <a href="service-detail.html">稻米</a>
+        <a href="portfolio.html">田區與季節</a>
+        <a href="process.html">一年農事</a>
+      </div>
+      <div class="foot__col">
+        <h4>認識</h4>
+        <a href="about.html">農場與人</a>
+        <a href="reviews.html">吃過的人</a>
+        <a href="blog.html">田間筆記</a>
+        <a href="faq.html">常見問題</a>
+      </div>
+      <div class="foot__col">
+        <h4>聯絡</h4>
+        <p>苗栗縣苑裡鎮山腳里 12 鄰 68 號</p>
+        <a href="tel:+88637861240">037 861 240</a>
+        <a href="mailto:hello@daochengfarm.tw">hello@daochengfarm.tw</a>
+        <a href="booking.html">訂米 / 導覽</a>
+      </div>
+    </div>
+
+    <div class="foot__cal">
+      <h4>年度產季表 · 2026</h4>
+      <table class="cal">
+        <thead>
+          <tr>
+            <th scope="col">作物</th>
+            <th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th>
+            <th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th>
+            <th scope="col">9</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>稻米（台梗九號）</td>
+            <td class="off">·</td><td class="off">·</td><td class="on"><span></span></td><td class="on"><span></span></td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+          </tr>
+          <tr>
+            <td>蔬菜（葉菜 / 根莖）</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="on"><span></span></td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="off">·</td><td class="off">·</td>
+          </tr>
+          <tr>
+            <td>放牧雞蛋</td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td><td class="on"><span></span></td>
+          </tr>
+          <tr>
+            <td>米餅 / 米香</td>
+            <td class="on"><span></span></td><td class="on"><span></span></td><td class="off">·</td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="on"><span></span></td>
+          </tr>
+          <tr>
+            <td>綠肥（田菁 / 油菜）</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="on"><span></span></td><td class="on"><span></span></td>
+          </tr>
+          <tr>
+            <td>田間導覽</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="on"><span></span></td>
+            <td class="off">·</td><td class="off">·</td><td class="on"><span></span></td><td class="off">·</td>
+            <td class="off">·</td><td class="off">·</td><td class="off">·</td><td class="off">·</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span data-year>2026</span> 稻埕農場 Dao Cheng Farm · 苗栗縣苑裡鎮</span>
+      <nav aria-label="頁尾選單">
+        <a href="faq.html">常見問題</a>
+        <a href="booking.html">訂米</a>
+        <a href="contact.html">來訪</a>
+        <a href="#main">回到頂端</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

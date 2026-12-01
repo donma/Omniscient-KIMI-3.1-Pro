@@ -1,0 +1,30 @@
+{
+  "id": "template-006",
+  "name": "AI SaaS — Bento Grid 深色科技",
+  "industryCategory": "科技商務",
+  "industry": ["AI SaaS", "SaaS 平台", "B2B 軟體", "AI 工具", "科技新創"],
+  "colors": ["深色底", "科技漸層", "藍紫光暈", "青綠點綴", "近黑 #05060a"],
+  "backgroundMode": "dark",
+  "features": [
+    "首屏 Bento 網格（7 格不同尺寸）",
+    "AI 指令 → 回應假打字動畫",
+    "指令實驗室三情境切換（純 JS）",
+    "浮動膠囊毛玻璃導覽",
+    "即時數據卡與計數動畫",
+    "六模組 Feature Bento",
+    "方案比較表（非 Bootstrap 外觀）",
+    "客戶案例篩選器",
+    "FAQ accordion",
+    "表單假送出與成功提示",
+    "SoftwareApplication Schema",
+    "整合品牌 Marquee",
+    "圖片豐富（30 張）"
+  ],
+  "layout": ["Bento Grid 現代資訊版", "格狀模組組裝", "深色漸層科技感", "資訊密度中高"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

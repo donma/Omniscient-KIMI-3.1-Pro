@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>預約 Demo｜30 分鐘線上實機示範・銳界資安 VEILGRID</title>
+<meta name="description" content="預約銳界資安 30 分鐘線上 Demo：以模擬企業環境示範從偵測、告警分級到端點隔離的完整流程。填寫表單後一個工作天內確認時段，可選擇國語或英語進行，不需準備環境。">
+<link rel="canonical" href="https://example.com/templates/template-002-cyber-security/booking.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="預約 Demo｜銳界資安 VEILGRID">
+<meta property="og:description" content="30 分鐘線上實機示範，不需準備環境。填表後一個工作天內確認。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-002-cyber-security/booking.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "銳界資安線上 Demo",
+  "serviceType": "Product Demonstration",
+  "provider": { "@type": "Organization", "name": "銳界資安 VEILGRID", "telephone": "+886-2-7712-3456" },
+  "description": "30 分鐘線上實機示範，以模擬企業環境展示偵測、告警分級與端點隔離流程。",
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://example.com/templates/template-002-cyber-security/booking.html",
+      "inLanguage": "zh-TW",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    },
+    "result": { "@type": "Reservation", "name": "線上 Demo 預約" }
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<div class="utilbar">
+  <div class="shell utilbar__in">
+    <div class="utilbar__left">
+      <span class="utilbar__status"><i></i><span>全平台運作正常</span></span>
+      <span class="utilbar__sep"></span>
+      <span class="utilbar__mid">SOC 24/7 · 台北 · 新加坡 · 東京</span>
+    </div>
+    <div class="utilbar__right">
+      <a href="tel:+886277123456">+886 2 7712 3456</a>
+      <a href="contact.html">客戶支援入口</a>
+      <span class="utilbar__lang">繁中</span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="index.html" aria-label="銳界資安 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+          <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+    </a>
+    <nav class="nav__menu" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html">解決方案</a>
+      <a href="about.html">產品特色</a>
+      <a href="portfolio.html">成功案例</a>
+      <a href="blog.html">資源中心</a>
+      <a href="booking.html" class="is-active">預約 Demo</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <div class="nav__right">
+      <a class="nav__login" href="contact.html">客戶登入</a>
+      <a class="nav__cta" href="booking.html">預約 Demo
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" width="12" height="12"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Navigation · 銳界資安</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="services.html"><small>02</small>解決方案</a>
+    <a href="about.html"><small>03</small>產品特色</a>
+    <a href="portfolio.html"><small>04</small>成功案例</a>
+    <a href="blog.html"><small>05</small>資源中心</a>
+    <a href="booking.html"><small>06</small>預約 Demo</a>
+    <a href="contact.html"><small>07</small>聯絡我們</a>
+    <a href="service-detail.html"><small>08</small>零信任架構</a>
+    <a href="reviews.html"><small>09</small>客戶證言</a>
+    <a href="process.html"><small>10</small>導入流程</a>
+    <a href="faq.html"><small>11</small>常見問題</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="tel:+886277123456">+886 2 7712 3456</a>
+    <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+    <span>台北市信義區信義路五段 7 號 18 樓</span>
+    <span>24/7 事件通報：SOC 值班專線</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>預約 Demo</span></nav>
+      <span class="sec-head__no" style="margin-top:18px;display:block">DEMO / 預約實機示範</span>
+      <h1>三十分鐘，<br>看我們<em>真的怎麼做</em></h1>
+      <p class="lede">
+        不用投影片。Demo 全程使用一個模擬的中型企業環境，從攻擊發生到處置完成的每一步都會實際操作給你看。
+        你不需要準備任何環境，也不用先決定要不要買。
+      </p>
+      <div class="page-head__meta">
+        <div>Duration<b>30 分鐘</b></div>
+        <div>Format<b>線上 / 到場</b></div>
+        <div>Language<b>國語 / English</b></div>
+        <div>Response<b>1 個工作天</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="form-h">
+    <div class="shell">
+      <div class="with-side">
+
+        <div>
+          <h2 class="h2" id="form-h" style="margin-bottom:10px">預約表單</h2>
+          <p class="small" style="margin-bottom:26px">
+            填寫以下資訊，我們會在一個工作天內以電話或郵件確認時段。
+            標記 <b style="color:var(--alert)">*</b> 為必填欄位。
+          </p>
+
+          <form class="form" data-fake data-success="已收到您的預約需求。我們會在一個工作天內（週一至週五 09:00–18:00）以電話或郵件與您確認時段。" novalidate>
+
+            <div class="field--2">
+              <div class="field">
+                <label for="name">姓名 <b>*</b></label>
+                <input id="name" name="name" type="text" placeholder="您的姓名" required>
+              </div>
+              <div class="field">
+                <label for="title">職稱 <b>*</b></label>
+                <input id="title" name="title" type="text" placeholder="例如：資訊部經理" required>
+              </div>
+            </div>
+
+            <div class="field--2">
+              <div class="field">
+                <label for="company">公司名稱 <b>*</b></label>
+                <input id="company" name="company" type="text" placeholder="公司或組織全名" required>
+              </div>
+              <div class="field">
+                <label for="industry">所屬產業 <b>*</b></label>
+                <select id="industry" name="industry" required>
+                  <option value="">請選擇產業</option>
+                  <option>製造業（含高科技與傳統製造）</option>
+                  <option>金融業（銀行、保險、證券）</option>
+                  <option>醫療與生技</option>
+                  <option>零售與物流</option>
+                  <option>軟體與網路服務</option>
+                  <option>政府與公部門</option>
+                  <option>教育與研究機構</option>
+                  <option>其他</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field--2">
+              <div class="field">
+                <label for="email">公司信箱 <b>*</b></label>
+                <input id="email" name="email" type="email" placeholder="you@company.com" required>
+              </div>
+              <div class="field">
+                <label for="phone">聯絡電話 <b>*</b></label>
+                <input id="phone" name="phone" type="tel" placeholder="02 2345 6789 或 0912 345 678" required>
+              </div>
+            </div>
+
+            <div class="field--2">
+              <div class="field">
+                <label for="size">端點數量 <b>*</b></label>
+                <select id="size" name="size" required>
+                  <option value="">請選擇規模</option>
+                  <option>少於 50 台</option>
+                  <option>50–200 台</option>
+                  <option>200–500 台</option>
+                  <option>500–1,500 台</option>
+                  <option>1,500–5,000 台</option>
+                  <option>5,000 台以上</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="format">進行方式 <b>*</b></label>
+                <select id="format" name="format" required>
+                  <option>線上會議（Teams / Google Meet）</option>
+                  <option>到場示範（台北市）</option>
+                  <option>到場示範（其他縣市）</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field--2">
+              <div class="field">
+                <label for="date">希望日期</label>
+                <input id="date" name="date" type="date">
+              </div>
+              <div class="field">
+                <label for="time">希望時段</label>
+                <select id="time" name="time">
+                  <option value="">不指定</option>
+                  <option>上午 09:00–12:00</option>
+                  <option>下午 13:30–17:00</option>
+                  <option>傍晚 17:00–18:30</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>最想了解的模組（可複選）</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox" name="mod" value="ztna">零信任存取（ZTNA）</label>
+                <label class="check"><input type="checkbox" name="mod" value="edr">端點偵測回應（EDR）</label>
+                <label class="check"><input type="checkbox" name="mod" value="soc">24/7 託管監控（SOC）</label>
+                <label class="check"><input type="checkbox" name="mod" value="cspm">雲端態勢管理</label>
+                <label class="check"><input type="checkbox" name="mod" value="ir">事件應變與鑑識</label>
+                <label class="check"><input type="checkbox" name="mod" value="aware">員工安全意識</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="note">目前遇到的狀況或想問的問題</label>
+              <textarea id="note" name="note" placeholder="例如：我們今年被要求通過 ISO 27001，但不知道從哪裡開始；或：上個月發生一次釣魚事件，想了解怎麼防。"></textarea>
+            </div>
+
+            <label class="check" style="align-items:flex-start">
+              <input type="checkbox" name="agree" required style="margin-top:3px">
+              <span>我同意銳界資安依<a href="faq.html" style="color:var(--signal)">隱私政策</a>處理本次填寫的聯絡資訊，僅用於聯繫與安排示範。</span>
+            </label>
+
+            <div class="form-ok" role="status"></div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px">
+              <button class="btn btn--solid" type="submit">送出預約需求</button>
+              <span class="form__note">送出後不會立即扣款或簽約，僅安排一次對談。</span>
+            </div>
+          </form>
+
+          <h2 class="h2" style="margin:clamp(34px,4.4vw,50px) 0 18px">Demo 會看到什麼</h2>
+          <div class="flist">
+            <div class="flist__item">
+              <span>01</span>
+              <div>
+                <h4>一次完整的攻擊模擬（8 分鐘）</h4>
+                <p>模擬釣魚郵件 → 憑證竊取 → 橫向移動 → 資料外傳嘗試，全程在同一個時間軸上呈現。</p>
+              </div>
+            </div>
+            <div class="flist__item">
+              <span>02</span>
+              <div>
+                <h4>告警如何被收斂與分級（7 分鐘）</h4>
+                <p>同一事件在傳統 SIEM 會產生 40 則告警，在我們的系統裡只有 1 則，並附上完整脈絡。</p>
+              </div>
+            </div>
+            <div class="flist__item">
+              <span>03</span>
+              <div>
+                <h4>值班工程師的處置流程（10 分鐘）</h4>
+                <p>包含隔離、通知、證據保全與客戶確認的實際操作，以及誤判時如何回退。</p>
+              </div>
+            </div>
+            <div class="flist__item">
+              <span>04</span>
+              <div>
+                <h4>報告與後續（5 分鐘）</h4>
+                <p>事件結案報告的實際樣貌，以及月度風險報告會呈現哪些指標。</p>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="h2" style="margin:clamp(34px,4.4vw,50px) 0 18px">預約須知</h2>
+          <div class="prose">
+            <ul>
+              <li><b>對象：</b>企業內部 IT、資安、法遵或管理職人員。學生或個人研究者歡迎來信另約時間。</li>
+              <li><b>人數：</b>建議 1–5 人，可邀請跨部門同事一起參加，我們會在問答時間保留 5 分鐘。</li>
+              <li><b>保密：</b>示範環境為模擬資料，不涉及任何客戶真實資訊。若需簽署 NDA，請於備註欄註明。</li>
+              <li><b>費用：</b>免費。我們不收取任何 Demo 費用，也不會在示範後強迫推銷。</li>
+              <li><b>取消：</b>如需改期，請於前一天來信或來電告知即可。</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="side" aria-label="預約資訊">
+          <div class="side-box">
+            <h4>時段安排</h4>
+            <dl>
+              <div><dt>平日</dt><dd>09:00 – 18:00</dd></div>
+              <div><dt>週末</dt><dd>需提前預約</dd></div>
+              <div><dt>確認時間</dt><dd>1 個工作天內</dd></div>
+              <div><dt>進行長度</dt><dd>30 分鐘（含 5 分鐘問答）</dd></div>
+            </dl>
+          </div>
+
+          <div class="side-box">
+            <h4>直接聯繫</h4>
+            <dl>
+              <div><dt>業務專線</dt><dd><a href="tel:+886277123456" style="color:var(--signal)">+886 2 7712 3456</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:demo@veilgrid.example" style="color:var(--text-2)">demo@veilgrid.example</a></dd></div>
+              <div><dt>地址</dt><dd>台北市信義區信義路五段 7 號 18 樓</dd></div>
+            </dl>
+          </div>
+
+          <div class="side-box">
+            <h4>已經有明確需求？</h4>
+            <p class="small" style="margin-bottom:12px">
+              如果你已經有具體的模組與規模，可以直接索取正式報價，跳過 Demo 階段。
+            </p>
+            <a class="btn btn--ghost btn--wide" href="contact.html">索取正式報價</a>
+          </div>
+
+          <div class="side-box">
+            <h4>想先讀資料？</h4>
+            <dl>
+              <div><dt>白皮書</dt><dd><a href="blog.html" style="color:var(--text-2)">零信任導入指南</a></dd></div>
+              <div><dt>案例</dt><dd><a href="portfolio.html" style="color:var(--text-2)">8 個產業實戰</a></dd></div>
+              <div><dt>常見問題</dt><dd><a href="faq.html" style="color:var(--text-2)">14 題完整解答</a></dd></div>
+            </dl>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+              <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+        </a>
+        <p>台灣資安服務公司，2014 年成立。以零信任架構、端點偵測與 24/7 SOC，替中大型企業把攻擊轉換成可追蹤的數據。</p>
+        <div class="footer__badges"><span>ISO 27001</span><span>SOC 2</span><span>NIST CSF</span></div>
+      </div>
+      <div class="footer__col">
+        <h4>Solutions</h4>
+        <a href="services.html">解決方案總覽</a>
+        <a href="service-detail.html">零信任架構</a>
+        <a href="services.html">端點偵測回應</a>
+        <a href="services.html">雲端態勢管理</a>
+        <a href="services.html">事件應變鑑識</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">關於銳界</a>
+        <a href="portfolio.html">成功案例</a>
+        <a href="reviews.html">客戶證言</a>
+        <a href="process.html">導入流程</a>
+        <a href="blog.html">資源中心</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+886277123456">+886 2 7712 3456</a>
+        <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+        <p>台北市信義區信義路五段 7 號 18 樓</p>
+        <p style="margin-top:8px;color:var(--signal);font-family:var(--ff-mono);font-size:10.5px">24/7 事件通報專線</p>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> VEILGRID Security Inc. 銳界資安股份有限公司</span>
+      <nav aria-label="法務連結">
+        <a href="faq.html">服務條款</a><a href="faq.html">隱私政策</a><a href="faq.html">責任揭露政策</a><a href="contact.html">資安事件通報</a>
+      </nav>
+      <span class="footer__status"><i></i>All systems operational</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂部">
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

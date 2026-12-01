@@ -1,0 +1,30 @@
+{
+  "id": "template-013",
+  "name": "Beauty Studio",
+  "industryCategory": "美妝美業",
+  "industry": ["美妝美業", "肌膚管理", "美容沙龍", "SPA 舒壓", "頭皮養護"],
+  "colors": ["淺色底", "奶茶色", "米白奶油", "深棕文字", "墨綠 LINE 按鈕"],
+  "backgroundMode": "light",
+  "features": [
+    "左右分割人像首屏",
+    "價目表三欄列表（療程 / 時間 / 價格）",
+    "手機版價目表 accordion",
+    "預約三步驟說明",
+    "LINE 預約為主 CTA",
+    "療程項目 svc 橫列卡",
+    "作品分類篩選 chips",
+    "顧客回饋評分摘要",
+    "FAQ accordion",
+    "預約表單假送出（含 chip 選項）",
+    "部落格文章列表",
+    "交通說明與地圖示意",
+    "BeautySalon Schema"
+  ],
+  "layout": ["左右分割 Split Layout", "柔和圓角卡片", "淺色底奶茶色系", "直式人像主圖"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

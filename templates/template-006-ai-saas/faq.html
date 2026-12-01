@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常見問題｜HALO AI 的資安、定價、導入與使用限制</title>
+<meta name="description" content="HALO AI 常見問題 12 題：資料存放位置、是否用客戶資料訓練模型、SSO 與權限如何運作、辨識準確率、方案怎麼選、導入要多久、合約與退訂規則。">
+<link rel="canonical" href="https://example.com/templates/template-006-ai-saas/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="常見問題｜HALO AI">
+<meta property="og:description" content="資安、定價、導入與使用限制，12 題一次講清楚。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-006-ai-saas/faq.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"HALO AI 的資料存在哪裡？","acceptedAnswer":{"@type":"Answer","text":"標準方案儲存在 AWS 東京區域（ap-northeast-1），可選擇改為台灣地區節點。Enterprise 方案支援私有雲與地端部署，資料完全不離開客戶機房。"}},
+    {"@type":"Question","name":"你們會用我們的資料訓練模型嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。預設情況下所有客戶資料只用於當次推論，不進入任何訓練集。若你需要客製模型微調，會另外簽署授權書並明定資料範圍與保留期限。"}},
+    {"@type":"Question","name":"沒有 SSO 也能用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。Starter 方案支援 Email 邀請與本地帳號。但 Team 以上方案我們強烈建議接上 SSO，因為權限繼承是 HALO 檢索層的核心設計。"}},
+    {"@type":"Question","name":"繁體中文的辨識準確率是多少？","acceptedAnswer":{"@type":"Answer","text":"在我們的內部測試集（240 小時台灣企業會議）中，講者分離準確率為 96.2%，字詞錯誤率為 6.8%。中英夾雜的句子錯誤率會略高，約 9.4%。"}},
+    {"@type":"Question","name":"開會時 HALO 是以什麼身分加入？","acceptedAnswer":{"@type":"Answer","text":"以虛擬與會者身分加入，需要會議主持人授權。它會在會議中顯示為「HALO AI」並在開始時發出提示音，所有與會者都會看到它已加入。"}},
+    {"@type":"Question","name":"可以只買會議摘要，不要其他模組嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，Starter 方案就是以會議與文件比對為主。但我們發現多數團隊用三個月後會想加知識檢索，因為會議產出的決策需要被找得到才有價值。"}},
+    {"@type":"Question","name":"導入大概要多久？","acceptedAnswer":{"@type":"Answer","text":"平均 11 天從簽約到全員上線。最花時間的是權限盤點（2–4 天）與種子團隊試跑（7–10 天），這兩段可以並行。"}},
+    {"@type":"Question","name":"方案買太大可以換嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，隨時可降級，次一期生效。試用期結束前我們會主動寄一封「依你的實際用量建議哪個方案」的信。如果你們用量低於 20 小時／月，我們會直接建議不要買。"}},
+    {"@type":"Question","name":"有合約綁約嗎？","acceptedAnswer":{"@type":"Answer","text":"月繳方案不綁約，可隨時取消。年繳方案為 12 個月合約但享 2 個月折扣，中途取消按剩餘月份比例退款（需提前 30 天通知）。"}},
+    {"@type":"Question","name":"支援哪些語言？","acceptedAnswer":{"@type":"Answer","text":"目前支援繁體中文、英語，以及中英夾雜的混合語句。日文與韓文的辨識在 2026 Q3 才會進入 beta。簡體中文可以用，但詞庫與語氣模型是針對繁體與台灣用語調校的。"}},
+    {"@type":"Question","name":"如果 AI 抓錯待辦怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"每一條待辦都有信心分數與時間軸連結。低於 0.72 的不會自動寫入 Jira，而是進入待確認佇列。你可以一鍵刪除或修改，系統會記住你的偏好並調整後續判斷。"}},
+    {"@type":"Question","name":"可以匯出所有資料嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。管理後台支援匯出逐字稿、摘要、待辦與稽核紀錄，格式包含 Markdown、CSV 與 JSON。取消訂閱後 30 天內仍可匯出，之後依合約刪除。"}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="pill">
+    <a class="brand" href="index.html" aria-label="HALO AI 首頁">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+      <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+    </a>
+    <nav class="pill__links" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html">產品功能</a>
+      <a href="process.html">解決方案</a>
+      <a href="portfolio.html">客戶案例</a>
+      <a href="services.html#pricing">定價方案</a>
+      <a href="blog.html">技術文件</a>
+      <a href="booking.html">免費試用</a>
+    </nav>
+    <a class="pill__cta" href="booking.html">預約 Demo</a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Menu · HALO AI 團隊智慧工作台</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>關於 HALO</a>
+    <a href="services.html"><small>03</small>產品功能</a>
+    <a href="service-detail.html"><small>04</small>會議摘要</a>
+    <a href="process.html"><small>05</small>解決方案</a>
+    <a href="portfolio.html"><small>06</small>客戶案例</a>
+    <a href="reviews.html"><small>07</small>客戶評價</a>
+    <a href="services.html#pricing"><small>08</small>定價方案</a>
+    <a href="booking.html"><small>09</small>預約 Demo</a>
+    <a href="faq.html"><small>10</small>常見問題</a>
+    <a href="blog.html"><small>11</small>技術文件</a>
+    <a href="contact.html"><small>12</small>聯絡我們</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+    <a href="tel:+886277001688">02 7700 1688</a>
+    <span>台北市信義區松高路 1 號 12 樓</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell page-head__inner">
+      <div>
+        <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><i>/</i><span>常見問題</span></nav>
+        <h1>十二個問題，<br>包含那些我們不擅長的。</h1>
+        <p class="lede" style="margin-top:16px">
+          我們的業務不太會用「取決於您的需求」回答問題。以下是實際數字與實際限制。
+          如果這裡沒有你要的答案，直接寫信來，我們會回，而且會把答案補進這一頁。
+        </p>
+      </div>
+      <div class="page-head__side">
+        <dl>
+          <div><dt>Questions</dt><dd>12</dd></div>
+          <div><dt>Topics</dt><dd>資安 / 定價 / 導入</dd></div>
+          <div><dt>Last update</dt><dd>2026.02</dd></div>
+          <div><dt>Reply time</dt><dd>1 個工作天</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell" style="max-width:940px">
+
+      <div style="margin-bottom:26px">
+        <span class="label">Group 01 · 資料與資安</span>
+      </div>
+      <div class="faq" id="security">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>HALO AI 的資料存在哪裡？</button>
+          <div class="faq__a"><p>標準方案儲存在 AWS 東京區域（ap-northeast-1），你可以選擇改為台灣地區節點，延遲會降低約 15 毫秒。Enterprise 方案支援私有雲（你的 AWS / Azure / GCP 帳號）與地端部署，資料完全不離開客戶機房。所有資料在靜態時以 AES-256 加密，傳輸使用 TLS 1.3。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>你們會用我們的資料訓練模型嗎？</button>
+          <div class="faq__a"><p>不會。預設情況下所有客戶資料只用於當次推論，不會進入任何訓練集，也不會與其他客戶的資料混合。若你需要客製模型微調（例如產業專用術語），我們會另外簽署授權書，明定資料範圍、訓練用途與保留期限，訓練完成後原始資料在 30 天內刪除。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>沒有 SSO 也能用嗎？</button>
+          <div class="faq__a"><p>可以。Starter 方案支援 Email 邀請與本地帳號，適合還沒有 SSO 的小型團隊。但 Team 以上方案我們強烈建議接上 SSO（支援 Google Workspace、Microsoft Entra ID、Okta），因為權限繼承是 HALO 檢索層的核心設計——沒有 SSO，我們只能用人工維護的存取清單，出錯機率會提高。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>開會時 HALO 是以什麼身分加入？</button>
+          <div class="faq__a"><p>以虛擬與會者身分加入，需要會議主持人授權。它會在與會者清單中顯示為「HALO AI」，並在開始錄音時發出提示音，所有與會者都會看到它已加入。若會議中有外部賓客，主持人可以選擇暫停錄音或改為會後上傳錄音檔。</p></div>
+        </div>
+      </div>
+
+      <div style="margin:44px 0 26px">
+        <span class="label">Group 02 · 功能與準確率</span>
+      </div>
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>繁體中文的辨識準確率是多少？</button>
+          <div class="faq__a"><p>在我們的內部測試集（240 小時台灣企業會議錄音）中，講者分離準確率為 96.2%，字詞錯誤率為 6.8%。中英夾雜的句子錯誤率會略高，約 9.4%，主要錯在產品代號與縮寫上。匯入你們的內部詞庫後，這部分通常可以降到 3% 以下。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>如果 AI 抓錯待辦怎麼辦？</button>
+          <div class="faq__a"><p>每一條待辦都有信心分數與時間軸連結，點一下可以聽原始對話。低於 0.72 的不會自動寫入 Jira，而是進入「待確認」佇列，由主持人一鍵核可或刪除。你的修改會被記錄下來，系統會依你的偏好調整後續判斷——通常在 2–3 週後，誤判率會明顯下降。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>支援哪些語言？</button>
+          <div class="faq__a"><p>目前支援繁體中文、英語，以及中英夾雜的混合語句（例如「這個 OKR 的 owner 是誰」）。日文與韓文的辨識預計在 2026 Q3 進入 beta。簡體中文可以使用，但詞庫與語氣模型是針對繁體與台灣用語調校的，某些中國大陸的慣用語可能辨識不佳。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>可以只買會議摘要，不要其他模組嗎？</button>
+          <div class="faq__a"><p>可以，Starter 方案就是以會議與文件比對為主，沒有客服副駕與決策儀表板。但我們發現多數團隊用三個月後會想加知識檢索，因為會議產出的決策如果找不回來，等於沒有記錄。你可以先買 Starter，之後隨時升級。</p></div>
+        </div>
+      </div>
+
+      <div style="margin:44px 0 26px">
+        <span class="label">Group 03 · 定價與合約</span>
+      </div>
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>方案買太大可以換嗎？</button>
+          <div class="faq__a"><p>可以，隨時可降級，次一期生效。試用期結束前我們會主動寄一封「依你的實際用量，建議哪個方案」的信。如果你們的會議量低於每月 20 小時，我們會直接建議不要買 Team 方案——這是我們的責任，不是你的錯。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>有合約綁約嗎？</button>
+          <div class="faq__a"><p>月繳方案不綁約，可隨時取消，當期結束即停止服務。年繳方案為 12 個月合約，但享 2 個月折扣（約 17% off）。年繳中途取消需提前 30 天通知，按剩餘月份比例退款，已使用月份的折扣會依比例回扣。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>可以匯出所有資料嗎？</button>
+          <div class="faq__a"><p>可以。管理後台支援匯出逐字稿、摘要、待辦、稽核紀錄與使用量報表，格式包含 Markdown、CSV 與 JSON。取消訂閱後 30 天內仍可登入匯出，之後依合約條款刪除。我們不會把你的資料留在手上當談判籌碼。</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false"><i aria-hidden="true"></i>導入大概要多久？</button>
+          <div class="faq__a"><p>平均 11 天從簽約到全員上線。最花時間的是權限盤點（2–4 天）與種子團隊試跑（7–10 天），這兩段可以並行。如果貴公司的 SSO 群組本來就整理得很乾淨，最快 6 天可以完成。完整流程與每階段交付物請見<a href="process.html" style="color:var(--cyan);border-bottom:1px solid rgba(55,224,208,.4)">導入流程</a>。</p></div>
+        </div>
+      </div>
+
+      <div class="card mt-l" style="border-color:rgba(91,140,255,.35)">
+        <span class="card__no">STILL STUCK?</span>
+        <h3>這裡沒有你要的答案？</h3>
+        <p>寫信到 hello@haloai.tw，標題加「FAQ」，我們會在一個工作天內回覆。如果問題有普遍性，我們會直接補進這一頁並標註日期。</p>
+        <a class="btn btn--sm mt-s" href="contact.html">前往聯絡頁</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#05060a" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V9M9 19V5M14 16V8M19 13v-2"/></svg></span>
+          <span class="brand__txt"><span class="brand__name">HALO<span>·</span>AI</span><span class="brand__sub">Team Intelligence Workspace</span></span>
+        </a>
+        <p>為繁體中文團隊設計的 AI 智慧工作台。把會議、客服與文件裡的知識，變成每天都能直接使用的答案。</p>
+        <a class="email" href="mailto:hello@haloai.tw">hello@haloai.tw</a>
+      </div>
+      <div class="footer__col"><h4>Product</h4><ul><li><a href="services.html">產品功能</a></li><li><a href="service-detail.html">會議摘要</a></li><li><a href="services.html#pricing">定價方案</a></li><li><a href="process.html">導入流程</a></li><li><a href="faq.html">常見問題</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">關於 HALO</a></li><li><a href="portfolio.html">客戶案例</a></li><li><a href="reviews.html">客戶評價</a></li><li><a href="contact.html">聯絡我們</a></li><li><a href="booking.html">預約 Demo</a></li></ul></div>
+      <div class="footer__col"><h4>Resources</h4><ul><li><a href="blog.html">技術文件</a></li><li><a href="blog-detail.html">治理白皮書</a></li><li><a href="faq.html#security">資安與合規</a></li></ul></div>
+      <div class="footer__col"><h4>Office</h4><ul><li>台北市信義區松高路 1 號 12 樓<span>市政府站 2 號出口</span></li><li><a href="tel:+886277001688">02 7700 1688</a></li></ul></div>
+    </div>
+    <p class="footer__word" aria-hidden="true">HALO AI</p>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> HALO AI · 全職設計視角 T006</span>
+      <span><a href="faq.html">隱私政策</a> · <a href="faq.html">服務條款</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頁首"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

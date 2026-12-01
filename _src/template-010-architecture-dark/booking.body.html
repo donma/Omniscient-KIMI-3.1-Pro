@@ -1,0 +1,192 @@
+<!--META
+title: 委託詢問｜構築 CONSTRUCT・基地、預算與時程
+desc: 委託構築 CONSTRUCT 的詢問表單：基地位置、類型、預算、期望時程與需求。送出後兩個工作日內回覆，安排第一次免費的基地拜訪。
+ogtitle: 委託詢問｜構築 CONSTRUCT
+ogimg: https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80
+schema: <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactAction","name":"構築 CONSTRUCT 委託詢問","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-010-architecture-dark/booking.html"}}</script>
+-->
+
+<section class="phead">
+  <div class="shell shell--wide">
+    <div class="phead__grid">
+      <div>
+        <nav class="crumbs" aria-label="麵包屑"><a href="index.html">索引</a><span>/</span><span>委託詢問</span></nav>
+        <span class="label">Inquiry</span>
+        <h1 class="h-xl" style="margin-top:12px">告訴我們基地，<br>與你想做的事</h1>
+        <p class="phead__sub">
+          填完這張表，我們會在兩個工作日內回信，安排一次 90 分鐘的見面。
+          第一次見面不收費，也不會有業務來跟你推銷。
+        </p>
+      </div>
+      <div class="phead__meta">
+        <div><b>Response</b><span>2 個工作日</span></div>
+        <div><b>Meeting</b><span>90 分鐘 · 免費</span></div>
+        <div><b>Site visit</b><span>大台北免費</span></div>
+        <div><b>Next slot</b><span>2026 年 5 月</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell shell--wide">
+    <div class="split" style="align-items:start;gap:clamp(24px,4vw,58px)">
+
+      <div data-reveal>
+        <form class="form" data-fake data-success="收到了。我們會在兩個工作日內回信，附上可預約的時段。如果案子不適合我們，也會直接告訴你。">
+
+          <fieldset>
+            <legend class="label" style="margin-bottom:12px">01 / 案子類型</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="radio" name="type" value="residence" checked>
+                <span class="opt__txt"><b>獨棟住宅</b><span>新建 · 9,500 / 坪起</span></span>
+                <span class="mono">120 萬起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="collective">
+                <span class="opt__txt"><b>集合住宅</b><span>6 戶以上 · 8,200 / 坪起</span></span>
+                <span class="mono">250 萬起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="public">
+                <span class="opt__txt"><b>小型公共空間</b><span>7,600 / 坪起</span></span>
+                <span class="mono">180 萬起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="interior">
+                <span class="opt__txt"><b>室內設計</b><span>10,500 / 坪起</span></span>
+                <span class="mono">60 萬起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="other">
+                <span class="opt__txt"><b>還不確定</b><span>先聊聊也可以</span></span>
+                <span class="mono">—</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row" style="margin-top:18px">
+            <div class="field">
+              <label for="b-name">姓名 <b>*</b></label>
+              <input id="b-name" name="name" type="text" placeholder="陳先生" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 <b>*</b></label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-email">Email <b>*</b></label>
+            <input id="b-email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="b-site">基地位置 <b>*</b></label>
+            <input id="b-site" name="site" type="text" placeholder="例：新北市新店區 XX 段 XX 地號（或地址）" required>
+            <small>如果有地籍圖或基地照片，確認信裡會附上上傳連結。</small>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="b-area">基地面積</label>
+              <input id="b-area" name="area" type="text" placeholder="例：420 m²">
+            </div>
+            <div class="field">
+              <label for="b-when">期望開工</label>
+              <select id="b-when" name="when">
+                <option>一年內</option>
+                <option>一到兩年</option>
+                <option>兩年以上</option>
+                <option>還在評估</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-budget">預算範圍</label>
+            <select id="b-budget" name="budget">
+              <option>1,500 萬以下</option>
+              <option>1,500 — 2,500 萬</option>
+              <option selected>2,500 — 4,000 萬</option>
+              <option>4,000 — 6,000 萬</option>
+              <option>6,000 萬以上</option>
+              <option>尚未確定</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="b-note">想說的話</label>
+            <textarea id="b-note" name="note" rows="4" placeholder="例如：家裡有輪椅使用者、想要一個大廚房、基地有一棵想保留的樹、看過你們的哪個案子。"></textarea>
+          </div>
+
+          <label style="display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.75;color:var(--chalk-3)">
+            <input type="checkbox" required style="margin-top:4px;accent-color:var(--rust)">
+            <span>我理解構築不接「只畫圖不監造」與「掛名」的案子。</span>
+          </label>
+
+          <button class="btn btn--rust btn--lg btn--block" type="submit">送出詢問</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:20px">
+        <div>
+          <span class="label">What happens next</span>
+          <div class="steps" style="margin-top:12px">
+            <div class="step" style="grid-template-columns:38px 1fr">
+              <span class="step__no">01</span>
+              <div>
+                <h3 style="font-size:13.5px">兩個工作日內回信</h3>
+                <p style="font-size:12.5px">附上可預約的時段，以及我們需要你先準備的資料清單。</p>
+              </div>
+            </div>
+            <div class="step" style="grid-template-columns:38px 1fr">
+              <span class="step__no">02</span>
+              <div>
+                <h3 style="font-size:13.5px">90 分鐘見面</h3>
+                <p style="font-size:12.5px">在事務所或基地。我們會問問題，也會老實說這個案子適不適合我們。</p>
+              </div>
+            </div>
+            <div class="step" style="grid-template-columns:38px 1fr">
+              <span class="step__no">03</span>
+              <div>
+                <h3 style="font-size:13.5px">一到兩週內回覆</h3>
+                <p style="font-size:12.5px">如果繼續，我們會出一份「服務建議書」，含範圍、時程、費用與團隊。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="figure ar-43">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="白色現代住宅的外觀，前方有泳池與植栽" loading="lazy">
+          <figcaption>2025 · 山腰之家 · 第一次基地拜訪是下午三點</figcaption>
+        </div>
+
+        <div style="border:1px solid var(--line);padding:16px">
+          <span class="label">Not sure about budget?</span>
+          <p class="muted" style="font-size:13px;margin-top:10px">
+            不確定預算要抓多少，也可以來談。我們會依你的需求給一個範圍，
+            不會因為預算低就不回。
+          </p>
+          <a class="link" href="services.html" style="margin-top:12px">看服務項目</a>
+        </div>
+
+        <div>
+          <span class="label">Direct</span>
+          <table class="tbl" style="margin-top:10px">
+            <tbody>
+              <tr><td>電話</td><td class="n"><a href="tel:+886227083320">02 2708 3320</a></td></tr>
+              <tr><td>Email</td><td class="n"><a href="mailto:studio@construct.tw">studio@construct.tw</a></td></tr>
+              <tr><td>地址</td><td class="n">仁愛路四段 112 巷 7 號 3 樓</td></tr>
+              <tr><td>時間</td><td class="n">週一 — 週五 09:30 — 18:30</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>

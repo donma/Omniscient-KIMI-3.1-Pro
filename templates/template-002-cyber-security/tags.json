@@ -1,0 +1,29 @@
+{
+  "id": "template-002",
+  "name": "Cyber Security",
+  "industryCategory": "科技商務",
+  "industry": ["資安服務", "雲端 SaaS", "企業軟體", "IT 顧問"],
+  "colors": ["深色底", "深藍黑", "薄荷綠信號色", "科技網格"],
+  "backgroundMode": "dark",
+  "features": [
+    "即時威脅監控儀表板（純 CSS/SVG 假資料）",
+    "數據指標牆與 Sparkline 走勢",
+    "四層架構圖與規格表",
+    "事件處置時間軸",
+    "案例篩選（產業分類）",
+    "數字滾動動畫",
+    "FAQ 14 題 accordion",
+    "預約 Demo 完整表單假送出",
+    "頂部常駐 Utility Bar（SOC 狀態燈）",
+    "終端機風格等寬字標籤",
+    "固定漢堡全螢幕選單",
+    "Organization / Service / FAQPage / Article Schema"
+  ],
+  "layout": ["Dashboard / Data 信任型", "Split Console Hero", "編輯式網格與資料表", "四欄密集法務頁尾"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "template-012",
+  "name": "Art Gallery",
+  "industryCategory": "活動組織",
+  "industry": ["藝廊", "美術館", "當代藝術", "展覽策展", "文化機構"],
+  "colors": ["深色底", "藝廊灰", "紙白", "暖灰標籤"],
+  "backgroundMode": "dark",
+  "features": [
+    "左側固定編號導覽軌（01–07 頁碼 + 直排中文，底部開館時間與社群）",
+    "展廳式首屏：極大展間編號外框字 + 單件直式主作品 + 展籤（作品名／媒材／年份）",
+    "作品一律細白框 + 黑底展籤卡（label-card）",
+    "展覽索引可分類篩選（攝影／織品／新媒體／裝置／紙本）含即時計數",
+    "展覽回顧以 Hall Row 橫列呈現（編號／展名／說明／日期／媒材）",
+    "頁尾七欄開館時間表，當日自動高亮",
+    "FAQ accordion（單開，aria-expanded）",
+    "導覽預約表單（含需求 chip 多選與假送出提示）",
+    "滾動進場動畫（IntersectionObserver，尊重 prefers-reduced-motion）",
+    "頂部 NOW ON VIEW 狀態列（當期展覽與展期）",
+    "手機全螢幕抽屜選單（左軌收為漢堡，Esc 可關、resize 自動關）",
+    "作品展籤標示完整媒材與尺寸（拒絕「複合媒材」四個字帶過）"
+  ],
+  "layout": ["Left Rail 固定編號軌", "展廳序列 Hall Sequence", "展籤式作品卡"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

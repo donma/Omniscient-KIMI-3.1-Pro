@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>頁間書店 Between Pages Books｜台北民生社區獨立書店・選書分類與本月選書</title>
+<meta name="description" content="頁間書店位於台北民生社區，是一間以「分類書架」為核心的獨立書店。設有文學、社會、自然、生活、童書五大書架，每月選書一本並舉辦講座，提供預訂、代訂與到店取書。">
+<link rel="canonical" href="https://example.com/templates/template-022-bookstore/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="頁間書店 Between Pages Books｜台北民生社區獨立書店">
+<meta property="og:description" content="五座分類書架、每月一本選書、每兩週一場講座。台北民生社區的獨立書店。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-022-bookstore/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f2e7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BookStore",
+  "name":"頁間書店 Between Pages Books",
+  "alternateName":"Between Pages Books",
+  "image":"https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600&q=80",
+  "description":"台北民生社區的獨立書店，以五座分類書架、每月選書與閱讀講座為核心。",
+  "address":{"@type":"PostalAddress","streetAddress":"松山區新中街 12 巷 6 號","addressLocality":"台北市","addressRegion":"台北市","postalCode":"105","addressCountry":"TW"},
+  "geo":{"@type":"GeoCoordinates","latitude":25.0589,"longitude":121.5612},
+  "telephone":"+886-2-2766-0182",
+  "email":"hello@betweenpages.tw",
+  "url":"https://example.com/templates/template-022-bookstore/",
+  "priceRange":"NT$280-1200",
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"20:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"10:30","closes":"21:00"}
+  ],
+  "sameAs":["https://www.instagram.com/","https://www.facebook.com/"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ================= TOPBAR with search ================= -->
+<header class="topbar">
+  <div class="topbar__ticker">
+    <div class="shell">
+      <span>第 96 期書訊・2026.11.28</span>
+      <span>本週講座：12/05 週六 15:00 — 從地方誌到地方學</span>
+      <span>週一公休・週二至週日營業</span>
+    </div>
+  </div>
+
+  <div class="shell topbar__main">
+    <a class="brandmark" href="index.html" aria-label="頁間書店 首頁">
+      <b>頁間書店</b>
+      <span>Between Pages Books</span>
+    </a>
+
+    <form class="search" role="search" onsubmit="return false;">
+      <span class="search__icon" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="6" cy="6" r="4.4"/><path d="M9.4 9.4L13 13"/></svg>
+      </span>
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜尋書名、作者或分類</label>
+      <input id="q" type="search" placeholder="搜尋書名、作者、分類…" data-search autocomplete="off">
+      <span class="search__hint">即時篩選</span>
+    </form>
+
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+
+  <nav class="navline" aria-label="主要選單">
+    <div class="shell navline__in">
+      <a href="index.html" class="is-active">首頁</a>
+      <a href="about.html">關於書店</a>
+      <a href="services.html">選書分類</a>
+      <a href="service-detail.html">本月選書</a>
+      <a href="portfolio.html">活動講座</a>
+      <a href="blog.html">閱讀筆記</a>
+      <a href="contact.html">聯絡我們</a>
+      <span class="navline__r">
+        <a href="booking.html" style="border:1px solid var(--rule-hard);padding:5px 12px;font-size:11px">講座報名</a>
+      </span>
+    </div>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <b>頁間書店</b>
+    <button class="drawer__close" aria-label="關閉選單">CLOSE ✕</button>
+  </div>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>關於書店</a>
+    <a href="services.html"><small>03</small>選書分類</a>
+    <a href="service-detail.html"><small>04</small>本月選書</a>
+    <a href="portfolio.html"><small>05</small>活動講座</a>
+    <a href="reviews.html"><small>06</small>讀者回饋</a>
+    <a href="process.html"><small>07</small>選書流程</a>
+    <a href="booking.html"><small>08</small>講座報名</a>
+    <a href="blog.html"><small>09</small>閱讀筆記</a>
+    <a href="faq.html"><small>10</small>常見問題</a>
+    <a href="contact.html"><small>11</small>交通與營業</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>台北市松山區新中街 12 巷 6 號</b>
+    <a href="tel:+886227660182">02 2766 0182</a>
+    <a href="mailto:hello@betweenpages.tw">hello@betweenpages.tw</a>
+    <span>週二 — 週五 11:00 — 20:00・週末 10:30 — 21:00・週一公休</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ================= HERO: shelf index ================= -->
+  <section class="hero">
+    <div class="shell">
+      <div class="hero__top">
+        <div data-reveal>
+          <div class="hero__kicker"><span class="eyebrow">Independent Bookstore · Since 2016</span></div>
+          <h1>
+            一間書店，<br>五座書架，和願意慢慢找的人。
+            <em>between the pages, the room is quiet</em>
+          </h1>
+        </div>
+
+        <div class="hero__side" data-reveal data-delay="80">
+          <p>
+            我們把店裡的書分成五座書架，而不是按出版社或暢銷榜排列。
+            因為你來找書的時候，通常不是想找某一本，而是想找一種看世界的方法。
+          </p>
+          <dl class="hero__stats">
+            <div><dt style="display:none">books</dt><dd style="margin:0"><b>3,240</b><span>在架冊數</span></dd></div>
+            <div><dt style="display:none">shelves</dt><dd style="margin:0"><b>05</b><span>分類書架</span></dd></div>
+            <div><dt style="display:none">events</dt><dd style="margin:0"><b>26</b><span>年度講座</span></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- shelf grid -->
+      <div class="shelf" data-reveal data-delay="60">
+        <div class="shelf__cell">
+          <span class="shelf__code">A-01 / 文學</span>
+          <h3>小說與詩<span>fiction &amp; poetry</span></h3>
+          <ul class="shelf__list">
+            <li>台灣當代小說</li>
+            <li>翻譯文學</li>
+            <li>現代詩與散文</li>
+          </ul>
+          <span class="shelf__count">862 冊</span>
+        </div>
+        <div class="shelf__cell">
+          <span class="shelf__code">B-02 / 社會</span>
+          <h3>社會與歷史<span>society &amp; history</span></h3>
+          <ul class="shelf__list">
+            <li>台灣史地</li>
+            <li>人類學與田野</li>
+            <li>政治與經濟</li>
+          </ul>
+          <span class="shelf__count">714 冊</span>
+        </div>
+        <div class="shelf__cell">
+          <span class="shelf__code">C-03 / 自然</span>
+          <h3>自然與科學<span>nature &amp; science</span></h3>
+          <ul class="shelf__list">
+            <li>生態與植物</li>
+            <li>科普與數學</li>
+            <li>氣候與地質</li>
+          </ul>
+          <span class="shelf__count">508 冊</span>
+        </div>
+        <div class="shelf__cell">
+          <span class="shelf__code">D-04 / 生活</span>
+          <h3>生活與工藝<span>living &amp; craft</span></h3>
+          <ul class="shelf__list">
+            <li>飲食與食譜</li>
+            <li>建築與空間</li>
+            <li>手作與設計</li>
+          </ul>
+          <span class="shelf__count">642 冊</span>
+        </div>
+        <div class="shelf__cell">
+          <span class="shelf__code">E-05 / 童書</span>
+          <h3>童書與繪本<span>children &amp; picture</span></h3>
+          <ul class="shelf__list">
+            <li>學齡前繪本</li>
+            <li>少年小說</li>
+            <li>知識圖鑑</li>
+          </ul>
+          <span class="shelf__count">514 冊</span>
+        </div>
+        <div class="shelf__cell" style="background:var(--paper-2)">
+          <span class="shelf__code">F-06 / 服務</span>
+          <h3>找書與代訂<span>find &amp; order</span></h3>
+          <ul class="shelf__list">
+            <li>店內尋書</li>
+            <li>絕版書代尋</li>
+            <li>學校與機關採購</li>
+          </ul>
+          <span class="shelf__count">一個工作天回覆</span>
+        </div>
+        <div class="shelf__cell" style="background:var(--paper-2)">
+          <span class="shelf__code">G-07 / 空間</span>
+          <h3>閱讀座位<span>reading seats</span></h3>
+          <ul class="shelf__list">
+            <li>靠窗長桌 6 席</li>
+            <li>後院木平台 4 席</li>
+            <li>低消一杯飲品</li>
+          </ul>
+          <span class="shelf__count">不需預約</span>
+        </div>
+        <div class="shelf__cell" style="background:var(--paper-2)">
+          <span class="shelf__code">H-08 / 活動</span>
+          <h3>講座與讀書會<span>talks &amp; clubs</span></h3>
+          <ul class="shelf__list">
+            <li>每兩週一場講座</li>
+            <li>每月一次讀書會</li>
+            <li>可包場（20 人）</li>
+          </ul>
+          <span class="shelf__count">線上報名</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MONTHLY PICK ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="sechead">
+        <span class="sechead__no">01 — 本月選書</span>
+        <h2>十一月，我們選了一本關於島嶼的書<em>book of the month</em></h2>
+        <span class="sechead__meta">2026.11 / Vol. 96</span>
+      </div>
+
+      <div class="pick" data-reveal>
+        <div class="pick__cover">
+          <img src="https://images.unsplash.com/photo-1550399105-c4db5fb85c18?w=900&q=80"
+               alt="堆疊的老書書脊，布面與皮革裝訂，邊緣泛黃">
+          <span class="pick__ribbon">Editor's Pick</span>
+        </div>
+        <div class="pick__body">
+          <span class="pick__label">No. 11 — 島嶼書寫</span>
+          <h3>
+            沿海的村庄：一個島嶼的十二個月
+            <em>twelve months on a shrinking shore</em>
+          </h3>
+
+          <dl class="pick__meta">
+            <div><dt>作者</dt><dd>林澈</dd></div>
+            <div><dt>出版</dt><dd>潮間帶文化・2026</dd></div>
+            <div><dt>分類</dt><dd>B-02 社會與歷史</dd></div>
+            <div><dt>定價</dt><dd>NT$ 480</dd></div>
+          </dl>
+
+          <p class="pick__quote">
+            作者在雲林一個每年都在退後的海岸村落住了一年，記錄潮線、魚塭與人口。
+            這不是一本控訴的書，而是一本陪著村子慢慢走完一年的書。
+          </p>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--rule-soft)">
+            <a class="btn" href="service-detail.html">看完整選書介紹</a>
+            <a class="btn btn--line" href="services.html">瀏覽其他分類</a>
+          </div>
+          <p class="small" style="margin-top:10px">本書於店內備有 12 冊，售完可代訂（約 5 — 7 個工作天）。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr">
+
+  <!-- ================= SHELF SELECTION ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="sechead">
+        <span class="sechead__no">02 — 書架上的新書</span>
+        <h2>最近上架的十二本<em>recent arrivals</em></h2>
+        <span class="sechead__meta">更新於 11.26</span>
+      </div>
+
+      <div class="bookgrid">
+        <a class="book" href="services.html#literature" data-reveal>
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=520&q=80" alt="桌面上攤開的書頁，字體清晰，光線柔和" loading="lazy">
+          </div>
+          <h3>在霧中練習告別</h3>
+          <p>陳語安・小說</p>
+          <span class="book__price">NT$ 420</span>
+        </a>
+        <a class="book" href="services.html#society" data-reveal data-delay="50">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=520&q=80" alt="書架上成排書脊，顏色模糊成一片暖色" loading="lazy">
+          </div>
+          <h3>城市是怎麼長出來的</h3>
+          <p>吳介民・社會</p>
+          <span class="book__price">NT$ 560</span>
+        </a>
+        <a class="book" href="services.html#nature" data-reveal data-delay="100">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=520&q=80" alt="書堆上放著一顆紅蘋果，牆面為淺藍色" loading="lazy">
+          </div>
+          <h3>植物的時間</h3>
+          <p>許靜・自然</p>
+          <span class="book__price">NT$ 680</span>
+        </a>
+        <a class="book" href="services.html#living" data-reveal data-delay="150">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=520&q=80" alt="木桌上有筆記本、咖啡杯與筆記型電腦" loading="lazy">
+          </div>
+          <h3>一日三餐的秩序</h3>
+          <p>高橋真・生活</p>
+          <span class="book__price">NT$ 480</span>
+        </a>
+        <a class="book" href="services.html#children" data-reveal>
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=520&q=80" alt="一疊彩色書本整齊堆放在灰色桌面上" loading="lazy">
+          </div>
+          <h3>屋頂上的貓與月亮</h3>
+          <p>林小滿・繪本</p>
+          <span class="book__price">NT$ 380</span>
+        </a>
+        <a class="book" href="services.html#literature" data-reveal data-delay="50">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=520&q=80" alt="一隻手托著一疊精裝書，背景為白色" loading="lazy">
+          </div>
+          <h3>無人稱的午後</h3>
+          <p>黃以曦・散文</p>
+          <span class="book__price">NT$ 390</span>
+        </a>
+        <a class="book" href="services.html#society" data-reveal data-delay="100">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=520&q=80" alt="一疊商業與管理類書籍堆疊，書脊可見英文書名" loading="lazy">
+          </div>
+          <h3>工廠之後</h3>
+          <p>鄭力軒・社會</p>
+          <span class="book__price">NT$ 520</span>
+        </a>
+        <a class="book" href="services.html#nature" data-reveal data-delay="150">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=520&q=80" alt="圖書館長廊，兩側為高聳書架與吊燈" loading="lazy">
+          </div>
+          <h3>海的十二種說法</h3>
+          <p>廖鴻基・自然</p>
+          <span class="book__price">NT$ 450</span>
+        </a>
+        <a class="book" href="services.html#living" data-reveal>
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=520&q=80" alt="深色木質書牆，書架上塞滿各式書本" loading="lazy">
+          </div>
+          <h3>木工的第一本書</h3>
+          <p>陳建志・工藝</p>
+          <span class="book__price">NT$ 620</span>
+        </a>
+        <a class="book" href="services.html#children" data-reveal data-delay="50">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=520&q=80" alt="教室裡學生分組討論，黑板上寫著課程內容" loading="lazy">
+          </div>
+          <h3>為什麼要上學</h3>
+          <p>李佳蓉・知識</p>
+          <span class="book__price">NT$ 340</span>
+        </a>
+        <a class="book" href="services.html#society" data-reveal data-delay="100">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=520&q=80" alt="弧形的圖書館書廊，木質書架沿著曲面延伸" loading="lazy">
+          </div>
+          <h3>檔案的兩種讀法</h3>
+          <p>蘇碩斌・歷史</p>
+          <span class="book__price">NT$ 580</span>
+        </a>
+        <a class="book" href="services.html#literature" data-reveal data-delay="150">
+          <div class="book__cover">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=520&q=80" alt="高聳的書牆，書架從地板延伸到天花板" loading="lazy">
+          </div>
+          <h3>給下一輪的備忘錄</h3>
+          <p>童偉格・小說</p>
+          <span class="book__price">NT$ 460</span>
+        </a>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:clamp(18px,2.6vw,30px)">
+        <p class="small" style="max-width:52ch">以上為店內現貨。若架上已售完，可填寫代訂單，我們會協助向出版社調書。</p>
+        <a class="link-underline" href="services.html">看全部五座書架 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORY SHELF BLOCKS ================= -->
+  <section class="section" style="background:var(--paper-2); border-block:1px solid var(--rule-soft)">
+    <div class="shell">
+      <div class="sechead">
+        <span class="sechead__no">03 — 分類說明</span>
+        <h2>五座書架，五種看世界的方法<em>five ways of seeing</em></h2>
+        <span class="sechead__meta">依店內實際配置</span>
+      </div>
+
+      <div class="grid g-2" style="gap:0 clamp(18px,3.4vw,48px)">
+        <article data-reveal style="padding:16px 0;border-top:1px solid var(--rule)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">A-01</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">小說與詩</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            最靠近門口的一座。台灣當代小說與翻譯文學並排，因為我們相信它們在對話。
+            牆邊的矮櫃放現代詩，坐下來剛好是閱讀的高度。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">862 冊・每月更新約 30 冊</p>
+        </article>
+
+        <article data-reveal data-delay="60" style="padding:16px 0;border-top:1px solid var(--rule)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">B-02</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">社會與歷史</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            店裡最長的一面牆。台灣史地在左，人類學與田野在中，政治經濟在右。
+            這一區的書我們最常被問「該從哪一本開始」，所以備有手寫推薦卡。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">714 冊・含 42 張手寫卡</p>
+        </article>
+
+        <article data-reveal data-delay="120" style="padding:16px 0;border-top:1px solid var(--rule)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">C-03</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">自然與科學</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            後院旁的小房間。生態、植物、地質與科普，書架刻意做得低，讓視線可以穿過窗戶看到院子。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">508 冊・附放大鏡兩支</p>
+        </article>
+
+        <article data-reveal data-delay="180" style="padding:16px 0;border-top:1px solid var(--rule)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">D-04</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">生活與工藝</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            最容易被翻亂的一座，我們也不打算整理得太整齊。食譜、建築、手作、設計，
+            很多人是站在這裡決定晚餐要吃什麼。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">642 冊・每月最暢銷區</p>
+        </article>
+
+        <article data-reveal data-delay="240" style="padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule-soft)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">E-05</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">童書與繪本</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            店內最深的一角，鋪了地毯。繪本依年齡分三層，最下層是給還不會自己拿書的孩子。
+            我們不介意小孩坐在地上看書。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">514 冊・附小椅子四張</p>
+        </article>
+
+        <article data-reveal data-delay="300" style="padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule-soft)">
+          <div style="display:flex;align-items:baseline;gap:12px">
+            <span class="cat-no">F-06</span>
+            <h3 class="zh" style="font-size:17px;font-weight:500;letter-spacing:.08em">找書與代訂</h3>
+          </div>
+          <p class="small" style="margin-top:8px">
+            櫃檯後方的服務。你可以只給我們一個模糊的描述——「一本藍色封面、講海的書」——
+            我們會試著找出來。找不到也會誠實告訴你。
+          </p>
+          <p class="mono" style="margin-top:6px;color:var(--ink-mute)">一個工作天回覆・不收服務費</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EVENTS ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="sechead">
+        <span class="sechead__no">04 — 活動講座</span>
+        <h2>接下來四場<em>upcoming talks</em></h2>
+        <span class="sechead__meta">免費入場・需報名</span>
+      </div>
+
+      <div class="rowlist" data-reveal>
+        <a class="row" href="booking.html">
+          <span class="row__code">12.05</span>
+          <span class="row__t">從地方誌到地方學<small>講者：林澈 ／ 作家</small></span>
+          <span class="row__d">談《沿海的村庄》的田調方法，以及一本書如何改變一個村子的自我描述。</span>
+          <span class="row__p">週六 15:00</span>
+        </a>
+        <a class="row" href="booking.html">
+          <span class="row__code">12.13</span>
+          <span class="row__t">城市是怎麼長出來的<small>講者：吳介民 ／ 研究者</small></span>
+          <span class="row__d">從台北的違建聚落到重劃區，談土地使用與政治經濟的關係。</span>
+          <span class="row__p">週日 14:30</span>
+        </a>
+        <a class="row" href="booking.html">
+          <span class="row__code">12.20</span>
+          <span class="row__t">植物看不見的時間<small>講者：許靜 ／ 生態工作者</small></span>
+          <span class="row__d">以陽明山的苔蘚與蕨類為例，談如何用一年的尺度觀察植物。</span>
+          <span class="row__p">週六 15:00</span>
+        </a>
+        <a class="row" href="booking.html">
+          <span class="row__code">12.27</span>
+          <span class="row__t">年末讀書會：今年讀到最好的一本書<small>主持人：店主</small></span>
+          <span class="row__d">帶一本你今年最想推薦的書來，每人五分鐘，不推銷、不評論。</span>
+          <span class="row__p">週六 19:00</span>
+        </a>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(16px,2.4vw,26px)">
+        <a class="btn" href="booking.html">線上報名</a>
+        <a class="btn btn--line" href="portfolio.html">看過往活動紀錄</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr">
+
+  <!-- ================= QUOTE ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="quoteblock" data-reveal>
+        <span class="quoteblock__mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>
+            書店的工作不是把書賣出去，<br>
+            是在一個人還沒決定要讀什麼的時候，<br>
+            陪他站一會兒。
+          </blockquote>
+          <cite>店主 陳頁・2016 年開店時寫在櫃檯後方的紙上</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="section" style="background:var(--paper-2); border-block:1px solid var(--rule-soft)">
+    <div class="shell">
+      <div class="sechead">
+        <span class="sechead__no">05 — 讀者回饋</span>
+        <h2>來過的人怎麼說<em>words from the reading room</em></h2>
+        <span class="sechead__meta">Google 4.9 / 5・386 則</span>
+      </div>
+
+      <div class="grid g-3" style="gap:0">
+        <article data-reveal style="padding:clamp(14px,2vw,22px) 0;border-top:1px solid var(--rule)">
+          <div class="rv__stars" aria-label="五顆星">★★★★★</div>
+          <p class="zh" style="font-size:14.5px;line-height:2;margin-top:8px">
+            「第一次來是為了找一本絕版書，店主花了二十分鐘幫我查，最後在別家店調到。
+            她沒有收我任何費用，只說『找到了就來拿』。」
+          </p>
+          <p class="tiny" style="margin-top:10px">林小姐・研究生・2026.11</p>
+        </article>
+        <article data-reveal data-delay="60" style="padding:clamp(14px,2vw,22px) clamp(12px,2vw,22px);border-top:1px solid var(--rule);border-left:1px solid var(--rule-soft)">
+          <div class="rv__stars" aria-label="五顆星">★★★★★</div>
+          <p class="zh" style="font-size:14.5px;line-height:2;margin-top:8px">
+            「書架的分類方式很特別，不是按出版社。我在社會那區站了一小時，
+            最後買了三本原本不會買的書。」
+          </p>
+          <p class="tiny" style="margin-top:10px">Huang・編輯・2026.10</p>
+        </article>
+        <article data-reveal data-delay="120" style="padding:clamp(14px,2vw,22px) 0;border-top:1px solid var(--rule)">
+          <div class="rv__stars" aria-label="四顆星">★★★★☆</div>
+          <p class="zh" style="font-size:14.5px;line-height:2;margin-top:8px">
+            「空間很舒服，但座位不多，週末下午常常客滿。
+            如果只是想買書沒問題，想坐下來讀就要早點來。」
+          </p>
+          <p class="tiny" style="margin-top:10px">陳先生・工程師・2026.09</p>
+        </article>
+      </div>
+
+      <div style="margin-top:clamp(14px,2vw,22px)">
+        <a class="link-underline" href="reviews.html">讀全部 386 則回饋 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="grid g-2" style="gap:clamp(18px,3.4vw,50px);align-items:center">
+        <div data-reveal>
+          <span class="eyebrow">Visit / Order</span>
+          <h2 class="zh" style="font-size:clamp(22px,2.7vw,34px);margin-top:12px;line-height:1.65;font-weight:500">
+            找不到那本書？<br>讓我們幫你找找看。
+          </h2>
+          <p class="lede" style="margin-top:14px;max-width:52ch">
+            店內沒有現貨的書，我們可以代訂。絕版書則透過合作書店網絡協尋，
+            通常需要兩週到兩個月。不論結果如何，我們都會回覆你。
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <a class="btn" href="contact.html">填寫找書需求</a>
+            <a class="btn btn--line" href="process.html">看選書流程</a>
+          </div>
+        </div>
+
+        <div data-reveal data-delay="80">
+          <div class="box">
+            <h3>營業資訊</h3>
+            <dl>
+              <dt>地址</dt>
+              <dd>台北市松山區新中街 12 巷 6 號<br>（捷運南京三民站 2 號出口，步行 5 分鐘）</dd>
+              <dt>電話</dt>
+              <dd><a href="tel:+886227660182">02 2766 0182</a></dd>
+              <dt>週二 — 週五</dt>
+              <dd>11:00 — 20:00</dd>
+              <dt>週六 — 週日</dt>
+              <dd>10:30 — 21:00</dd>
+              <dt>公休</dt>
+              <dd>每週一</dd>
+            </dl>
+            <p class="small" style="margin-top:10px">閱讀座位不需預約，低消一杯飲品。講座需線上報名。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER: reading list ================= -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <b>頁間書店</b>
+        <span>Between Pages Books — Since 2016</span>
+        <p>台北民生社區的獨立書店。五座分類書架、每月一本選書、每兩週一場講座。</p>
+        <div class="shelflabel" style="margin-top:12px">3,240 books in shelf</div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Shelf</h4>
+        <ul>
+          <li><a href="services.html#literature">A-01 小說與詩</a></li>
+          <li><a href="services.html#society">B-02 社會與歷史</a></li>
+          <li><a href="services.html#nature">C-03 自然與科學</a></li>
+          <li><a href="services.html#living">D-04 生活與工藝</a></li>
+          <li><a href="services.html#children">E-05 童書與繪本</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Read</h4>
+        <ul>
+          <li><a href="service-detail.html">本月選書</a></li>
+          <li><a href="blog.html">閱讀筆記</a></li>
+          <li><a href="portfolio.html">活動紀錄</a></li>
+          <li><a href="reviews.html">讀者回饋</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <ul>
+          <li>台北市松山區新中街 12 巷 6 號</li>
+          <li><a href="tel:+886227660182">02 2766 0182</a></li>
+          <li><a href="mailto:hello@betweenpages.tw">hello@betweenpages.tw</a></li>
+          <li>週二 — 週日・週一公休</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> 頁間書店 Between Pages Books · 全職設計視角 T022</span>
+      <span>第 96 期書訊</span>
+      <span>Images via Unsplash — design mockup only</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂端">
+  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 12V2M2 7l5-5 5 5"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一張圖要改幾次才夠｜構築 CONSTRUCT 圖說筆記</title>
+<meta name="description" content="我們統計了三個案子的修改次數：概念 4.2 次、初步 6.8 次、細部 11.4 次。這篇談改圖的成本、什麼時候該停，以及業主與建築師的責任分界。">
+<link rel="canonical" href="https://example.com/templates/template-010-architecture-dark/blog-detail.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一張圖要改幾次才夠｜構築 CONSTRUCT">
+<meta property="og:description" content="我們統計了三個案子的修改次數：概念 4.2 次、初步 6.8 次、細部 11.4 次。這篇談改圖的成本、什麼時候該停，以及業主與建築師的責任分界。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-010-architecture-dark/blog-detail.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"構築 CONSTRUCT","description":"台北的建築設計事務所，2011 年成立，做住宅、集合住宅與小型公共空間。","telephone":"+886-2-2708-3320","email":"studio@construct.tw","address":{"@type":"PostalAddress","streetAddress":"仁愛路四段 112 巷 7 號 3 樓","addressLocality":"台北市大安區","postalCode":"106","addressCountry":"TW"},"foundingDate":"2011","areaServed":"台灣"}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"一張圖要改幾次才夠","author":{"@type":"Person","name":"林彥廷"},"datePublished":"2026-02-08","publisher":{"@type":"Organization","name":"構築 CONSTRUCT"}}</script>
+</head>
+<body class="page-inner">
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ Left rail index nav ============ -->
+<header class="rail" aria-label="索引導覽">
+  <a class="rail__brand" href="index.html" aria-label="構築 首頁">構築</a>
+  <nav class="rail__nav" aria-label="主要選單">
+    <a href="index.html">索引</a>
+    <a href="portfolio.html">作品</a>
+    <a href="about.html">事務所</a>
+    <a href="services.html">服務</a>
+    <a href="process.html">流程</a>
+    <a href="blog.html">筆記</a>
+    <a href="contact.html">聯絡</a>
+  </nav>
+  <span class="rail__foot">Since 2011 · Taipei</span>
+</header>
+
+<!-- ============ Mobile topbar + drawer ============ -->
+<div class="topbar">
+  <a class="topbar__brand" href="index.html">構築 CONSTRUCT</a>
+  <span class="topbar__spacer"></span>
+  <a class="btn btn--sm" href="contact.html">詢問</a>
+  <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="開啟選單"><i aria-hidden="true"></i></button>
+</div>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <span class="topbar__brand">構築 CONSTRUCT</span>
+    <button class="drawer__close" aria-label="關閉選單"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <nav class="drawer__nav" aria-label="主要選單">
+    <a href="index.html" class=""><em>01</em>案例索引</a>
+    <a href="about.html"><em>02</em>事務所</a>
+    <a href="services.html"><em>03</em>服務項目</a>
+    <a href="service-detail.html"><em>04</em>服務流程</a>
+    <a href="portfolio.html"><em>05</em>作品</a>
+    <a href="reviews.html"><em>06</em>業主回饋</a>
+    <a href="faq.html"><em>07</em>常見問題</a>
+    <a href="booking.html"><em>08</em>委託詢問</a>
+    <a href="process.html"><em>09</em>設計流程</a>
+    <a href="blog.html"><em>10</em>圖說筆記</a>
+    <a href="contact.html"><em>11</em>聯絡</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>Studio</b>
+    <p>台北市大安區仁愛路四段 112 巷 7 號 3 樓<br>週一 — 週五 09:30 — 18:30</p>
+    <b style="margin-top:14px">Contact</b>
+    <p><a href="tel:+886227083320">02 2708 3320</a><br><a href="mailto:studio@construct.tw">studio@construct.tw</a></p>
+    <a class="btn btn--rust btn--block" href="booking.html">委託詢問</a>
+  </div>
+</div>
+
+<div class="page">
+<main id="main">
+<section class="phead">
+  <div class="shell shell--wide">
+    <div class="phead__grid">
+      <div>
+        <nav class="crumbs" aria-label="麵包屑">
+          <a href="index.html">索引</a><span>/</span><a href="blog.html">筆記</a><span>/</span><span>改圖</span>
+        </nav>
+        <span class="label">2026.02.08 · 設計方法 · 6 min</span>
+        <h1 class="h-xl" style="margin-top:12px;max-width:22ch">一張圖要改幾次<br>才夠</h1>
+        <p class="phead__sub">
+          我們統計了 2023 到 2025 年三個案子的修改次數。
+          結果比我想的多，也比我想的有規律。
+        </p>
+      </div>
+      <div class="phead__meta">
+        <div><b>Writer</b><span>林彥廷</span></div>
+        <div><b>Cases</b><span>3 案 · 2023 — 2025</span></div>
+        <div><b>Read</b><span>6 分鐘</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell shell--wide">
+    <div style="max-width:720px" data-reveal>
+      <div class="figure ar-169">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1400&q=80" alt="建築師在圖紙上用鉛筆繪製平面圖" loading="lazy">
+        <figcaption>2025 · 事務所 · 一張被改了 14 次的平面圖</figcaption>
+      </div>
+    </div>
+
+    <div style="max-width:720px;margin-top:clamp(26px,3.4vw,40px)" data-reveal>
+      <p class="lede" style="margin-bottom:20px">
+        每次被問「還要改幾次」，我都沒辦法回答。因為我不知道。
+        但今年我把三個案子的修改紀錄翻出來，算了一下。
+      </p>
+
+      <h2 class="h-lg" style="margin:28px 0 12px">先看數字</h2>
+      <table class="tbl">
+        <thead><tr><th scope="col">階段</th><th class="n" scope="col">平均修改</th><th class="n" scope="col">最多</th><th class="n" scope="col">每改一次成本</th></tr></thead>
+        <tbody>
+          <tr><td>概念設計</td><td class="n">4.2 次</td><td class="n">7 次</td><td class="n">約 1.5 萬</td></tr>
+          <tr><td>初步設計</td><td class="n">6.8 次</td><td class="n">11 次</td><td class="n">約 3.2 萬</td></tr>
+          <tr><td>細部設計</td><td class="n">11.4 次</td><td class="n">19 次</td><td class="n">約 1.1 萬</td></tr>
+          <tr><td>工程變更</td><td class="n">2.3 次</td><td class="n">5 次</td><td class="n">約 8 萬</td></tr>
+        </tbody>
+      </table>
+      <p class="tiny" style="margin-top:10px">
+        統計範圍：山腰之家、溪畔圖書室、白色量體。成本含人力與重畫時間，不含業主的決策成本。
+      </p>
+
+      <h2 class="h-lg" style="margin:28px 0 12px">為什麼細部改最多次</h2>
+      <p class="muted" style="margin-bottom:14px">
+        這跟直覺相反。多數人以為概念階段最不確定，所以應該改最多。
+        但實際上，概念階段我們只給兩三個方案，每一個都差異很大，
+        業主選定之後就不太會動。
+      </p>
+      <p class="muted" style="margin-bottom:14px">
+        細部設計才是真正的地獄。門把、開關高度、磁磚縫、窗框顏色、
+        櫃子深度——這些小事每一個都會被問「可以改嗎」。
+        而且它們互相牽連：改了櫃子深度，插座位置要改；改了插座，
+        電線迴路要改。
+      </p>
+      <p class="muted">
+        最貴的一次，是業主在施工後想改廚房位置。那一改動了水管、瓦斯、
+        排煙與結構，多花了 47 萬。我們在圖上畫一條線，工地要拆一面牆。
+      </p>
+
+      <div class="pull" style="margin:28px 0">
+        改圖不是問題，改得太晚才是問題。
+        我們的工作是把「會後悔的決定」往前移，讓你在便宜的時候後悔。
+        <cite>— 林彥廷</cite>
+      </div>
+
+      <h2 class="h-lg" style="margin:28px 0 12px">我們現在的做法</h2>
+      <p class="muted" style="margin-bottom:14px">
+        2024 年開始，我們在每個階段結束前，會做一次「鎖定會議」。
+        會議上把所有還沒決定的項目列出來，一個一個問：
+        「這個現在決定，還是延到下一階段？」
+      </p>
+      <ul style="display:grid;gap:10px;margin-bottom:16px">
+        <li class="muted" style="padding-left:18px;position:relative">
+          <span style="position:absolute;left:0;color:var(--rust-hi)">—</span>
+          如果要延，我們會寫下「延到什麼時候、由誰決定、不決定的後果」。
+        </li>
+        <li class="muted" style="padding-left:18px;position:relative">
+          <span style="position:absolute;left:0;color:var(--rust-hi)">—</span>
+          如果現在決定，我們會給三個選項與一個建議，不讓業主自己面对空白。
+        </li>
+        <li class="muted" style="padding-left:18px;position:relative">
+          <span style="position:absolute;left:0;color:var(--rust-hi)">—</span>
+          鎖定之後要改，我們會先報價，再動手。這樣業主知道代價。
+        </li>
+      </ul>
+      <p class="muted">
+        結果是：細部設計的平均修改從 11.4 次降到 7.2 次，
+        工程變更從 2.3 次降到 1.1 次。
+        不是因為我們變厲害，是因為我們把「隨便」變成「選擇」。
+      </p>
+
+      <h2 class="h-lg" style="margin:28px 0 12px">給業主的三個建議</h2>
+      <p class="muted" style="margin-bottom:14px">
+        <strong style="color:var(--chalk)">一、不要說「隨便」。</strong>
+        你說隨便，我們就只能猜。猜錯了你會不高興，我們也會。
+      </p>
+      <p class="muted" style="margin-bottom:14px">
+        <strong style="color:var(--chalk)">二、在對的階段改。</strong>
+        概念階段改一個房間，成本是零；施工階段改一個房間，成本是幾十萬。
+      </p>
+      <p class="muted">
+        <strong style="color:var(--chalk)">三、一次改一件事。</strong>
+        同時改五件事，我們沒辦法判斷哪一個改動造成後面的問題。
+      </p>
+
+      <div class="figure ar-169" style="margin:28px 0">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=80" alt="挑高空間裡的長桌與吊燈，混凝土天花裸露" loading="lazy">
+        <figcaption>三個案子裡的其中一個 · 細部設計階段的材料桌</figcaption>
+      </div>
+
+      <div style="border-top:1px solid var(--line);padding-top:20px;margin-top:28px;display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:center">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80" alt="作者林彥廷的肖像" style="width:54px;height:54px;border-radius:50%;object-fit:cover">
+        <div>
+          <b style="display:block;font-family:var(--ff-head);font-size:14px;color:var(--chalk)">林彥廷</b>
+          <span class="tiny">主持建築師 · 寫這篇的時候剛結束一場鎖定會議</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--panel sec--line">
+  <div class="shell shell--wide">
+    <div class="head">
+      <div class="head__txt">
+        <span class="label">Read next</span>
+        <h2 class="h-xl">其他筆記</h2>
+      </div>
+      <a class="link" href="blog.html">全部</a>
+    </div>
+    <div class="grid g-3">
+      <a class="case" href="blog-detail.html" data-reveal>
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700&q=80" alt="玻璃隔間辦公室內部，走廊與間接照明" loading="lazy"></div>
+        <div class="case__body"><h3>玻璃隔間的五個錯誤</h3><span class="tiny">2026.01 · 8 min</span></div>
+      </a>
+      <a class="case" href="blog-detail.html" data-reveal data-delay="60">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=700&q=80" alt="曲面高樓從下往上看，玻璃帷幕映著天空" loading="lazy"></div>
+        <div class="case__body"><h3>為什麼我們不接超高層</h3><span class="tiny">2025.12 · 5 min</span></div>
+      </a>
+      <a class="case" href="blog-detail.html" data-reveal data-delay="120">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700&q=80" alt="工地現場的鋼筋與模板，工人正在進行結構工程" loading="lazy"></div>
+        <div class="case__body"><h3>工地上的十個觀察</h3><span class="tiny">2025.10 · 9 min</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ Footer · colophon ============ -->
+<footer class="site-footer">
+  <div class="shell shell--wide">
+    <div class="colophon">
+      <div class="colo__brand">
+        <span class="mark">構築 CONSTRUCT</span>
+        <span class="sub">Architecture · Taipei</span>
+        <p>
+          2011 年成立於台北。做住宅、集合住宅與小型公共空間。
+          六個人，一年兩到三個案子，監造到完工。
+        </p>
+      </div>
+      <div class="colo__col">
+        <h4>作品</h4>
+        <a href="portfolio.html">作品索引</a>
+        <a href="service-detail.html">山腰之家</a>
+        <a href="process.html">設計流程</a>
+        <a href="services.html">服務項目</a>
+      </div>
+      <div class="colo__col">
+        <h4>事務所</h4>
+        <a href="about.html">事務所</a>
+        <a href="reviews.html">業主回饋</a>
+        <a href="blog.html">圖說筆記</a>
+        <a href="faq.html">常見問題</a>
+      </div>
+      <div class="colo__col">
+        <h4>聯絡</h4>
+        <p>台北市大安區仁愛路四段 112 巷 7 號 3 樓</p>
+        <a href="tel:+886227083320">02 2708 3320</a>
+        <a href="mailto:studio@construct.tw">studio@construct.tw</a>
+        <a href="booking.html">委託詢問</a>
+      </div>
+    </div>
+
+    <div class="colo__meta">
+      <div>Founded<b>2011 · 台北</b></div>
+      <div>Principal<b>林彥廷 · 張雅筑</b></div>
+      <div>Registration<b>建築師事務所 · 開業證號 0087</b></div>
+      <div>Set in<b>Archivo / Inter / JetBrains Mono</b></div>
+    </div>
+
+    <div class="colo__bottom">
+      <span>© <span data-year>2026</span> 構築 CONSTRUCT · 版權所有</span>
+      <nav aria-label="頁尾選單">
+        <a href="faq.html">常見問題</a>
+        <a href="contact.html">聯絡</a>
+        <a href="booking.html">委託詢問</a>
+        <a href="#main">回到頂端</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

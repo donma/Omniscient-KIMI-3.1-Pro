@@ -1,0 +1,29 @@
+{
+  "id": "template-014",
+  "name": "Family Clinic",
+  "industryCategory": "美容健康",
+  "industry": ["家醫診所", "基層醫療", "慢性病照護", "健檢中心"],
+  "colors": ["淺色底", "白色", "醫療藍", "薄荷綠輔色"],
+  "backgroundMode": "light",
+  "features": [
+    "頂部固定掛號條（電話 + 線上掛號）",
+    "症狀導引六宮格",
+    "本週門診時段表",
+    "醫師排班與指定醫師",
+    "線上掛號完整表單假送出",
+    "科別收費對照表",
+    "FAQ 14 題 accordion",
+    "數字滾動動畫",
+    "候診區空間導覽 Mosaic",
+    "病患回饋含負評與診所回應",
+    "固定漢堡全螢幕選單",
+    "MedicalClinic / Physician / FAQPage / Article Schema"
+  ],
+  "layout": ["Split Trust 專業信任型", "Clinic Split Hero", "症狀導引 + 科別卡 + 醫師排班", "科別地圖式頁尾"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

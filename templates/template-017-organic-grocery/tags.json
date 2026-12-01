@@ -1,0 +1,30 @@
+{
+  "id": "template-017",
+  "name": "Organic Grocery",
+  "industryCategory": "零售通路",
+  "industry": ["有機蔬果", "小農電商", "訂閱制食品", "生鮮超市", "農產直銷"],
+  "colors": ["淺色底", "奶油米白", "鼠尾草綠", "番茄紅點綴"],
+  "backgroundMode": "light",
+  "features": [
+    "產地 + 採收日標價",
+    "分類貨架（四排）",
+    "商品分類篩選 chips",
+    "季節箱三種箱型",
+    "訂閱週期切換",
+    "價格看板表格",
+    "惜食區（醜菜折扣）",
+    "手寫料理卡",
+    "配送流程時間軸",
+    "冷鏈溫度紀錄表",
+    "FAQ accordion",
+    "GroceryStore Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Product Catalog 商品目錄型", "分類貨架", "價格表格", "訂閱箱"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

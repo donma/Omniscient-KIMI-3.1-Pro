@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>購車流程與客製選配｜極速汽車 VELOCE Motors・從訂車到交車</title>
+<meta name="description" content="VELOCE Motors 購車流程：從預約賞車、規格確認、客製選配、訂車簽約、產線排程、到港整備到交車，七個階段含時間與產出。另含 46 項選配清單與選配建議。">
+<link rel="canonical" href="https://example.com/templates/template-008-premium-car/process.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="購車流程與客製選配｜VELOCE Motors">
+<meta property="og:description" content="七個階段、46 項選配。從第一次賞車到拿到鑰匙，每一步都會告訴你現在在哪。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-008-premium-car/process.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<style>
+.proc{display:grid;gap:0;border-top:1px solid var(--line-2)}
+.pstage{display:grid;grid-template-columns:74px 1fr 200px;gap:clamp(14px,2.4vw,36px);padding:clamp(18px,2.4vw,28px) 0;border-bottom:1px solid var(--line);align-items:start;transition:background .35s}
+.pstage:hover{background:rgba(255,255,255,.022)}
+.pstage__no{font-family:var(--ff-display);font-size:clamp(22px,2.6vw,32px);font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--line-3);line-height:1}
+.pstage:hover .pstage__no{color:var(--red)}
+.pstage h3{font-size:clamp(16px,1.6vw,19px);letter-spacing:.03em;margin-bottom:7px}
+.pstage p{font-size:13.5px;color:var(--dim);line-height:1.85;max-width:62ch}
+.pstage__meta{font-family:var(--ff-mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-align:right;line-height:2}
+.pstage__meta b{display:block;color:var(--steel);font-weight:400;font-size:11.5px}
+.pstage__meta em{display:block;font-style:normal;font-size:9px;color:var(--red);letter-spacing:.14em;margin-bottom:5px}
+
+.cfg-wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(22px,3.4vw,52px);align-items:start}
+.cfg-list{border-top:1px solid var(--line-2)}
+.cfg-cat{padding:14px 0 8px;display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line)}
+.cfg-cat h3{font-size:15px;letter-spacing:.05em}
+.cfg-cat span{font-family:var(--ff-mono);font-size:9px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.cfg-cat em{margin-left:auto;font-family:var(--ff-mono);font-style:normal;font-size:9.5px;color:var(--red)}
+.cfg-row{display:grid;grid-template-columns:1fr 130px 86px;gap:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.055);align-items:center}
+.cfg-row label{font-size:13.5px;color:var(--steel);display:flex;align-items:center;gap:9px;cursor:pointer;letter-spacing:.01em}
+.cfg-row label input{appearance:none;width:14px;height:14px;border:1px solid var(--line-3);border-radius:1px;flex:none;position:relative;transition:background .25s,border-color .25s}
+.cfg-row label input:checked{background:var(--red);border-color:var(--red)}
+.cfg-row label input:checked::after{content:"";position:absolute;left:3px;top:1px;width:5px;height:8px;border:1.5px solid #fff;border-top:0;border-left:0;transform:rotate(40deg)}
+.cfg-row span.opt-code{font-family:var(--ff-mono);font-size:9.5px;color:var(--muted);letter-spacing:.1em}
+.cfg-row span.opt-price{font-family:var(--ff-mono);font-size:11.5px;color:var(--steel);text-align:right;letter-spacing:.02em}
+
+.cfg-sum{position:sticky;top:128px;border:1px solid var(--line);background:var(--bg-2);padding:0}
+.cfg-sum__h{padding:14px 18px;border-bottom:1px solid var(--line);font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.cfg-sum__body{padding:16px 18px}
+.cfg-sum dl{display:grid;gap:7px;font-size:12.5px}
+.cfg-sum dl div{display:flex;justify-content:space-between;gap:10px}
+.cfg-sum dt{color:var(--muted)}
+.cfg-sum dd{font-family:var(--ff-mono);font-size:11.5px;color:var(--steel)}
+.cfg-sum__total{margin-top:14px;padding-top:14px;border-top:1px solid var(--line-2);display:flex;justify-content:space-between;align-items:baseline}
+.cfg-sum__total span{font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.cfg-sum__total b{font-family:var(--ff-display);font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.cfg-sum .btn{width:100%;margin-top:14px}
+@media(max-width:1080px){.cfg-wrap{grid-template-columns:1fr}.cfg-sum{position:static}.pstage{grid-template-columns:54px 1fr}.pstage__meta{grid-column:2;text-align:left;display:flex;gap:18px;flex-wrap:wrap}.pstage__meta b{display:inline;margin-right:4px}}
+@media(max-width:760px){.cfg-row{grid-template-columns:1fr auto;gap:6px 10px}.cfg-row span.opt-code{display:none}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "VELOCE Motors 購車流程",
+  "totalTime": "P16W",
+  "step": [
+    { "@type": "HowToStep", "position": 1, "name": "預約賞車", "text": "線上或電話預約，選擇車型與展示中心。" },
+    { "@type": "HowToStep", "position": 2, "name": "試駕與規格確認", "text": "40 分鐘試駕，確認車型、驅動與乘座配置。" },
+    { "@type": "HowToStep", "position": 3, "name": "客製選配", "text": "於選配室確認車漆、內裝與套件，共 46 項。" },
+    { "@type": "HowToStep", "position": 4, "name": "訂車與簽約", "text": "支付訂金 10 萬或 30 萬元，簽署訂購合約。" },
+    { "@type": "HowToStep", "position": 5, "name": "產線排程", "text": "車輛排入產線，每兩週回報進度。" },
+    { "@type": "HowToStep", "position": 6, "name": "到港與整備", "text": "168 項 PDI 檢查，平均 2.5 個工作天。" },
+    { "@type": "HowToStep", "position": 7, "name": "交車", "text": "業務陪同解說 60 分鐘，含模式試駕與車機設定。" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="util">
+    <div class="shell">
+      <div class="util__l">
+        <span class="dot" aria-hidden="true"></span>
+        <span>2026 年式全車系到港</span>
+        <span class="util__sep" aria-hidden="true"></span>
+        <span>台北・台中・高雄・台南・桃園</span>
+      </div>
+      <div class="util__r">
+        <a href="contact.html">展示中心</a>
+        <a href="faq.html">常見問題</a>
+        <span class="util__sep" aria-hidden="true"></span>
+        <a href="tel:+886287916800">02 8791 6800</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-main">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="極速汽車 VELOCE Motors 首頁">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+            <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand__name">Veloce</span>
+          <span class="brand__sub">Motors · Taiwan</span>
+        </span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">首頁</a></li>
+        <li class="has-mega">
+          <a href="services.html">車款目錄<span class="caret" aria-hidden="true"></span></a>
+          <div class="mega">
+            <div class="mega__in">
+              <div class="mega__col">
+                <p class="mega__h"><b>GT 系列</b><span>Grand Tourer</span></p>
+                <a class="mega__item" href="service-detail.html">
+                  <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=200&q=70" alt="VELOCE GT 3.0 紅色雙門跑車停於林道旁" loading="lazy">
+                  <span>GT 3.0<small>4.0L V8 雙渦輪 · 620 hp</small></span><em>12,880,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=200&q=70" alt="黃色雙門跑車在草原公路上行駛" loading="lazy">
+                  <span>GT 3.0 Competizione<small>賽道化空力套件 · 680 hp</small></span><em>15,600,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=200&q=70" alt="紅色超跑於展示間內側面入鏡" loading="lazy">
+                  <span>GT 3.0 Spider<small>軟頂敞篷 · 620 hp</small></span><em>14,200,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Sedan / SUV</b><span>Daily Performance</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=200&q=70" alt="藍色雙門轎跑停於白色建築前" loading="lazy">
+                  <span>S8 Coupé<small>3.0L 直六 · 480 hp</small></span><em>8,960,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200&q=70" alt="白色性能轎跑停在棕櫚大道旁" loading="lazy">
+                  <span>S8 Touring<small>五門性能旅行 · 480 hp</small></span><em>9,380,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=200&q=70" alt="銀灰色休旅車停於城市路旁" loading="lazy">
+                  <span>X7<small>3.0L 直六 · 435 hp · 五人座</small></span><em>7,480,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Limited</b><span>限量與認證中古</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=200&q=70" alt="白色超級跑車停於秋色林地" loading="lazy">
+                  <span>Roadster RS<small>中置引擎 · 680 hp</small></span><em>18,900,000</em>
+                </a>
+                <a class="mega__item" href="portfolio.html">
+                  <img src="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=200&q=70" alt="橘色低身跑車於車庫內" loading="lazy">
+                  <span>Veloce Certified<small>原廠 168 項認證中古</small></span><em>依車況</em>
+                </a>
+                <a class="mega__item" href="process.html">
+                  <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=200&q=70" alt="深灰色性能車在廠區內" loading="lazy">
+                  <span>客製選配 Atelier<small>車漆・內裝・碳纖維套件</small></span><em>+ 380,000 起</em>
+                </a>
+                <a class="link-arrow mt-s" href="services.html">全部 12 款編成 <i aria-hidden="true">→</i></a>
+              </div>
+              <div class="mega__promo">
+                <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=700&q=75" alt="橘色跑車停在棕櫚樹大道上，車頂為黑色" loading="lazy">
+                <div>
+                  <b>2026 GT 3.0</b>
+                  <p>全車系開放賞車，預約試駕可指定車色與路線。</p>
+                  <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="service-detail.html">性能規格</a></li>
+        <li class="is-active"><a href="process.html">客製選配</a></li>
+        <li><a href="contact.html">展示中心</a></li>
+        <li><a href="portfolio.html">車主專區</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="nav-phone" href="tel:+886287916800">02 8791 6800</a>
+        <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+        <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-sheet" aria-hidden="true"></div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__head">
+    <span>Menu · Veloce</span>
+    <button class="drawer__close" type="button" aria-label="關閉選單" data-drawer-close>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 1l12 12M13 1L1 13"/></svg>
+    </button>
+  </div>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>品牌沿革</a>
+    <a href="services.html"><small>03</small>車款目錄</a>
+    <a href="service-detail.html"><small>04</small>性能規格</a>
+    <a href="process.html"><small>05</small>客製選配</a>
+    <a href="contact.html"><small>06</small>展示中心</a>
+    <a href="portfolio.html"><small>07</small>車主專區</a>
+    <a href="booking.html"><small>08</small>預約試駕</a>
+  </nav>
+  <nav class="drawer__sub" aria-label="其他頁面">
+    <a href="reviews.html">車主評價</a>
+    <a href="faq.html">常見問題</a>
+    <a href="blog.html">汽車專欄</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>Showroom</b>
+    <a href="tel:+886287916800">02 8791 6800</a>
+    <a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a>
+    <span>台北市內湖區瑞光路 358 號</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <p class="page-head__crumb"><a href="index.html">首頁</a><span>/</span>購車流程與客製選配</p>
+      <h1 class="h1">從第一次賞車，<br>到拿到鑰匙<em style="color:var(--red);font-style:normal">.</em></h1>
+      <p class="lede mt-m">
+        七個階段，最快 12 週，最慢 24 週。我們把每個階段會花多少時間、會產出什麼文件、
+        你會拿到哪些資訊，全部寫在下面。
+      </p>
+      <div class="page-head__meta mt-m">
+        <span>Stages <b>7</b></span>
+        <span>Standard lead time <b>12 — 16 週</b></span>
+        <span>Custom lead time <b>18 — 24 週</b></span>
+        <span>Options <b>46</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="shell">
+
+      <div class="proc" data-reveal>
+        <div class="pstage">
+          <span class="pstage__no">01</span>
+          <div>
+            <h3>預約賞車</h3>
+            <p>線上表單或電話預約，選擇車型與展示中心。我們會在一個工作天內致電確認，並寄出一封包含業務姓名與時段的簡訊。若你想看的車色不在現場，可安排跨館調車，約需三個工作天。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>預約確認簡訊</b>
+            1 個工作天
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">02</span>
+          <div>
+            <h3>試駕與規格確認</h3>
+            <p>40 分鐘、28.4 公里。試駕後我們會與你一起看規格表，確認車型、驅動形式、乘座配置與預算範圍。這一步不簽任何文件，也不會要求訂金。如果你需要回去想一想，我們會在兩週後再聯繫一次。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>規格比較表</b>
+            40 分鐘 + 討論
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">03</span>
+          <div>
+            <h3>客製選配</h3>
+            <p>於內湖的選配室進行，備有 14 種車漆色板、5 種皮革樣本與 3 種飾板。選配共 46 項，業務會依你的使用習慣給建議，但不會推銷。這一步平均需要 90 分鐘，最長可預約兩次。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>選配清單與報價</b>
+            約 90 分鐘
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">04</span>
+          <div>
+            <h3>訂車與簽約</h3>
+            <p>確認最終規格與價格，支付訂金（標準編成 10 萬元、客製 30 萬元），簽署訂購合約書。合約會載明車型、選配、售價、預計交期與退訂條款。所有條款都會逐條說明，不會有隱藏費用。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>訂購合約書</b>
+            約 60 分鐘
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">05</span>
+          <div>
+            <h3>產線排程</h3>
+            <p>車輛進入產線後，你會拿到一組車身編號。展示中心每兩週回報一次進度，內容包含目前工序（車體、塗裝、組裝、檢測）與預計出廠日。若遇缺料延遲，我們會在確認後三個工作天內主動通知。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>車身編號 + 進度回報</b>
+            8 — 20 週
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">06</span>
+          <div>
+            <h3>到港與整備</h3>
+            <p>車輛抵台後進入內湖整備中心，進行 168 項 PDI 檢查，其中 24 項需拆下前後保桿與底盤護板。平均 2.5 個工作天完成。若發現任何瑕疵，會在交車前處理完畢，並提供檢查報告副本。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>PDI 檢查報告</b>
+            2.5 工作天
+          </div>
+        </div>
+
+        <div class="pstage">
+          <span class="pstage__no">07</span>
+          <div>
+            <h3>交車</h3>
+            <p>業務陪同解說約 60 分鐘，包含駕駛模式切換、車機設定、充電或加油方式、保養提醒設定。之後會陪你實際開一段路，確認你熟悉所有操作。交車當天會給你三份文件：保養手冊、PDI 報告、量測原始數據。</p>
+          </div>
+          <div class="pstage__meta">
+            <em>OUTPUT</em>
+            <b>鑰匙 + 三份文件</b>
+            約 60 分鐘
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-between mt-l" style="border-top:1px solid var(--line);padding-top:22px">
+        <p class="small">全程有任何疑問，都可以直接聯繫你的業務或致電展示中心，不需要透過客服轉接。</p>
+        <a class="btn btn--sm" href="faq.html">常見問題</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選配 -->
+  <section class="section section--edge" style="background:var(--bg-2)">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="sec-head__no">ATELIER</span>
+        <div class="sec-head__main">
+          <h2 class="h2">46 項客製選配<em>勾選即時試算</em></h2>
+          <p>以下為 GT 3.0 的完整選配清單。勾選右側會即時計算總額，方便你在來展示中心前先做功课。</p>
+        </div>
+      </div>
+
+      <div class="cfg-wrap" data-configurator data-base="12880000">
+
+        <div class="cfg-list">
+
+          <div class="cfg-cat"><h3>外觀與空力</h3><span>Exterior</span><em>8 項</em></div>
+
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="0"> 標準車漆（8 色可選）</label>
+            <span class="opt-code">EXT-01</span>
+            <span class="opt-price">0</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="180000"> 石墨灰金屬漆</label>
+            <span class="opt-code">EXT-02</span>
+            <span class="opt-price">+ 180,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="260000"> 珍珠白客製漆</label>
+            <span class="opt-code">EXT-03</span>
+            <span class="opt-price">+ 260,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="420000"> Nero Opaco 消光黑</label>
+            <span class="opt-code">EXT-04</span>
+            <span class="opt-price">+ 420,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="285000"> 矩陣式雷射頭燈</label>
+            <span class="opt-code">EXT-05</span>
+            <span class="opt-price">+ 285,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="680000"> 碳纖維空力套件</label>
+            <span class="opt-code">EXT-06</span>
+            <span class="opt-price">+ 680,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="420000"> 21 吋鍛造輪圈</label>
+            <span class="opt-code">EXT-07</span>
+            <span class="opt-price">+ 420,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="96000"> 黑色外觀套件（廠徽・窗框）</label>
+            <span class="opt-code">EXT-08</span>
+            <span class="opt-price">+ 96,000</span>
+          </div>
+
+          <div class="cfg-cat"><h3>動力與底盤</h3><span>Powertrain</span><em>5 項</em></div>
+
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="360000"> 賽道排氣系統（鈦合金）</label>
+            <span class="opt-code">PWR-01</span>
+            <span class="opt-price">+ 360,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="520000"> 碳陶瓷煞車升級（410 mm）</label>
+            <span class="opt-code">PWR-02</span>
+            <span class="opt-price">+ 520,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="185000"> 電子限滑差速器強化</label>
+            <span class="opt-code">PWR-03</span>
+            <span class="opt-price">+ 185,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="128000"> 主動式引擎腳（賽道用）</label>
+            <span class="opt-code">PWR-04</span>
+            <span class="opt-price">+ 128,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="64000"> 加大冷卻模組</label>
+            <span class="opt-code">PWR-05</span>
+            <span class="opt-price">+ 64,000</span>
+          </div>
+
+          <div class="cfg-cat"><h3>內裝與座椅</h3><span>Interior</span><em>6 項</em></div>
+
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="0"> 標準真皮座椅（黑 / 灰）</label>
+            <span class="opt-code">INT-01</span>
+            <span class="opt-price">0</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="240000"> 半苯胺皮革（5 色）</label>
+            <span class="opt-code">INT-02</span>
+            <span class="opt-price">+ 240,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="480000"> 碳纖維賽道桶型座椅</label>
+            <span class="opt-code">INT-03</span>
+            <span class="opt-price">+ 480,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="86000"> 對比色縫線（4 色）</label>
+            <span class="opt-code">INT-04</span>
+            <span class="opt-price">+ 86,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="168000"> Alcantara 車頂內襯</label>
+            <span class="opt-code">INT-05</span>
+            <span class="opt-price">+ 168,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="320000"> 全景玻璃車頂（可調光）</label>
+            <span class="opt-code">INT-06</span>
+            <span class="opt-price">+ 320,000</span>
+          </div>
+
+          <div class="cfg-cat"><h3>科技與安全</h3><span>Technology</span><em>5 項</em></div>
+
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="128000"> 環景攝影（360 度）</label>
+            <span class="opt-code">TEC-01</span>
+            <span class="opt-price">+ 128,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="96000"> 智慧巡航含車道維持</label>
+            <span class="opt-code">TEC-02</span>
+            <span class="opt-price">+ 96,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="186000"> 抬頭顯示器（AR 導航）</label>
+            <span class="opt-code">TEC-03</span>
+            <span class="opt-price">+ 186,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="148000"> 720 W 音響升級（14 支）</label>
+            <span class="opt-code">TEC-04</span>
+            <span class="opt-price">+ 148,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="56000"> 無線充電與數位鑰匙</label>
+            <span class="opt-code">TEC-05</span>
+            <span class="opt-price">+ 56,000</span>
+          </div>
+
+          <div class="cfg-cat"><h3>賽道與旅行</h3><span>Track &amp; Touring</span><em>4 項</em></div>
+
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="138000"> 防滾籠（後座移除）</label>
+            <span class="opt-code">TRK-01</span>
+            <span class="opt-price">+ 138,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="72000"> 賽道胎壓監測升級</label>
+            <span class="opt-code">TRK-02</span>
+            <span class="opt-price">+ 72,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="128000"> 車頂行李架（旅行用）</label>
+            <span class="opt-code">TRK-03</span>
+            <span class="opt-price">+ 128,000</span>
+          </div>
+          <div class="cfg-row">
+            <label><input type="checkbox" data-price="44000"> 尾門電動啟閉</label>
+            <span class="opt-code">TRK-04</span>
+            <span class="opt-price">+ 44,000</span>
+          </div>
+        </div>
+
+        <aside class="cfg-sum">
+          <div class="cfg-sum__h">試算 / Estimation</div>
+          <div class="cfg-sum__body">
+            <dl>
+              <div><dt>GT 3.0 基礎車價</dt><dd>12,880,000</dd></div>
+              <div><dt>已選選配</dt><dd data-cfg-count>0 項</dd></div>
+            </dl>
+            <div class="cfg-sum__total">
+              <span>Total NTD</span>
+              <b data-cfg-total>12,880,000</b>
+            </div>
+            <p class="small" style="margin-top:12px">未含保險、領牌與燃料稅。實際報價以展示中心確認為準。</p>
+            <a class="btn btn--red" href="booking.html">帶著清單去試駕</a>
+            <a class="btn" href="contact.html">預約選配室</a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 交車前須知 -->
+  <section class="section">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="sec-head__no">NOTES</span>
+        <div class="sec-head__main">
+          <h2 class="h2">四個容易被忽略的細節<em>read before you sign</em></h2>
+          <p>這些不是免責聲明，是我們遇過車主後來才發現的事。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="card__no">N / 01</span>
+          <h3>客製車漆不能中途改</h3>
+          <p>車輛進入塗裝線之後就無法變更車色。若你在訂車後想改，只能取消原訂單重新排隊，訂金依合約第 7 條處理。建議在選配室看過實體色板再決定。</p>
+          <div class="card__spec">
+            <div><span>可變更期限</span><b>進入產線前</b></div>
+            <div><span>車漆選項</span><b>8 標準 + 6 客製</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card__no">N / 02</span>
+          <h3>碳纖維套件會影響驗車</h3>
+          <p>安裝固定式尾翼與前下擾流的車輛，需於驗車時確認是否符合法規高度限制。我們會在交車前協助確認，必要時提供符合法規的替代方案。</p>
+          <div class="card__spec">
+            <div><span>需驗車項目</span><b>尾翼・前下擾流</b></div>
+            <div><span>協助</span><b>交車前確認</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card__no">N / 03</span>
+          <h3>賽道桶椅會犧牲後座</h3>
+          <p>選配碳纖維桶型座椅後，後座將改為固定式，無法調整傾角，也不再提供中央扶手。若你有經常載人的需求，建議維持標準座椅並加選包覆性升級。</p>
+          <div class="card__spec">
+            <div><span>減重</span><b>18.4 kg</b></div>
+            <div><span>後座</span><b>固定式</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card__no">N / 04</span>
+          <h3>選配不影響保固，但影響保養</h3>
+          <p>所有原廠選配皆不影響保固，但賽道排氣系統會改變保養週期（建議每 10,000 公里檢查一次閥門作動）。碳陶瓷煞車的來令片更換成本約為標準品的 4 倍。</p>
+          <div class="card__spec">
+            <div><span>排氣保養</span><b>每 10,000 km</b></div>
+            <div><span>來令片成本</span><b>約 4 倍</b></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="book">
+    <div class="book__bg">
+      <img src="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=1800&q=80" alt="橘色低身跑車停於水泥車庫內" loading="lazy">
+    </div>
+    <div class="shell">
+      <div class="book__in" style="grid-template-columns:1fr">
+        <div data-reveal style="max-width:720px">
+          <span class="eyebrow">Start Here</span>
+          <h2 class="h2 mt-m">流程讀完了，<br>從第一步開始<em>stage one</em></h2>
+          <p class="lede mt-m">
+            預約賞車不需要任何準備，也不用帶訂金。先來看車、聊聊你的使用習慣，
+            我們再一起決定要不要進入第二步。
+          </p>
+          <div class="mt-l" style="display:flex;gap:14px;flex-wrap:wrap">
+            <a class="btn btn--red" href="booking.html">預約賞車與試駕</a>
+            <a class="btn" href="services.html">先看車款目錄</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer__locator">
+    <a href="contact.html"><b>TAIPEI</b><span>台北內湖旗艦館</span><small>02 8791 6800</small></a>
+    <a href="contact.html"><b>TAICHUNG</b><span>台中七期展示中心</span><small>04 2259 3300</small></a>
+    <a href="contact.html"><b>KAOHSIUNG</b><span>高雄亞灣展示中心</span><small>07 536 2200</small></a>
+    <a href="contact.html"><b>TAINAN</b><span>台南安平服務中心</span><small>06 298 7700</small></a>
+    <a href="contact.html"><b>TAOYUAN</b><span>桃園藝文特區</span><small>03 356 9900</small></a>
+  </div>
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+              <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand__name">Veloce</span>
+            <span class="brand__sub">Motors · Taiwan</span>
+          </span>
+        </a>
+        <p>以規格說話的豪華性能車品牌。全車系標配碳纖維單體車架，五座展示中心提供試駕與客製選配。</p>
+      </div>
+      <div class="footer__col">
+        <h4>車款</h4>
+        <ul>
+          <li><a href="services.html">車款目錄</a></li>
+          <li><a href="service-detail.html">GT 3.0 規格</a></li>
+          <li><a href="process.html">客製選配</a></li>
+          <li><a href="portfolio.html">車主交車紀錄</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="about.html">品牌沿革</a></li>
+          <li><a href="blog.html">汽車專欄</a></li>
+          <li><a href="reviews.html">車主評價</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>聯絡</h4>
+        <ul>
+          <li><a href="booking.html">預約試駕</a></li>
+          <li><a href="contact.html">展示中心</a></li>
+          <li><a href="tel:+886287916800">02 8791 6800</a></li>
+          <li><a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a></li>
+        </ul>
+        <p class="footer__loc" style="margin-top:14px">
+          <b>台北市內湖區瑞光路 358 號</b>
+          週一 — 週五 09:30 — 20:00<br>週六 — 週日 10:00 — 18:00
+        </p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> VELOCE MOTORS 極速汽車 · 全職設計視角 T008</span>
+      <span><a href="faq.html">常見問題</a> · <a href="booking.html">試駕預約</a> · <a href="contact.html">展示中心</a></span>
+      <span>規格與售價依年式調整，以展示中心公告為準</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

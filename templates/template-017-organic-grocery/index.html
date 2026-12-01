@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青禾市集 Ching Ho Market｜台北有機蔬果・產地直送與季節箱</title>
+<meta name="description" content="青禾市集是台北的有機蔬果店，與全台 18 位小農合作，每週二、五清晨產地直送。提供單品選購、季節箱訂閱與門市自取，價格與產地全部公開在貨架標價上。">
+<link rel="canonical" href="https://example.com/templates/template-017-organic-grocery/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="青禾市集 Ching Ho Market｜台北有機蔬果・產地直送">
+<meta property="og:description" content="18 位小農、每週兩次產地直送。單品選購、季節箱訂閱，價格與產地全部公開。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-017-organic-grocery/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f2e7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Newsreader:ital,wght@0,300;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GroceryStore","name":"青禾市集 Ching Ho Market","description":"台北有機蔬果專賣，18 位合作小農，每週二、五產地直送。","telephone":"+886-2-2391-5580","email":"hello@chinghomarket.tw","address":{"@type":"PostalAddress","streetAddress":"泰順街 40 巷 12 號","addressLocality":"台北市大安區","postalCode":"106","addressCountry":"TW"},"openingHours":"Tu-Su 08:00-20:00","priceRange":"NT$45-1280","paymentAccepted":"現金, 信用卡, 電子支付"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ Header ============ -->
+<header class="site-header">
+  <div class="shell">
+    <div class="hdr">
+      <a class="brand" href="index.html" aria-label="青禾市集 首頁">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5ZM12 13c0-2.4-1.7-4-4-4 0 2.4 1.7 4 4 4ZM12 17c0-2-1.4-3.4-3.4-3.4 0 2 1.4 3.4 3.4 3.4Z"/></svg>
+        </span>
+        <span>
+          <span class="brand__cn">青禾市集</span>
+          <span class="brand__en">Ching Ho Market</span>
+        </span>
+      </a>
+
+      <nav class="tabs" aria-label="商品分類">
+        <a href="services.html">本週蔬果</a>
+        <a href="services.html#veg">蔬菜</a>
+        <a href="services.html#fruit">水果</a>
+        <a href="services.html#pantry">蛋奶與乾貨</a>
+        <a href="services.html#save">惜食區</a>
+        <a href="about.html">關於青禾</a>
+        <a href="blog.html">產地筆記</a>
+      </nav>
+
+      <div class="hdr__cta">
+        <a class="hdr__cart" href="booking.html" aria-label="季節箱訂閱，購物車 0 件">
+          訂閱箱 <b data-cart-count>0</b>
+        </a>
+        <a class="btn btn--fill btn--sm" href="booking.html">訂季節箱</a>
+      </div>
+
+      <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="開啟選單">
+        <i aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Drawer ============ -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <span class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5ZM12 13c0-2.4-1.7-4-4-4 0 2.4 1.7 4 4 4ZM12 17c0-2-1.4-3.4-3.4-3.4 0 2 1.4 3.4 3.4 3.4Z"/></svg>
+      </span>
+      <span>
+        <span class="brand__cn">青禾市集</span>
+        <span class="brand__en">Ching Ho Market</span>
+      </span>
+    </span>
+    <button class="drawer__close" aria-label="關閉選單">
+      <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <nav class="drawer__nav" aria-label="主要選單">
+    <a href="index.html" class="is-on"><em>01</em>首頁</a>
+    <a href="about.html"><em>02</em>關於青禾</a>
+    <a href="services.html"><em>03</em>本週蔬果</a>
+    <a href="service-detail.html"><em>04</em>單品介紹</a>
+    <a href="portfolio.html"><em>05</em>合作農場</a>
+    <a href="reviews.html"><em>06</em>顧客評價</a>
+    <a href="faq.html"><em>07</em>常見問題</a>
+    <a href="booking.html"><em>08</em>季節箱訂閱</a>
+    <a href="process.html"><em>09</em>配送流程</a>
+    <a href="blog.html"><em>10</em>產地筆記</a>
+    <a href="contact.html"><em>11</em>門市資訊</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>門市</b>
+    <p>台北市大安區泰順街 40 巷 12 號<br>週二 — 週日 08:00 — 20:00</p>
+    <b style="margin-top:14px">電話</b>
+    <p><a href="tel:+886223915580">02 2391 5580</a></p>
+    <a class="btn btn--fill btn--block" href="booking.html">訂季節箱</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ Hero · produce basket ============ -->
+  <section class="hero">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <div class="hero__kicker">
+          <i aria-hidden="true"></i>
+          <span>Week 09 · 2026 春季</span>
+        </div>
+        <h1 class="h-hero">
+          今天的菜，<br>
+          昨天還<em>在土裡</em>。
+        </h1>
+        <p class="hero__sub">
+          青禾和全台 18 位小農合作，每週二、五清晨從產地出發，
+          中午前進門市。架上每一樣都標了農場、採收日與單價——
+          不漂亮的不會丟掉，會便宜賣。
+        </p>
+        <div class="hero__acts">
+          <a class="btn btn--fill btn--lg" href="services.html">看本週蔬果</a>
+          <a class="btn btn--lg" href="booking.html">訂季節箱</a>
+        </div>
+      </div>
+
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=1400&q=80"
+             alt="市場攤位上堆滿剛到貨的葉菜、根莖與番茄" fetchpriority="high">
+        <div class="hero__tag">
+          <span class="label">This week's basket</span>
+          <b>春季綜合箱</b>
+          <p>10 — 12 樣當季蔬果，依實際採收調整</p>
+          <span class="price">NT$ 1,280<small style="font-size:10px;font-family:var(--ff-mono);font-weight:400;color:var(--ink-4)"> / 週</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Ticker ============ -->
+  <div class="ticker" aria-label="本週到貨公告">
+    <span class="ticker__label">本週到貨</span>
+    <div class="ticker__track">
+      <div class="ticker__run">
+        <span>紅蘿蔔 · 三星 · 02/24 採</span>
+        <span>水果玉米 · 土庫 · 02/24 採</span>
+        <span>牛番茄 · 美濃 · 02/25 採</span>
+        <span>青花菜 · 溪湖 · 02/24 採</span>
+        <span>土雞蛋 · 竹東 · 02/26 撿</span>
+        <span>山蕉 · 集集 · 02/23 採</span>
+        <span>紅蘿蔔 · 三星 · 02/24 採</span>
+        <span>水果玉米 · 土庫 · 02/24 採</span>
+        <span>牛番茄 · 美濃 · 02/25 採</span>
+        <span>青花菜 · 溪湖 · 02/24 採</span>
+        <span>土雞蛋 · 竹東 · 02/26 撿</span>
+        <span>山蕉 · 集集 · 02/23 採</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 01 · 貨架 ============ -->
+  <section class="sec">
+    <div class="shell">
+      <div class="head head--row">
+        <div class="head__txt">
+          <span class="label">01 / The shelf</span>
+          <h2 class="h-xl">四排貨架，就是全部的菜</h2>
+          <p>
+            我們不賣進口蔬菜、不做切好的水果盒、不賣超過 40 種品項。
+            貨架只有四排：蔬菜、果菜、水果、蛋奶與乾貨。
+            每天上午十點補貨，賣完就沒有了。
+          </p>
+        </div>
+        <a class="link" href="services.html">完整品項與價格</a>
+      </div>
+
+      <div class="shelf">
+
+        <div class="shelf__row">
+          <div class="shelf__side">
+            <span class="shelf__no">SHELF 01</span>
+            <h3>蔬菜</h3>
+            <p>每日清晨到貨。葉菜兩天內吃完，根莖可放一週。</p>
+            <a class="link" href="services.html#veg">8 樣</a>
+          </div>
+          <div class="shelf__items">
+            <article class="prod">
+              <div class="prod__img">
+                <span class="prod__badge">今日採</span>
+                <img src="https://images.unsplash.com/photo-1447175008436-054170c2e979?w=600&q=80" alt="成把的紅蘿蔔，鬚根還帶著土" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>紅蘿蔔</h4>
+                <span class="tiny">宜蘭三星 · 陳家</span>
+                <div class="prod__foot"><span class="price">NT$ 55</span><span class="unit">/ 3 條</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <span class="prod__badge">本週主推</span>
+                <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600&q=80" alt="帶殼的水果玉米，鬚還是濕的" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>水果玉米</h4>
+                <span class="tiny">雲林土庫 · 林家</span>
+                <div class="prod__foot"><span class="price">NT$ 90</span><span class="unit">/ 2 支</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600&q=80" alt="帶皮馬鈴薯堆在木箱裡" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>台農一號馬鈴薯</h4>
+                <span class="tiny">雲林斗南 · 林家</span>
+                <div class="prod__foot"><span class="price">NT$ 85</span><span class="unit">/ 1kg</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="shelf__row">
+          <div class="shelf__side">
+            <span class="shelf__no">SHELF 02</span>
+            <h3>果菜</h3>
+            <p>番茄、瓜類與花菜。常溫放，不要急著冰。</p>
+            <a class="link" href="services.html#veg">含在上列</a>
+          </div>
+          <div class="shelf__items">
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469?w=600&q=80" alt="一顆熟透的牛番茄放在木板上" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>牛番茄</h4>
+                <span class="tiny">高雄美濃 · 劉家</span>
+                <div class="prod__foot"><span class="price">NT$ 95</span><span class="unit">/ 600g</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <span class="prod__badge prod__badge--hot">剩 6 份</span>
+                <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=600&q=80" alt="藤上整串成熟的紅番茄" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>玉女小番茄</h4>
+                <span class="tiny">高雄美濃 · 劉家</span>
+                <div class="prod__foot"><span class="price">NT$ 120</span><span class="unit">/ 盒</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&q=80" alt="一整顆青花菜，切口還很白" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>青花菜</h4>
+                <span class="tiny">彰化溪湖 · 許家</span>
+                <div class="prod__foot"><span class="price">NT$ 70</span><span class="unit">/ 顆</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="shelf__row">
+          <div class="shelf__side">
+            <span class="shelf__no">SHELF 03</span>
+            <h3>水果</h3>
+            <p>依產季輪替。非當季不進，也不冷藏過季。</p>
+            <a class="link" href="services.html#fruit">8 樣</a>
+          </div>
+          <div class="shelf__items">
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&q=80" alt="黃色背景前一串成熟的香蕉" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>山蕉</h4>
+                <span class="tiny">南投集集 · 陳家</span>
+                <div class="prod__foot"><span class="price">NT$ 75</span><span class="unit">/ 串</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <span class="prod__badge">當季</span>
+                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=600&q=80" alt="一整箱帶皮的紅蘋果" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>蜜蘋果</h4>
+                <span class="tiny">台中梨山 · 林班</span>
+                <div class="prod__foot"><span class="price">NT$ 190</span><span class="unit">/ 4 顆</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=600&q=80" alt="帶葉的柑橘掛在枝條上" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>茂谷柑</h4>
+                <span class="tiny">雲林古坑 · 廖家</span>
+                <div class="prod__foot"><span class="price">NT$ 150</span><span class="unit">/ 1.5kg</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="shelf__row">
+          <div class="shelf__side">
+            <span class="shelf__no">SHELF 04</span>
+            <h3>蛋奶與乾貨</h3>
+            <p>常溫存放。蛋與乳品建議一週內用完。</p>
+            <a class="link" href="services.html#pantry">7 樣</a>
+          </div>
+          <div class="shelf__items">
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=600&q=80" alt="陶碗裡裝著剛撿回來的褐色雞蛋" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>土雞蛋</h4>
+                <span class="tiny">新竹竹東 · 彭家</span>
+                <div class="prod__foot"><span class="price">NT$ 180</span><span class="unit">/ 10 顆</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&q=80" alt="玻璃杯與紙盒裝的鮮乳放在木桌上" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>單一牧場鮮乳</h4>
+                <span class="tiny">彰化福興 · 許家</span>
+                <div class="prod__foot"><span class="price">NT$ 120</span><span class="unit">/ 936ml</span></div>
+              </div>
+            </article>
+            <article class="prod">
+              <div class="prod__img">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="剛出爐的全麥麵包與麥穗" loading="lazy">
+              </div>
+              <div class="prod__body">
+                <h4>全麥酸種</h4>
+                <span class="tiny">台北文山 · 陳師傅</span>
+                <div class="prod__foot"><span class="price">NT$ 160</span><span class="unit">/ 條</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="tiny mt-m">
+        價格為 2026 年 2 月門市售價，產季與氣候會影響供貨。
+        架上若標示「惜食」，代表外觀不佳但品質無虞，折扣 5 — 7 折。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 02 · 季節箱 ============ -->
+  <section class="sec sec--wash sec--line">
+    <div class="shell">
+      <div class="head head--row">
+        <div class="head__txt">
+          <span class="label">02 / Season box</span>
+          <h2 class="h-xl">季節箱：每週一次，不用想菜單</h2>
+          <p>
+            我們依當週採收狀況配箱，10 到 12 樣，附一張手寫的料理建議。
+            可以選「全蔬果」或「含蛋奶」，也可以指定不吃什麼。
+            週二或週五配送，門市自取折 100 元。
+          </p>
+        </div>
+        <a class="link" href="booking.html">訂閱說明</a>
+      </div>
+
+      <div class="grid g-3" style="align-items:stretch">
+        <div class="crate" data-reveal>
+          <div class="box-head">
+            <div>
+              <span class="label">Small · 1 — 2 人</span>
+              <h3 class="h-md" style="margin-top:8px">小箱</h3>
+            </div>
+            <div class="box-price"><b>880</b><span>／週</span></div>
+          </div>
+          <p class="muted" style="margin-top:10px;font-size:13px">適合單身或兩人小家庭。約 7 — 9 樣。</p>
+          <ul class="basket-list">
+            <li><span>蔬菜與果菜</span><span class="qty">4 樣</span><span class="val">NT$ 320</span></li>
+            <li><span>根莖</span><span class="qty">2 樣</span><span class="val">NT$ 190</span></li>
+            <li><span>水果</span><span class="qty">2 樣</span><span class="val">NT$ 280</span></li>
+            <li><span>乾貨</span><span class="qty">1 樣</span><span class="val">NT$ 90</span></li>
+          </ul>
+          <a class="btn btn--block" href="booking.html" style="margin-top:18px">選小箱</a>
+        </div>
+
+        <div class="crate crate--deep" data-reveal data-delay="70">
+          <div class="box-head">
+            <div>
+              <span class="label">Standard · 3 — 4 人</span>
+              <h3 class="h-md" style="margin-top:8px">標準箱</h3>
+            </div>
+            <div class="box-price" style="color:#f0b39a"><b>1,280</b><span>／週</span></div>
+          </div>
+          <p style="margin-top:10px;font-size:13px;color:#c3d2b2">最多人訂的一種。約 10 — 12 樣，含一份蛋或乳品。</p>
+          <ul class="basket-list">
+            <li><span>蔬菜與果菜</span><span class="qty">5 樣</span><span class="val">NT$ 400</span></li>
+            <li><span>根莖</span><span class="qty">3 樣</span><span class="val">NT$ 280</span></li>
+            <li><span>水果</span><span class="qty">3 樣</span><span class="val">NT$ 420</span></li>
+            <li><span>蛋奶或豆製品</span><span class="qty">1 份</span><span class="val">NT$ 180</span></li>
+          </ul>
+          <a class="btn btn--tomato btn--block" href="booking.html" style="margin-top:18px">選標準箱</a>
+        </div>
+
+        <div class="crate" data-reveal data-delay="140">
+          <div class="box-head">
+            <div>
+              <span class="label">Large · 5 人以上</span>
+              <h3 class="h-md" style="margin-top:8px">大箱</h3>
+            </div>
+            <div class="box-price"><b>1,880</b><span>／週</span></div>
+          </div>
+          <p class="muted" style="margin-top:10px;font-size:13px">大家庭或共食團。約 14 — 16 樣，可要求分裝。</p>
+          <ul class="basket-list">
+            <li><span>蔬菜與果菜</span><span class="qty">7 樣</span><span class="val">NT$ 560</span></li>
+            <li><span>根莖</span><span class="qty">4 樣</span><span class="val">NT$ 380</span></li>
+            <li><span>水果</span><span class="qty">4 樣</span><span class="val">NT$ 600</span></li>
+            <li><span>蛋奶與乾貨</span><span class="qty">2 份</span><span class="val">NT$ 340</span></li>
+          </ul>
+          <a class="btn btn--block" href="booking.html" style="margin-top:18px">選大箱</a>
+        </div>
+      </div>
+
+      <div class="grid g-4 mt-l" style="gap:clamp(14px,2vw,26px)">
+        <div class="vcard">
+          <span class="label">01</span>
+          <h3 class="h-sm">隨時可停</h3>
+          <p>訂閱以四週為一期，但任何一週都能暫停或取消，不用打電話，從信裡的連結點一下就好。</p>
+        </div>
+        <div class="vcard">
+          <span class="label">02</span>
+          <h3 class="h-sm">可指定不吃</h3>
+          <p>香菜、苦瓜、茄子——最多可以排除三樣。我們不會用別的東西硬補，會直接扣掉價格。</p>
+        </div>
+        <div class="vcard">
+          <span class="label">03</span>
+          <h3 class="h-sm">附料理建議</h3>
+          <p>每箱一張手寫小卡，寫這週的菜怎麼配、哪些要先吃。不是印刷品，是當週寫的。</p>
+        </div>
+        <div class="vcard">
+          <span class="label">04</span>
+          <h3 class="h-sm">不用袋子</h3>
+          <p>用可回收的塑膠籃配送，下次送貨時收回。如果你需要紙袋，我們會收 5 元。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 · 產地 ============ -->
+  <section class="sec">
+    <div class="shell">
+      <div class="split split--top">
+        <div data-reveal>
+          <span class="label">03 / Where it comes from</span>
+          <h2 class="h-xl" style="margin:14px 0 18px">18 位農友，<br>名字都寫在架上</h2>
+          <p class="lede">
+            我們不向盤商批貨。每一樣菜都能追溯到具體的農場與農友，
+            價格是我們跟農友談好的收購價加上固定比例的管銷，
+            不是「市場行情」。
+          </p>
+          <p class="muted" style="margin-top:14px">
+            有些農友我們合作超過八年，有些才剛開始。新農友的第一批貨，
+            我們會先自己買回家煮，確認品質才上架。
+          </p>
+          <div class="stats" style="margin-top:clamp(24px,3vw,36px)">
+            <div><b>18<i>位</i></b><span>合作農友</span></div>
+            <div><b>7<i>年</i></b><span>平均合作年數</span></div>
+            <div><b>2<i>次</i></b><span>每週到貨</span></div>
+            <div><b>96<i>%</i></b><span>可溯源品項</span></div>
+          </div>
+        </div>
+
+        <div data-reveal data-delay="80">
+          <div class="grid" style="gap:10px">
+            <div class="frame frame--169">
+              <img src="https://images.unsplash.com/photo-1595475038784-bbe439ff41e6?w=1000&q=80" alt="戴著帽子的農友站在田邊，手上抱著剛採的紅蘿蔔" loading="lazy">
+              <figcaption>宜蘭三星 · 陳大哥 · 合作第 9 年</figcaption>
+            </div>
+            <div class="grid g-2" style="gap:10px">
+              <div class="frame frame--11">
+                <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&q=80" alt="藍天下剛整好地的農田，田壟一路延伸到山邊" loading="lazy">
+                <figcaption>苗栗苑裡 · 日出前的田</figcaption>
+              </div>
+              <div class="frame frame--11">
+                <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=80" alt="田裡剛拔起的紅蘿蔔與辣椒擺在一起" loading="lazy">
+                <figcaption>雲林土庫 · 採收後的田邊</figcaption>
+              </div>
+            </div>
+          </div>
+          <a class="link" href="portfolio.html" style="margin-top:18px">看全部合作農場</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 · 價格表 ============ -->
+  <section class="sec sec--paper2 sec--line">
+    <div class="shell">
+      <div class="head">
+        <span class="label">04 / Price board</span>
+        <h2 class="h-xl">本週價格看板</h2>
+        <p>
+          貨架上的標價就是這個價格。我們不做「原價劃線」、
+          不做「買二送一」，也不在結帳時加價。以下為 02/24 — 03/01 的有效價格。
+        </p>
+      </div>
+
+      <div class="grid g-2" style="align-items:start;gap:clamp(20px,3.4vw,50px)">
+        <div data-reveal>
+          <table class="tbl">
+            <caption>蔬菜與果菜</caption>
+            <thead>
+              <tr><th scope="col">品項</th><th scope="col">產地</th><th class="n" scope="col">規格</th><th class="n" scope="col">價格</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>紅蘿蔔</td><td>宜蘭三星</td><td class="n">3 條</td><td class="n big">55</td></tr>
+              <tr><td>水果玉米</td><td>雲林土庫</td><td class="n">2 支</td><td class="n big">90</td></tr>
+              <tr><td>台農一號馬鈴薯</td><td>雲林斗南</td><td class="n">1kg</td><td class="n big">85</td></tr>
+              <tr><td>牛番茄</td><td>高雄美濃</td><td class="n">600g</td><td class="n big">95</td></tr>
+              <tr><td>玉女小番茄</td><td>高雄美濃</td><td class="n">1 盒</td><td class="n big">120</td></tr>
+              <tr><td>青花菜</td><td>彰化溪湖</td><td class="n">1 顆</td><td class="n big">70</td></tr>
+              <tr><td>綠蘆筍</td><td>屏東里港</td><td class="n">1 把</td><td class="n big">180</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div data-reveal data-delay="80">
+          <table class="tbl">
+            <caption>水果、蛋奶與乾貨</caption>
+            <thead>
+              <tr><th scope="col">品項</th><th scope="col">產地</th><th class="n" scope="col">規格</th><th class="n" scope="col">價格</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>山蕉</td><td>南投集集</td><td class="n">1 串</td><td class="n big">75</td></tr>
+              <tr><td>蜜蘋果</td><td>台中梨山</td><td class="n">4 顆</td><td class="n big">190</td></tr>
+              <tr><td>茂谷柑</td><td>雲林古坑</td><td class="n">1.5kg</td><td class="n big">150</td></tr>
+              <tr><td>土雞蛋</td><td>新竹竹東</td><td class="n">10 顆</td><td class="n big">180</td></tr>
+              <tr><td>單一牧場鮮乳</td><td>彰化福興</td><td class="n">936ml</td><td class="n big">120</td></tr>
+              <tr><td>全麥酸種</td><td>台北文山</td><td class="n">1 條</td><td class="n big">160</td></tr>
+              <tr><td>本地小麥粒</td><td>台中大雅</td><td class="n">500g</td><td class="n big">90</td></tr>
+            </tbody>
+          </table>
+          <p class="tiny mt-s">價格單位為新台幣。標價已含稅，結帳不再加收。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · 惜食 ============ -->
+  <section class="sec">
+    <div class="shell">
+      <div class="grid g-2" style="align-items:center;gap:clamp(24px,4vw,58px)">
+        <div class="frame frame--43" data-reveal>
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1000&q=80" alt="市場攤位上顏色各異的蔬果，堆得滿滿的" loading="lazy">
+          <figcaption>惜食區 · 每天下午四點後上架</figcaption>
+        </div>
+        <div data-reveal data-delay="80">
+          <span class="label">05 / Not pretty, still good</span>
+          <h2 class="h-xl" style="margin:14px 0 16px">長得醜的菜，<br>還是菜</h2>
+          <p class="lede">
+            小農的菜有大有小、有蟲咬、有彎的。盤商不收，農友只能丟掉。
+            我們收，用 5 到 7 折賣，標籤寫「惜食」。
+            每天下午四點上架，通常六點前就空了。
+          </p>
+          <div class="grid g-3" style="margin-top:24px;gap:14px">
+            <div>
+              <b class="num" style="font-size:1.6rem;display:block;color:var(--deep)">4.2<i style="font-style:normal;font-size:.5em;color:var(--sage)"> 噸</i></b>
+              <span class="tiny" style="display:block;margin-top:4px">2025 年搶救的蔬果</span>
+            </div>
+            <div>
+              <b class="num" style="font-size:1.6rem;display:block;color:var(--deep)">5<i style="font-style:normal;font-size:.5em;color:var(--sage)"> 折</i></b>
+              <span class="tiny" style="display:block;margin-top:4px">最低折扣</span>
+            </div>
+            <div>
+              <b class="num" style="font-size:1.6rem;display:block;color:var(--deep)">1<i style="font-style:normal;font-size:.5em;color:var(--sage)"> 位</i></b>
+              <span class="tiny" style="display:block;margin-top:4px">專責惜食處理</span>
+            </div>
+          </div>
+          <a class="link" href="blog.html" style="margin-top:22px">讀惜食筆記</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 · 顧客 ============ -->
+  <section class="sec sec--line">
+    <div class="shell">
+      <div class="head head--row">
+        <div class="head__txt">
+          <span class="label">06 / Regulars</span>
+          <h2 class="h-xl">固定會來的人</h2>
+          <p>門市每天大約 90 位客人，其中一半是熟客。以下是他們留下來的話。</p>
+        </div>
+        <a class="link" href="reviews.html">更多評價</a>
+      </div>
+
+      <div class="grid g-3">
+        <article class="review" data-reveal>
+          <span class="review__stars" aria-label="5 顆星">★★★★★</span>
+          <p class="review__txt">
+            我住對面，每個禮拜三下班來拿箱。最喜歡的是那張手寫卡，
+            有一次寫「玉米先煮，番茄可以撐到週末」，我就照著煮。
+            這種事連鎖超市不會做。
+          </p>
+          <div class="review__who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=80" alt="顧客黃小姐的肖像">
+            <div><b>黃小姐</b><span>標準箱 · 訂閱 2 年</span></div>
+          </div>
+        </article>
+        <article class="review" data-reveal data-delay="70">
+          <span class="review__stars" aria-label="4 顆星">★★★★☆</span>
+          <p class="review__txt">
+            品質很好，但老實說價格不便宜。我後來改成兩週一次，
+            搭配一般超市的葉菜。這樣對我比較剛好。
+          </p>
+          <div class="review__who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=120&q=80" alt="顧客陳先生的肖像">
+            <div><b>陳先生</b><span>小箱 · 訂閱 8 個月</span></div>
+          </div>
+        </article>
+        <article class="review" data-reveal data-delay="140">
+          <span class="review__stars" aria-label="5 顆星">★★★★★</span>
+          <p class="review__txt">
+            我開餐廳，跟青禾叫菜三年。最方便的是可以直接問「這週什麼最好」，
+            他們會老實說哪一樣這週別買。這種誠實比便宜重要。
+          </p>
+          <div class="review__who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80" alt="顧客林主廚的肖像">
+            <div><b>林主廚</b><span>餐廳叫菜 · 3 年</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · 門市 ============ -->
+  <section class="sec sec--wash sec--line">
+    <div class="shell">
+      <div class="split">
+        <div data-reveal>
+          <span class="label">07 / Visit</span>
+          <h2 class="h-xl" style="margin:14px 0 16px">泰順街 40 巷，<br>一棵老榕樹旁邊</h2>
+          <p class="lede">
+            門市不大，12 坪。走進去會先看到黑板，上面寫今天到貨的品項與產地。
+            沒有推車，用門口的藤籃；沒有會員卡，也不需要。
+          </p>
+          <dl class="grid" style="gap:12px;margin-top:24px;grid-template-columns:auto 1fr;font-size:13.5px">
+            <dt class="tiny" style="letter-spacing:.16em">ADDRESS</dt><dd>台北市大安區泰順街 40 巷 12 號</dd>
+            <dt class="tiny" style="letter-spacing:.16em">HOURS</dt><dd>週二 — 週日 08:00 — 20:00（週一公休）</dd>
+            <dt class="tiny" style="letter-spacing:.16em">MRT</dt><dd>台電大樓站 2 號出口，步行 5 分鐘</dd>
+            <dt class="tiny" style="letter-spacing:.16em">PHONE</dt><dd><a href="tel:+886223915580" style="border-bottom:1px solid var(--line-3)">02 2391 5580</a></dd>
+          </dl>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px">
+            <a class="btn btn--fill" href="contact.html">交通與停車</a>
+            <a class="btn" href="booking.html">訂季節箱</a>
+          </div>
+        </div>
+        <div class="frame frame--43" data-reveal data-delay="80">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=1000&q=80" alt="小店木架上陳列的蔬果與藤籃" loading="lazy">
+          <figcaption>泰順街門市 · 上午十點補貨後</figcaption>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 08 · CTA ============ -->
+  <section class="sec">
+    <div class="shell">
+      <div class="crate" style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,50px);align-items:center;padding:clamp(24px,4vw,46px)">
+        <div>
+          <span class="label">Start this week</span>
+          <h2 class="h-xl" style="margin:12px 0 12px">這週的箱，<br>還剩 14 個名額</h2>
+          <p class="muted" style="max-width:46ch">
+            每週二、五配送。第一次訂可以選「單週試訂」，不綁約。
+            如果不喜歡，下一週停掉就好。
+          </p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <a class="btn btn--fill btn--lg btn--block" href="booking.html">訂季節箱</a>
+          <a class="btn btn--block" href="faq.html">先看常見問題</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer · farm info ============ -->
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <span class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5ZM12 13c0-2.4-1.7-4-4-4 0 2.4 1.7 4 4 4ZM12 17c0-2-1.4-3.4-3.4-3.4 0 2 1.4 3.4 3.4 3.4Z"/></svg>
+          </span>
+          <span>
+            <span class="brand__cn">青禾市集</span>
+            <span class="brand__en">Ching Ho Market</span>
+          </span>
+        </span>
+        <p>
+          台北大安區的有機蔬果店。18 位合作農友，每週兩次產地直送。
+          價格與產地全部公開，長得醜的菜也賣。
+        </p>
+      </div>
+
+      <div class="foot__col">
+        <h4>逛</h4>
+        <a href="services.html">本週蔬果</a>
+        <a href="service-detail.html">單品介紹</a>
+        <a href="booking.html">季節箱訂閱</a>
+        <a href="process.html">配送流程</a>
+      </div>
+
+      <div class="foot__col">
+        <h4>認識</h4>
+        <a href="about.html">關於青禾</a>
+        <a href="portfolio.html">合作農場</a>
+        <a href="reviews.html">顧客評價</a>
+        <a href="blog.html">產地筆記</a>
+      </div>
+
+      <div class="foot__col">
+        <h4>聯絡</h4>
+        <p>台北市大安區泰順街 40 巷 12 號</p>
+        <a href="tel:+886223915580">02 2391 5580</a>
+        <a href="mailto:hello@chinghomarket.tw">hello@chinghomarket.tw</a>
+        <a href="faq.html">常見問題</a>
+        <a href="contact.html">門市資訊</a>
+      </div>
+    </div>
+
+    <div class="foot__season">
+      <h4>2026 年度產季預告</h4>
+      <ul>
+        <li>春 · 03—05 蘆筍 / 豌豆 / 草莓</li>
+        <li>夏 · 06—08 芒果 / 西瓜 / 竹筍</li>
+        <li>秋 · 09—11 文旦 / 柿子 / 芋頭</li>
+        <li>冬 · 12—02 柑橘 / 高麗菜 / 蘿蔔</li>
+      </ul>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span data-year>2026</span> 青禾市集 Ching Ho Market · 統一編號 82345671</span>
+      <nav aria-label="頁尾選單">
+        <a href="faq.html">常見問題</a>
+        <a href="contact.html">門市資訊</a>
+        <a href="process.html">配送流程</a>
+        <a href="#main">回到頂端</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

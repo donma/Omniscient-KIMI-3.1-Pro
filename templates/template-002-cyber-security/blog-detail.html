@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>為什麼你的 EDR 買了卻沒在跑｜資安觀點・銳界資安 VEILGRID</title>
+<meta name="description" content="七成 EDR 導入失敗不是產品問題，而是代理程式覆蓋率與例外清單治理。本文拆解三個真實失敗案例、提供五項可立即執行的檢查清單，並說明如何用 30 天把覆蓋率從 61% 拉到 97%。">
+<link rel="canonical" href="https://example.com/templates/template-002-cyber-security/blog-detail.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="為什麼你的 EDR 買了卻沒在跑｜銳界資安">
+<meta property="og:description" content="七成失敗不是產品問題，而是覆蓋率與例外清單治理。附五項檢查清單。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-002-cyber-security/blog-detail.html">
+<meta name="article:published_time" content="2025-12-08T09:00:00+08:00">
+<meta name="article:author" content="周予安">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "為什麼你的 EDR 買了卻沒在跑",
+  "description": "七成 EDR 導入失敗不是產品問題，而是代理程式覆蓋率與例外清單治理。",
+  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80",
+  "datePublished": "2025-12-08T09:00:00+08:00",
+  "dateModified": "2025-12-08T09:00:00+08:00",
+  "author": { "@type": "Person", "name": "周予安", "jobTitle": "技術長", "worksFor": { "@type": "Organization", "name": "銳界資安 VEILGRID" } },
+  "publisher": {
+    "@type": "Organization",
+    "name": "銳界資安 VEILGRID",
+    "logo": { "@type": "ImageObject", "url": "https://example.com/templates/template-002-cyber-security/assets/img/logo.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://example.com/templates/template-002-cyber-security/blog-detail.html" },
+  "keywords": "EDR, 端點偵測回應, 覆蓋率, 例外清單, 資安導入",
+  "articleSection": "技術深度"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<div class="utilbar">
+  <div class="shell utilbar__in">
+    <div class="utilbar__left">
+      <span class="utilbar__status"><i></i><span>全平台運作正常</span></span>
+      <span class="utilbar__sep"></span>
+      <span class="utilbar__mid">SOC 24/7 · 台北 · 新加坡 · 東京</span>
+    </div>
+    <div class="utilbar__right">
+      <a href="tel:+886277123456">+886 2 7712 3456</a>
+      <a href="contact.html">客戶支援入口</a>
+      <span class="utilbar__lang">繁中</span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="index.html" aria-label="銳界資安 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+          <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+    </a>
+    <nav class="nav__menu" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html">解決方案</a>
+      <a href="about.html">產品特色</a>
+      <a href="portfolio.html">成功案例</a>
+      <a href="blog.html" class="is-active">資源中心</a>
+      <a href="booking.html">預約 Demo</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <div class="nav__right">
+      <a class="nav__login" href="contact.html">客戶登入</a>
+      <a class="nav__cta" href="booking.html">預約 Demo
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" width="12" height="12"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Navigation · 銳界資安</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="services.html"><small>02</small>解決方案</a>
+    <a href="about.html"><small>03</small>產品特色</a>
+    <a href="portfolio.html"><small>04</small>成功案例</a>
+    <a href="blog.html"><small>05</small>資源中心</a>
+    <a href="booking.html"><small>06</small>預約 Demo</a>
+    <a href="contact.html"><small>07</small>聯絡我們</a>
+    <a href="service-detail.html"><small>08</small>零信任架構</a>
+    <a href="reviews.html"><small>09</small>客戶證言</a>
+    <a href="process.html"><small>10</small>導入流程</a>
+    <a href="faq.html"><small>11</small>常見問題</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="tel:+886277123456">+886 2 7712 3456</a>
+    <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+    <span>台北市信義區信義路五段 7 號 18 樓</span>
+    <span>24/7 事件通報：SOC 值班專線</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="麵包屑">
+        <a href="index.html">首頁</a><span>/</span><a href="blog.html">資源中心</a><span>/</span><span>技術深度</span>
+      </nav>
+      <div class="post-meta" style="margin-top:18px">
+        <b>技術深度</b><span>·</span><span>2025.12.08</span><span>·</span><span>12 分鐘</span>
+      </div>
+      <h1 style="margin-top:14px">為什麼你的 EDR<br>買了卻<em>沒在跑</em></h1>
+      <p class="lede">
+        我們協助 47 家企業導入端點偵測。七年下來，失敗的原因幾乎都一樣：
+        不是產品不夠好，而是兩個沒有人想做的無聊工作。
+      </p>
+      <div style="display:flex;align-items:center;gap:12px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="作者周予安" style="width:40px;height:40px;object-fit:cover;border-radius:2px">
+        <div>
+          <span style="display:block;font-size:13.5px;color:var(--text)">周予安</span>
+          <span class="mono" style="display:block;font-size:10px;color:var(--text-3);letter-spacing:.1em">CTO · VEILGRID</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <figure class="photo-band" data-reveal>
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1800&q=80"
+         alt="主機板上發光的晶片與密集排列的電路" loading="lazy">
+    <figcaption>Photo — 端點偵測的起點不是軟體，是每一台被看見的機器</figcaption>
+  </figure>
+
+  <section class="section" aria-label="文章內容">
+    <div class="shell">
+      <div class="with-side">
+
+        <article>
+          <div class="prose">
+
+            <p>
+              去年十一月，一家三千人的製造業客戶找上我們。他們三年前買了當時市場上評價最好的 EDR 產品，
+              每年付兩百萬的授權費，但當我們問「目前覆蓋率多少」時，資訊部主管沉默了十秒，然後說：「應該有八成吧。」
+            </p>
+            <p>
+              實際數字是 <b>61%</b>。有 39% 的端點——將近一千兩百台機器——上面沒有代理程式在跑，
+              而那些機器大多在產線辦公室、倉庫與委外廠商的筆電上。換句話說，他們花錢買了一張網，
+              但這張網有三個大洞，而攻擊者不需要猜哪個洞比較好鑽，他們只需要挑最大的那個。
+            </p>
+            <p>
+              這不是特例。我們協助過的 47 家企業裡，第一次盤點時覆蓋率低於 80% 的有 <b>31 家</b>，
+              低於 70% 的有 12 家。而所有客戶在簽約時都認為自己「已經裝好了」。
+            </p>
+
+            <h2>失敗不是因為技術，是因為治理</h2>
+            <p>
+              EDR 的技術本身已經相當成熟：行為鏈記錄、記憶體掃描、橫向移動偵測，這些在 2020 年之後就沒有太大的突破，
+              因為該做的都做了。真正的問題發生在部署之後——那是一個沒有掌聲、沒有 KPI、
+              而且要跟每個部門吵架的階段。
+            </p>
+            <p>
+              我們把失敗原因歸納成三類，這三類涵蓋了我們見過的九成狀況。
+            </p>
+
+            <h3>第一類：裝了，但被關掉</h3>
+            <p>
+              最常見的是「因為影響效能」而被使用者自行停用。某家半導體客戶的製程工程師發現，
+              某套昂貴的模擬軟體在代理程式開啟時會慢 15%，於是他關掉了代理程式，然後就忘了打開。
+              三個月後我們掃描時，那個部門的覆蓋率是 22%。
+            </p>
+            <p>
+              這不是員工的錯。當一個工具讓他的工作變慢，而他不知道這個工具在做什麼時，關掉它是完全理性的選擇。
+              問題在於沒有人告訴他「這個東西在保護什麼」，也沒有人提供一個「暫時停用」以外的方法。
+            </p>
+
+            <h3>第二類：例外清單變成永久豁免</h3>
+            <p>
+              第二類更隱蔽。因為某個業務系統不相容，IT 在部署時加了一條例外規則；
+              因為某台老舊掃描器會被誤攔，又加了一條。三年後，例外清單有 218 條，
+              沒有人知道每一條是誰加的、為什麼加、還有沒有必要。
+            </p>
+            <p>
+              我們在稽核時最常問的一句話是：「這條例外是誰核准的？」如果答案是「不知道」或「前人留下的」，
+              那條例外就應該被視為風險，而不是設定。
+            </p>
+
+            <figure class="figure" style="margin:28px 0">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80"
+                   alt="監控螢幕上顯示的覆蓋率與事件統計圖表" loading="lazy">
+              <figcaption><span>圖一 — 某客戶的覆蓋率變化</span><b>61% → 97% / 30 天</b></figcaption>
+            </figure>
+
+            <h3>第三類：買了但沒人看</h3>
+            <p>
+              第三類最諷刺。代理程式裝好了、覆蓋率 99%、告警正常產生——但沒有人負責看。
+              某個客戶的 EDR 主控台從上線到我們接手，累積了 <b>12 萬則未處理告警</b>，
+              其中包含三則真正的入侵事件，全都發生在八個月前。
+            </p>
+            <p>
+              這三類問題有一個共同點：<b>它們都不是產品的問題，而是流程的問題。</b>
+              而你沒辦法用「再買一套更好的產品」來解決流程問題。
+            </p>
+
+            <blockquote>
+              資安工具的價值不是它「能做什麼」，而是它「實際在做什麼」。<br>
+              這兩者之間的差距，通常就是覆蓋率與例外清單。
+              <cite>— 周予安 · 銳界資安技術長</cite>
+            </blockquote>
+
+            <h2>五項可立即執行的檢查</h2>
+            <p>
+              以下是我們內部的檢查清單，你可以直接拿去對照自己的環境。
+              每一項都能在一天內完成，不需要採購任何新東西。
+            </p>
+
+            <h3>檢查一：算出真實覆蓋率</h3>
+            <p>
+              不要看主控台顯示的數字。從 AD 或 MDM 匯出所有端點清單，再從 EDR 匯出已註冊清單，
+              兩邊做差集。那個差集就是你的洞。我們見過最大的差距是 39%，而且客戶原本以為只差 5%。
+            </p>
+
+            <h3>檢查二：找出所有「已停用」狀態</h3>
+            <p>
+              代理程式通常有四種狀態：執行中、已停用（使用者操作）、未回報（離線超過 N 天）、
+              以及從未安裝。多數主控台只顯示前兩種。你需要主動查詢後兩種，
+              特別是「未回報超過 30 天」的機器——它們可能是報廢了，也可能是有人刻意讓它下線。
+            </p>
+
+            <h3>檢查三：審視例外清單</h3>
+            <p>
+              把例外清單印出來，逐條問三個問題：誰申請的？為什麼？什麼時候到期？
+              沒有到期日的例外一律標記為待處理。我們的標準是：任何例外最長 90 天，
+              到期自動失效，需要延長就重新申請。
+            </p>
+
+            <h3>檢查四：確認有人真的在看</h3>
+            <p>
+              打開主控台，看過去 30 天的告警處理紀錄。如果「已關閉」的告警大多是「誤報」而沒有註記原因，
+              或者有大量告警停留在「未處理」，那就是沒有人真的在看。
+              這件事不需要技術能力，只需要打開報表。
+            </p>
+
+            <h3>檢查五：測試一次真實的偵測</h3>
+            <p>
+              在一個受控的環境裡，執行一個已知的攻擊行為（例如 PowerShell 的橫向連線嘗試），
+              看系統會不會產生告警、告警會不會通知到人、人有沒有在時限內處理。
+              這個測試我們稱為「煙霧測試」，每季做一次，通常第一次做的結果會讓人不太舒服。
+            </p>
+
+            <h2>30 天從 61% 到 97% 的實際做法</h2>
+            <p>
+              回到那家製造業客戶。我們花了 30 天把覆蓋率從 61% 拉到 97%，做法並不複雜，
+              但需要三個部門配合。
+            </p>
+            <p>
+              <b>第一週</b>，我們用 AD 與網路掃描做完整盤點，找出 1,187 台缺少代理程式的機器，
+              並依「是否可連網」、「是否為產線設備」、「是否為委外資產」分類。
+              這個分類很重要，因為這三類要用不同的方法處理。
+            </p>
+            <p>
+              <b>第二到三週</b>，可連網的 731 台用 GPO 推送安裝；產線設備的 246 台改採網路層觀察，
+              不強制安裝代理程式；委外資產的 210 台則由採購部門發出通知，
+              要求廠商在 14 天內完成安裝，否則不得連入內網。
+            </p>
+            <p>
+              <b>第四週</b>，我們處理例外清單。218 條例外中，有 141 條已經沒有對應的系統
+              （那些系統早就下線了），直接刪除；52 條重新設定為更精確的規則；
+              剩下 25 條加上 90 天到期日。同時建立一個「例外申請表單」，
+              需要部門主管與資安主管雙簽才能生效。
+            </p>
+            <p>
+              最後覆蓋率 97.3%，剩下的 2.7% 是確實無法安裝的設備（例如老舊的 CNC 控制器），
+              我們把它們列在白名單並改用網路層監控。整個專案的人力投入約 38 人日，
+              其中我們佔 22 人日，客戶佔 16 人日。
+            </p>
+
+            <figure class="figure" style="margin:28px 0">
+              <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80"
+                   alt="資料中心機房中成排的伺服器機櫃" loading="lazy">
+              <figcaption><span>圖二 — 部署完成後的機房</span><b>覆蓋率 97.3% / 2025.12</b></figcaption>
+            </figure>
+
+            <h2>給還在評估階段的你</h2>
+            <p>
+              如果你正在評估 EDR，或已經買了但不太確定它有沒有在運作，我們建議先做上面五項檢查的前兩項。
+              那兩項不需要任何權限升級，也不需要廠商協助，多半一個下午就能完成。
+            </p>
+            <p>
+              做完之後，你大概會得到一個讓你有點不安的數字。那個數字不是要嚇你，
+              而是要讓你知道：<b>你真正的防護範圍，比你想的小。</b>
+              知道這件事，比再多買一套工具都更有價值。
+            </p>
+            <p>
+              我們把完整的檢查清單與例外清單範本整理成一份 12 頁的 PDF，
+              如果你需要，可以在下面的表單留下 Email，我們會寄給你。不需要填公司規模，也不需要預約 Demo。
+            </p>
+
+          </div>
+
+          <!-- Author block -->
+          <div class="panel panel--ticks" style="padding:clamp(20px,2.8vw,28px);margin-top:clamp(30px,4vw,46px)">
+            <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80" alt="周予安的肖像" style="width:64px;height:64px;object-fit:cover;border-radius:2px;flex:none">
+              <div style="flex:1;min-width:200px">
+                <span class="mono" style="font-size:10px;letter-spacing:.16em;color:var(--signal)">ABOUT THE AUTHOR</span>
+                <h3 class="h4" style="margin:8px 0 6px">周予安 · 技術長</h3>
+                <p class="small">
+                  負責銳界資安的偵測引擎與資料管線架構。前開源專案維護者，
+                  相信所有偵測規則都應該有對應的測試案例。
+                  在銳界的十一年間處理過超過 200 起事件。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Related -->
+          <h2 class="h2" style="margin:clamp(32px,4.4vw,48px) 0 18px">相關文章</h2>
+          <div class="grid-2">
+            <a class="post" href="blog.html" style="display:flex">
+              <div class="post__media" style="flex:0 0 40%">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80" alt="綠色矩陣般的資料流" loading="lazy" style="height:100%;aspect-ratio:auto">
+              </div>
+              <div class="post__body">
+                <div class="post-meta"><b>技術</b><span>2025.10.03</span></div>
+                <h3 style="font-size:14.5px">勒索軟體的三個黃金攔阻點</h3>
+                <div class="post__foot" style="border-top:0;padding-top:10px"><span>9 分鐘</span><span>→</span></div>
+              </div>
+            </a>
+            <a class="post" href="blog.html" style="display:flex">
+              <div class="post__media" style="flex:0 0 40%">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="分析報表與圖表" loading="lazy" style="height:100%;aspect-ratio:auto">
+              </div>
+              <div class="post__body">
+                <div class="post-meta"><b>實務</b><span>2025.11.09</span></div>
+                <h3 style="font-size:14.5px">給管理層的資安 KPI：五個真的能看的數字</h3>
+                <div class="post__foot" style="border-top:0;padding-top:10px"><span>6 分鐘</span><span>→</span></div>
+              </div>
+            </a>
+          </div>
+
+        </article>
+
+        <aside class="side" aria-label="文章資訊">
+          <div class="side-box">
+            <h4>文章資訊</h4>
+            <dl>
+              <div><dt>分類</dt><dd>技術深度</dd></div>
+              <div><dt>發表</dt><dd>2025 年 12 月 8 日</dd></div>
+              <div><dt>閱讀時間</dt><dd>約 12 分鐘</dd></div>
+              <div><dt>字數</dt><dd>約 2,400 字</dd></div>
+            </dl>
+          </div>
+
+          <div class="side-box">
+            <h4>本文重點</h4>
+            <dl>
+              <div><dt>01</dt><dd>覆蓋率低於 80% 的企業佔 31/47</dd></div>
+              <div><dt>02</dt><dd>例外清單無到期日是最大隱患</dd></div>
+              <div><dt>03</dt><dd>五項檢查可在一天內完成</dd></div>
+              <div><dt>04</dt><dd>30 天可從 61% 拉到 97%</dd></div>
+            </dl>
+          </div>
+
+          <div class="side-box">
+            <h4>取得檢查清單</h4>
+            <p class="small" style="margin-bottom:12px">12 頁 PDF，含例外清單範本。留下 Email 即可，不需預約 Demo。</p>
+            <a class="btn btn--solid btn--wide" href="booking.html">索取 PDF</a>
+          </div>
+
+          <div class="side-box">
+            <h4>延伸</h4>
+            <dl>
+              <div><dt>方案</dt><dd><a href="services.html" style="color:var(--text-2)">端點偵測回應規格</a></dd></div>
+              <div><dt>流程</dt><dd><a href="process.html" style="color:var(--text-2)">六階段導入</a></dd></div>
+              <div><dt>案例</dt><dd><a href="portfolio.html" style="color:var(--text-2)">金控告警收斂 93%</a></dd></div>
+            </dl>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+              <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+        </a>
+        <p>台灣資安服務公司，2014 年成立。以零信任架構、端點偵測與 24/7 SOC，替中大型企業把攻擊轉換成可追蹤的數據。</p>
+        <div class="footer__badges"><span>ISO 27001</span><span>SOC 2</span><span>NIST CSF</span></div>
+      </div>
+      <div class="footer__col">
+        <h4>Solutions</h4>
+        <a href="services.html">解決方案總覽</a>
+        <a href="service-detail.html">零信任架構</a>
+        <a href="services.html">端點偵測回應</a>
+        <a href="services.html">雲端態勢管理</a>
+        <a href="services.html">事件應變鑑識</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">關於銳界</a>
+        <a href="portfolio.html">成功案例</a>
+        <a href="reviews.html">客戶證言</a>
+        <a href="process.html">導入流程</a>
+        <a href="blog.html">資源中心</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+886277123456">+886 2 7712 3456</a>
+        <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+        <p>台北市信義區信義路五段 7 號 18 樓</p>
+        <p style="margin-top:8px;color:var(--signal);font-family:var(--ff-mono);font-size:10.5px">24/7 事件通報專線</p>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> VEILGRID Security Inc. 銳界資安股份有限公司</span>
+      <nav aria-label="法務連結">
+        <a href="faq.html">服務條款</a><a href="faq.html">隱私政策</a><a href="faq.html">責任揭露政策</a><a href="contact.html">資安事件通報</a>
+      </nav>
+      <span class="footer__status"><i></i>All systems operational</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂部">
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

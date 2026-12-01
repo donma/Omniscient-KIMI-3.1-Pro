@@ -1,0 +1,29 @@
+{
+  "id": "template-023",
+  "name": "Coworking Space — Bento 白灰空間",
+  "industryCategory": "空間生活",
+  "industry": ["共享空間", "共同工作空間", "彈性辦公室", "新創基地", "商務中心"],
+  "colors": ["淺色底", "白灰現代", "品牌藍綠 #0d7d74", "米沙色點綴"],
+  "backgroundMode": "light",
+  "features": [
+    "首屏空間 Bento（照片 / 即時空位 / 方案價 / 地圖 / 數字）",
+    "可切換三樓層的平面圖（hover 顯示人數）",
+    "導覽列常駐即時空位小工具",
+    "即時空位數字會自動微幅變動",
+    "四種方案價格卡（日租 / 共享 / 固定 / 獨立）",
+    "12 項服務規格與四方案比較表",
+    "空間導覽依樓層篩選",
+    "會員故事長篇 ×4 + 8 則評價",
+    "活動行事曆與入駐四步驟",
+    "FAQ accordion（12 題）",
+    "表單假送出與成功提示",
+    "LocalBusiness + ReserveAction Schema"
+  ],
+  "layout": ["Bento Grid 現代資訊版", "平面圖模組", "大圓角柔陰影", "資訊導向明亮版型"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

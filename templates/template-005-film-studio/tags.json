@@ -1,0 +1,29 @@
+{
+  "id": "template-005",
+  "name": "Film Studio",
+  "industryCategory": "創意設計",
+  "industry": ["影像製作", "廣告製作", "紀錄片", "影視後期", "創意工作室"],
+  "colors": ["深色底", "近黑", "冷灰", "單點警示紅", "紙白"],
+  "backgroundMode": "dark",
+  "features": [
+    "首屏不規則影片縮圖牆（八格不同比例，含播放圖示與片長）",
+    "作品牆分類篩選（品牌形象／產品廣告／紀錄片／活動／社群短影音）",
+    "片尾字幕式頁尾（雙欄緩慢上捲，hover 暫停）",
+    "Call Sheet 式服務價目表（編號／名稱／說明／規格／起價）",
+    "Case Study 左右交錯分鏡排版（規格表：客戶、格式、劇組、交付）",
+    "製作流程五階段時間軸（含工作天數與產出文件）",
+    "FAQ accordion（單開，aria-expanded）",
+    "完整提案表單（10 欄位，含 chip 多選與假送出提示）",
+    "滾動進場動畫（IntersectionObserver，尊重 prefers-reduced-motion）",
+    "創作頁時碼計時器（header REC 時間碼）",
+    "透明疊層導覽（滾動後轉毛玻璃底）",
+    "手機全螢幕抽屜選單（Esc 可關、resize 自動關）"
+  ],
+  "layout": ["Masonry 影片牆", "Call Sheet 橫列", "左右交錯 Case Study"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

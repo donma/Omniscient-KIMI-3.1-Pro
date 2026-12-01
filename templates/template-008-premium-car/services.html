@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>車款目錄｜極速汽車 VELOCE Motors・12 款編成與售價</title>
+<meta name="description" content="VELOCE Motors 2026 年式車款目錄：GT、S8、X7、Roadster 四大車系共 12 款編成。含馬力、0-100 km/h、驅動形式、乘座數與建議售價，可依車系篩選並直接預約試駕。">
+<link rel="canonical" href="https://example.com/templates/template-008-premium-car/services.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="車款目錄｜極速汽車 VELOCE Motors・12 款編成">
+<meta property="og:description" content="GT 3.0、GT 3.0 Spider、S8 Coupé、S8 Touring、X7、Roadster RS 等 12 款編成完整規格與售價。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-008-premium-car/services.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<style>
+/* services-only: filter chips row */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:16px;border-block:1px solid var(--line);margin-bottom:clamp(22px,3vw,38px)}
+.filter-btn{border:1px solid var(--line-2);padding:8px 15px;font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);border-radius:1px;transition:all .3s}
+.filter-btn:hover{color:#fff;border-color:var(--line-3)}
+.filter-btn.is-on{background:var(--red);border-color:var(--red);color:#fff}
+.filter-bar__count{margin-left:auto;font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
+.filter-bar__count b{color:var(--steel);font-weight:400}
+.cat-head{display:flex;align-items:baseline;gap:14px;margin:clamp(28px,3.4vw,46px) 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line-2)}
+.cat-head h2{font-size:clamp(19px,1.9vw,25px);letter-spacing:.04em}
+.cat-head span{font-family:var(--ff-mono);font-size:10px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.cat-head em{margin-left:auto;font-family:var(--ff-mono);font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:.1em}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.prod{background:var(--bg-2);display:flex;flex-direction:column;transition:background .4s}
+.prod:hover{background:var(--bg-3)}
+.prod__img{position:relative;overflow:hidden}
+.prod__img img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:grayscale(.28);transition:transform .8s var(--ease-out),filter .5s}
+.prod:hover .prod__img img{transform:scale(1.04);filter:grayscale(0)}
+.prod__badge{position:absolute;left:0;top:0;background:rgba(10,11,12,.82);border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--ff-mono);font-size:9px;letter-spacing:.18em;color:var(--red);padding:4px 9px}
+.prod__b{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1;gap:10px}
+.prod__top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.prod__top h3{font-size:16.5px;letter-spacing:.05em;text-transform:uppercase}
+.prod__top .no{font-family:var(--ff-mono);font-size:10px;color:var(--muted);letter-spacing:.12em}
+.prod__sub{font-size:12px;color:var(--muted);font-family:var(--ff-mono);letter-spacing:.04em;margin-top:-4px}
+.prod__spec{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2px}
+.prod__spec div{background:var(--bg-2);padding:8px 10px}
+.prod:hover .prod__spec div{background:var(--bg-3)}
+.prod__spec span{display:block;font-family:var(--ff-mono);font-size:8.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.prod__spec b{display:block;font-family:var(--ff-display);font-variant-numeric:tabular-nums;font-size:14.5px;margin-top:2px;letter-spacing:-.01em}
+.prod__foot{margin-top:auto;padding-top:12px;border-top:1px dotted var(--line-2);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.prod__price{font-family:var(--ff-display);font-variant-numeric:tabular-nums;font-size:16px;letter-spacing:.01em}
+.prod__price small{display:block;font-family:var(--ff-mono);font-size:8.5px;color:var(--muted);letter-spacing:.14em;margin-top:1px}
+.prod__links{display:flex;gap:8px;flex-wrap:wrap}
+.prod__links a{font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);border-bottom:1px solid var(--line-2);padding-bottom:2px;transition:color .3s,border-color .3s}
+.prod__links a:hover{color:var(--red);border-color:var(--red)}
+@media(max-width:1080px){.prod-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.prod-grid{grid-template-columns:1fr}.filter-bar__count{width:100%;margin-left:0}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "VELOCE Motors 2026 年式車款目錄",
+  "numberOfItems": 12,
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "item": { "@type": "Product", "name": "VELOCE GT 3.0", "offers": { "@type": "Offer", "price": "12880000", "priceCurrency": "TWD" } } },
+    { "@type": "ListItem", "position": 2, "item": { "@type": "Product", "name": "VELOCE S8 Coupé", "offers": { "@type": "Offer", "price": "8960000", "priceCurrency": "TWD" } } },
+    { "@type": "ListItem", "position": 3, "item": { "@type": "Product", "name": "VELOCE X7", "offers": { "@type": "Offer", "price": "7480000", "priceCurrency": "TWD" } } },
+    { "@type": "ListItem", "position": 4, "item": { "@type": "Product", "name": "VELOCE Roadster RS", "offers": { "@type": "Offer", "price": "18900000", "priceCurrency": "TWD" } } }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="util">
+    <div class="shell">
+      <div class="util__l">
+        <span class="dot" aria-hidden="true"></span>
+        <span>2026 年式全車系到港</span>
+        <span class="util__sep" aria-hidden="true"></span>
+        <span>台北・台中・高雄・台南・桃園</span>
+      </div>
+      <div class="util__r">
+        <a href="contact.html">展示中心</a>
+        <a href="faq.html">常見問題</a>
+        <span class="util__sep" aria-hidden="true"></span>
+        <a href="tel:+886287916800">02 8791 6800</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-main">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="極速汽車 VELOCE Motors 首頁">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+            <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand__name">Veloce</span>
+          <span class="brand__sub">Motors · Taiwan</span>
+        </span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">首頁</a></li>
+        <li class="has-mega is-active">
+          <a href="services.html">車款目錄<span class="caret" aria-hidden="true"></span></a>
+          <div class="mega">
+            <div class="mega__in">
+              <div class="mega__col">
+                <p class="mega__h"><b>GT 系列</b><span>Grand Tourer</span></p>
+                <a class="mega__item" href="service-detail.html">
+                  <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=200&q=70" alt="VELOCE GT 3.0 紅色雙門跑車停於林道旁" loading="lazy">
+                  <span>GT 3.0<small>4.0L V8 雙渦輪 · 620 hp</small></span><em>12,880,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=200&q=70" alt="黃色雙門跑車在草原公路上行駛" loading="lazy">
+                  <span>GT 3.0 Competizione<small>賽道化空力套件 · 680 hp</small></span><em>15,600,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=200&q=70" alt="紅色超跑於展示間內側面入鏡" loading="lazy">
+                  <span>GT 3.0 Spider<small>軟頂敞篷 · 620 hp</small></span><em>14,200,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Sedan / SUV</b><span>Daily Performance</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=200&q=70" alt="藍色雙門轎跑停於白色建築前" loading="lazy">
+                  <span>S8 Coupé<small>3.0L 直六 · 480 hp</small></span><em>8,960,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200&q=70" alt="白色性能轎跑停在棕櫚大道旁" loading="lazy">
+                  <span>S8 Touring<small>五門性能旅行 · 480 hp</small></span><em>9,380,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=200&q=70" alt="銀灰色休旅車停於城市路旁" loading="lazy">
+                  <span>X7<small>3.0L 直六 · 435 hp · 五人座</small></span><em>7,480,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Limited</b><span>限量與認證中古</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=200&q=70" alt="白色超級跑車停於秋色林地" loading="lazy">
+                  <span>Roadster RS<small>中置引擎 · 680 hp</small></span><em>18,900,000</em>
+                </a>
+                <a class="mega__item" href="portfolio.html">
+                  <img src="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=200&q=70" alt="橘色低身跑車於車庫內" loading="lazy">
+                  <span>Veloce Certified<small>原廠 168 項認證中古</small></span><em>依車況</em>
+                </a>
+                <a class="mega__item" href="process.html">
+                  <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=200&q=70" alt="深灰色性能車在廠區內" loading="lazy">
+                  <span>客製選配 Atelier<small>車漆・內裝・碳纖維套件</small></span><em>+ 380,000 起</em>
+                </a>
+                <a class="link-arrow mt-s" href="services.html">全部 12 款編成 <i aria-hidden="true">→</i></a>
+              </div>
+              <div class="mega__promo">
+                <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=700&q=75" alt="橘色跑車停在棕櫚樹大道上，車頂為黑色" loading="lazy">
+                <div>
+                  <b>2026 GT 3.0</b>
+                  <p>全車系開放賞車，預約試駕可指定車色與路線。</p>
+                  <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="service-detail.html">性能規格</a></li>
+        <li><a href="process.html">客製選配</a></li>
+        <li><a href="contact.html">展示中心</a></li>
+        <li><a href="portfolio.html">車主專區</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="nav-phone" href="tel:+886287916800">02 8791 6800</a>
+        <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+        <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-sheet" aria-hidden="true"></div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__head">
+    <span>Menu · Veloce</span>
+    <button class="drawer__close" type="button" aria-label="關閉選單" data-drawer-close>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 1l12 12M13 1L1 13"/></svg>
+    </button>
+  </div>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>品牌沿革</a>
+    <a href="services.html"><small>03</small>車款目錄</a>
+    <a href="service-detail.html"><small>04</small>性能規格</a>
+    <a href="process.html"><small>05</small>客製選配</a>
+    <a href="contact.html"><small>06</small>展示中心</a>
+    <a href="portfolio.html"><small>07</small>車主專區</a>
+    <a href="booking.html"><small>08</small>預約試駕</a>
+  </nav>
+  <nav class="drawer__sub" aria-label="其他頁面">
+    <a href="reviews.html">車主評價</a>
+    <a href="faq.html">常見問題</a>
+    <a href="blog.html">汽車專欄</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>Showroom</b>
+    <a href="tel:+886287916800">02 8791 6800</a>
+    <a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a>
+    <span>台北市內湖區瑞光路 358 號</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <p class="page-head__crumb"><a href="index.html">首頁</a><span>/</span>車款目錄</p>
+      <h1 class="h1">12 款編成，<br>一張表看完<em style="color:var(--red);font-style:normal">.</em></h1>
+      <p class="lede mt-m">
+        2026 年式共四大車系、12 款編成。以下列出每一款的動力、加速、驅動形式、乘座數與建議售價。
+        所有價格含貨物稅與奢侈稅，未含保險、領牌與選配。
+      </p>
+      <div class="page-head__meta mt-m">
+        <span>Model Year <b>2026</b></span>
+        <span>Configurations <b>12</b></span>
+        <span>Price Range <b>NT$ 7,480,000 — 18,900,000</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="shell">
+
+      <div class="filter-bar" data-filter-group data-target="#prod-list">
+        <button class="filter-btn is-on" type="button" data-cat="all" aria-pressed="true">全部車系</button>
+        <button class="filter-btn" type="button" data-cat="gt" aria-pressed="false">GT 系列</button>
+        <button class="filter-btn" type="button" data-cat="s8" aria-pressed="false">S8 系列</button>
+        <button class="filter-btn" type="button" data-cat="x7" aria-pressed="false">X7 系列</button>
+        <button class="filter-btn" type="button" data-cat="rs" aria-pressed="false">Roadster</button>
+        <button class="filter-btn" type="button" data-cat="certified" aria-pressed="false">認證中古</button>
+        <span class="filter-bar__count">顯示 <b data-filter-count>12</b> / 12 款</span>
+      </div>
+
+      <div id="prod-list">
+
+        <div class="cat-head">
+          <h2>GT 系列</h2><span>Grand Tourer</span><em>3 款編成</em>
+        </div>
+
+        <div class="prod-grid">
+
+          <article class="prod" data-cat="gt">
+            <div class="prod__img">
+              <span class="prod__badge">2026 NEW</span>
+              <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=800&q=78" alt="GT 3.0 紅色雙門跑車停在杉木林間道路，車頭朝左" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>GT 3.0</h3><span class="no">A1</span></div>
+              <p class="prod__sub">4.0L V8 雙渦輪 · 620 hp</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>3.2 s</b></div>
+                <div><span>極速</span><b>318 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>2+2</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">12,880,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="gt">
+            <div class="prod__img">
+              <span class="prod__badge">TRACK</span>
+              <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=78" alt="黃色 GT 跑車在草原公路上行駛，車頭朝右" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>GT 3.0 Competizione</h3><span class="no">A2</span></div>
+              <p class="prod__sub">4.0L V8 · 680 hp · 賽道套件</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>3.0 s</b></div>
+                <div><span>極速</span><b>325 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>2</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">15,600,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="gt">
+            <div class="prod__img">
+              <span class="prod__badge">SPIDER</span>
+              <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=78" alt="紅色超跑於展示間內側面入鏡，車頂為黑色" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>GT 3.0 Spider</h3><span class="no">A3</span></div>
+              <p class="prod__sub">4.0L V8 · 620 hp · 軟頂敞篷</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>3.4 s</b></div>
+                <div><span>極速</span><b>312 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>2</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">14,200,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="cat-head">
+          <h2>S8 系列</h2><span>Performance Sedan</span><em>4 款編成</em>
+        </div>
+
+        <div class="prod-grid">
+
+          <article class="prod" data-cat="s8">
+            <div class="prod__img">
+              <span class="prod__badge">BEST SELLER</span>
+              <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=78" alt="S8 Coupé 藍色雙門轎跑停在白色石材建築前" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>S8 Coupé</h3><span class="no">B1</span></div>
+              <p class="prod__sub">3.0L 直六渦輪 · 480 hp</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>3.8 s</b></div>
+                <div><span>極速</span><b>290 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>4</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">8,960,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="s8">
+            <div class="prod__img">
+              <span class="prod__badge">TOURING</span>
+              <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=78" alt="白色性能轎跑停在棕櫚大道旁，車頭朝左" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>S8 Touring</h3><span class="no">B2</span></div>
+              <p class="prod__sub">3.0L 直六 · 480 hp · 五門旅行</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>4.0 s</b></div>
+                <div><span>極速</span><b>285 km/h</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>5</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">9,380,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="s8">
+            <div class="prod__img">
+              <span class="prod__badge">LONG</span>
+              <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=78" alt="銀灰色雙門性能轎跑車頭斜角特寫" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>S8 L</h3><span class="no">B3</span></div>
+              <p class="prod__sub">3.0L 直六 · 480 hp · 長軸</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>4.3 s</b></div>
+                <div><span>極速</span><b>280 km/h</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>5</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">9,980,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="s8">
+            <div class="prod__img">
+              <span class="prod__badge">DIESEL</span>
+              <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=78" alt="深灰色性能房車在廠區內側拍" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>S8 d</h3><span class="no">B4</span></div>
+              <p class="prod__sub">3.0L 直六柴油 · 340 hp · 高里程</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>5.2 s</b></div>
+                <div><span>極速</span><b>250 km/h</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>5</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">8,280,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="cat-head">
+          <h2>X7 系列</h2><span>Luxury SUV</span><em>3 款編成</em>
+        </div>
+
+        <div class="prod-grid">
+
+          <article class="prod" data-cat="x7">
+            <div class="prod__img">
+              <span class="prod__badge">FAMILY</span>
+              <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=78" alt="X7 白色休旅車停放於玻璃帷幕展示間內" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>X7</h3><span class="no">C1</span></div>
+              <p class="prod__sub">3.0L 直六 + 48V · 435 hp</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>4.9 s</b></div>
+                <div><span>極速</span><b>265 km/h</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>5</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">7,480,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="x7">
+            <div class="prod__img">
+              <span class="prod__badge">7 SEAT</span>
+              <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=800&q=78" alt="銀灰色休旅車停於城市路旁，車頭朝右" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>X7 L</h3><span class="no">C2</span></div>
+              <p class="prod__sub">3.0L 直六 · 435 hp · 七人座</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>5.3 s</b></div>
+                <div><span>極速</span><b>255 km/h</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>7</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">7,980,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="x7">
+            <div class="prod__img">
+              <span class="prod__badge">PHEV</span>
+              <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=800&q=78" alt="白色性能休旅車停於山區公路旁" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>X7 e</h3><span class="no">C3</span></div>
+              <p class="prod__sub">3.0L 直六 PHEV · 500 hp</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>4.6 s</b></div>
+                <div><span>純電</span><b>68 km</b></div>
+                <div><span>驅動</span><b>AWD</b></div>
+                <div><span>乘座</span><b>5</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">9,180,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">試駕</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="cat-head">
+          <h2>Roadster 與認證中古</h2><span>Limited &amp; Certified</span><em>2 款編成</em>
+        </div>
+
+        <div class="prod-grid">
+
+          <article class="prod" data-cat="rs">
+            <div class="prod__img">
+              <span class="prod__badge">LIMITED 88</span>
+              <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=78" alt="Roadster RS 白色中置引擎跑車停於秋日林地邊" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>Roadster RS</h3><span class="no">D1</span></div>
+              <p class="prod__sub">4.0L V8 中置 · 680 hp · 限量 88 台</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>2.9 s</b></div>
+                <div><span>極速</span><b>335 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>2</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">18,900,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">預約</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="certified">
+            <div class="prod__img">
+              <span class="prod__badge">CERTIFIED</span>
+              <img src="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=800&q=78" alt="橘色低身跑車停於車庫內，地面為水泥" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>Veloce Certified</h3><span class="no">E1</span></div>
+              <p class="prod__sub">原廠 168 項認證中古 · 2 年保固</p>
+              <div class="prod__spec">
+                <div><span>認證項目</span><b>168</b></div>
+                <div><span>保固</span><b>24 月</b></div>
+                <div><span>庫存</span><b>17 台</b></div>
+                <div><span>來源</span><b>原廠</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">依車況<small>NTD 6,280,000 起</small></span>
+                <div class="prod__links">
+                  <a href="portfolio.html">庫存</a>
+                  <a href="booking.html">賞車</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="prod" data-cat="gt">
+            <div class="prod__img">
+              <span class="prod__badge">ARCHIVE</span>
+              <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800&q=78" alt="黃色賽車塗裝跑車在秋日公路上，車頭朝右" loading="lazy">
+            </div>
+            <div class="prod__b">
+              <div class="prod__top"><h3>GT 2.0 Heritage</h3><span class="no">E2</span></div>
+              <p class="prod__sub">3.8L V8 自然進氣 · 480 hp · 復刻</p>
+              <div class="prod__spec">
+                <div><span>0-100</span><b>4.2 s</b></div>
+                <div><span>極速</span><b>302 km/h</b></div>
+                <div><span>驅動</span><b>RWD</b></div>
+                <div><span>乘座</span><b>2</b></div>
+              </div>
+              <div class="prod__foot">
+                <span class="prod__price">16,800,000<small>NTD 起</small></span>
+                <div class="prod__links">
+                  <a href="service-detail.html">規格</a>
+                  <a href="booking.html">預約</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="cmp-foot mt-l" style="border-top:1px solid var(--line);padding-top:20px">
+        <p class="small">售價為 2026 年式建議售價，實際成交價依選配與展示中心公告為準。認證中古車價格依車況與里程個別報價。</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn--sm" href="service-detail.html">GT 3.0 深度規格</a>
+          <a class="btn btn--sm btn--red" href="booking.html">預約試駕</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 附加服務 -->
+  <section class="section section--edge" style="background:var(--bg-2)">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="sec-head__no">SERVICES</span>
+        <div class="sec-head__main">
+          <h2 class="h2">買車以外的四件事<em>beyond the sheet</em></h2>
+          <p>車款目錄只寫規格。以下是交車之後、以及交車之前，我們還會做的事。</p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="card__no">S / 01</span>
+          <h3>原廠認證中古</h3>
+          <p>168 項檢查、完整維修履歷、24 個月原廠保固。庫存 17 台，可預約單獨賞車時段。</p>
+          <div class="card__spec">
+            <div><span>保固</span><b>24 個月</b></div>
+            <div><span>檢查</span><b>168 項</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">S / 02</span>
+          <h3>客製選配 Atelier</h3>
+          <p>46 個選配項目，含車漆、內裝皮革、碳纖維套件與賽道排氣。平均交期 11 週。</p>
+          <div class="card__spec">
+            <div><span>選配項目</span><b>46</b></div>
+            <div><span>平均交期</span><b>11 週</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">S / 03</span>
+          <h3>賽道體驗課程</h3>
+          <p>與大鵬灣賽車場合作，每季兩梯次。含教練指導、胎壓調整與單圈數據分析。</p>
+          <div class="card__spec">
+            <div><span>梯次</span><b>每季 2 場</b></div>
+            <div><span>人數</span><b>12 人 / 場</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">S / 04</span>
+          <h3>到府賞車服務</h3>
+          <p>台北、新北、桃園地區可預約業務開車到指定地點，含 30 分鐘靜態說明與短程試乘。</p>
+          <div class="card__spec">
+            <div><span>服務範圍</span><b>北北桃</b></div>
+            <div><span>預約提前</span><b>3 日</b></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer__locator">
+    <a href="contact.html"><b>TAIPEI</b><span>台北內湖旗艦館</span><small>02 8791 6800</small></a>
+    <a href="contact.html"><b>TAICHUNG</b><span>台中七期展示中心</span><small>04 2259 3300</small></a>
+    <a href="contact.html"><b>KAOHSIUNG</b><span>高雄亞灣展示中心</span><small>07 536 2200</small></a>
+    <a href="contact.html"><b>TAINAN</b><span>台南安平服務中心</span><small>06 298 7700</small></a>
+    <a href="contact.html"><b>TAOYUAN</b><span>桃園藝文特區</span><small>03 356 9900</small></a>
+  </div>
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+              <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand__name">Veloce</span>
+            <span class="brand__sub">Motors · Taiwan</span>
+          </span>
+        </a>
+        <p>以規格說話的豪華性能車品牌。全車系標配碳纖維單體車架，五座展示中心提供試駕與客製選配。</p>
+      </div>
+      <div class="footer__col">
+        <h4>車款</h4>
+        <ul>
+          <li><a href="services.html">車款目錄</a></li>
+          <li><a href="service-detail.html">GT 3.0 規格</a></li>
+          <li><a href="process.html">客製選配</a></li>
+          <li><a href="portfolio.html">車主交車紀錄</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="about.html">品牌沿革</a></li>
+          <li><a href="blog.html">汽車專欄</a></li>
+          <li><a href="reviews.html">車主評價</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>聯絡</h4>
+        <ul>
+          <li><a href="booking.html">預約試駕</a></li>
+          <li><a href="contact.html">展示中心</a></li>
+          <li><a href="tel:+886287916800">02 8791 6800</a></li>
+          <li><a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a></li>
+        </ul>
+        <p class="footer__loc" style="margin-top:14px">
+          <b>台北市內湖區瑞光路 358 號</b>
+          週一 — 週五 09:30 — 20:00<br>週六 — 週日 10:00 — 18:00
+        </p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> VELOCE MOTORS 極速汽車 · 全職設計視角 T008</span>
+      <span><a href="faq.html">常見問題</a> · <a href="booking.html">試駕預約</a> · <a href="contact.html">展示中心</a></span>
+      <span>規格與售價依年式調整，以展示中心公告為準</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

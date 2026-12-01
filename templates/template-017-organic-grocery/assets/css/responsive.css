@@ -1,0 +1,119 @@
+/* ==========================================================================
+   T017 · 青禾市集 Organic Grocery — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{--pad:clamp(18px,3.6vw,52px)}
+  .hero__txt{padding-left:var(--pad)}
+  .tabs a{padding:10px 9px;font-size:13px}
+  .shelf__row{grid-template-columns:minmax(130px,.85fr) minmax(0,3.15fr)}
+  .foot__top{grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,.9fr));gap:24px}
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  .tabs{display:none}
+  .burger{display:grid}
+  .hdr__cta{margin-left:auto}
+  .hdr__cta .btn{display:none}
+  .hdr{gap:12px}
+
+  .hero__in{grid-template-columns:1fr;min-height:0}
+  .hero__txt{padding:clamp(28px,5vw,44px) var(--pad) clamp(26px,4vw,36px)}
+  .hero__media{order:-1}
+  .hero__media img{min-height:clamp(300px,48vh,440px);aspect-ratio:16/10}
+  .hero__tag{left:10px;bottom:10px;padding:10px 13px;max-width:60%}
+  .hero__tag .price{font-size:16px}
+
+  .shelf__row{grid-template-columns:1fr;gap:14px}
+  .shelf__side{position:static;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .shelf__side p{max-width:none;flex:1 1 200px}
+  .shelf__side .link{margin-top:0;flex:0 0 auto}
+  .shelf__no{margin-bottom:0}
+
+  .g-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split{grid-template-columns:1fr;gap:22px}
+  .split .frame{max-height:52vh}
+  .foot__top{grid-template-columns:1fr 1fr;gap:22px 30px}
+  .foot__brand{grid-column:1/-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(1),.stats div:nth-child(2){border-bottom:1px solid var(--line-2)}
+  .step{grid-template-columns:48px 1fr;gap:8px 16px}
+  .step p{grid-column:2}
+}
+
+/* ---------- 900 ---------- */
+@media (max-width:900px){
+  .h-hero{font-size:clamp(1.9rem,6.4vw,2.9rem)}
+  .h-xl{font-size:clamp(1.4rem,4.4vw,2rem)}
+  .shelf__items{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g-2,.g-3{grid-template-columns:1fr}
+  .form__row{grid-template-columns:1fr}
+  .faq__a p{padding-left:34px}
+  .article > p{font-size:14.5px;line-height:2.05}
+  .head--row{align-items:flex-start}
+  .ticker__label{font-size:9px;letter-spacing:.12em}
+  .phead h1{max-width:100%}
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  :root{--nav-h:62px;--pad:clamp(16px,5vw,28px)}
+  body{font-size:15px;line-height:1.86}
+
+  .brand__cn{font-size:14.5px;letter-spacing:.1em}
+  .brand__en{font-size:7.5px}
+  .brand__mark{width:28px;height:28px}
+  .hdr__cart{display:none}
+
+  .hero__media img{aspect-ratio:4/3;min-height:0}
+  .hero__tag{max-width:calc(100% - 20px);left:10px;right:10px;bottom:10px;padding:10px 12px}
+  .hero__tag p{display:none}
+
+  .shelf__items{gap:10px}
+  .prod__body{padding:10px 11px 11px}
+  .prod__body h4{font-size:13px}
+  .prod__foot .price{font-size:13.5px}
+  .prod__badge{font-size:8px;padding:3px 5px}
+
+  .stats{grid-template-columns:1fr 1fr}
+  .stats b{font-size:1.42rem}
+
+  .foot__top{grid-template-columns:1fr 1fr;gap:20px}
+  .foot__brand p{max-width:none}
+  .foot__bottom{flex-direction:column;align-items:flex-start;gap:8px}
+
+  .sec{padding:clamp(40px,7.4vw,58px) 0}
+  .btn{width:100%}
+  .hero__acts .btn,.head--row .btn{width:auto}
+  .btn--sm{width:auto}
+  .phead__meta{gap:10px 22px}
+  .step{grid-template-columns:40px 1fr}
+  .article h2{margin-top:28px}
+  .review__txt{font-size:13px}
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{--pad:14px}
+  .h-hero{font-size:1.72rem;letter-spacing:-.028em}
+  .h-xl{font-size:1.34rem}
+  .shelf__items{grid-template-columns:1fr 1fr;gap:8px}
+  .prod__body h4{font-size:12.5px;line-height:1.4}
+  .prod__foot{flex-direction:column;align-items:flex-start;gap:2px}
+  .prod__foot .unit{font-size:9px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{padding:12px 10px}
+  .foot__top{grid-template-columns:1fr}
+  .faq__q{grid-template-columns:26px 1fr 16px;gap:8px;font-size:13.5px}
+  .faq__a p{padding:0 0 18px 34px}
+  .ticker{height:40px}
+  .ticker__label{padding:0 12px}
+  .ticker__run span{font-size:10px}
+  .crate{padding:16px 14px}
+  .basket-list li{font-size:12.5px;grid-template-columns:1fr auto}
+  .basket-list li .val{display:none}
+}

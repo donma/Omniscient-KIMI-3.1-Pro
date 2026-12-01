@@ -1,0 +1,99 @@
+/* ==========================================================================
+   T022 Bookstore — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{ --pad: clamp(18px,3.8vw,52px); }
+  .shelf{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .bookgrid{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .team{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .hero__top{ grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); }
+  .footer__top{ grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,.72fr)); }
+  .pick{ grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); }
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  .search{ min-width:clamp(140px,26vw,240px); }
+  .hero__top{ grid-template-columns:1fr; gap:14px; align-items:start; }
+  .hero__side{ grid-template-columns:1fr 1fr; align-items:start; gap:14px; }
+  .hero__stats{ grid-template-columns:repeat(3,1fr); }
+  .shelf{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .pick{ grid-template-columns:1fr; }
+  .pick__cover img{ aspect-ratio:16/9; }
+  .bookgrid{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .team{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .pagehead__grid{ grid-template-columns:1fr; align-items:start; }
+  .pagehead__meta{ grid-template-columns:1fr 1fr; display:grid; gap:0 20px; }
+  .contact-grid{ grid-template-columns:1fr; }
+  .footer__top{ grid-template-columns:1fr 1fr; gap:22px; }
+  .tl__row{ grid-template-columns:74px minmax(0,1fr); }
+  .tl__row p{ grid-column:2; }
+  .post{ grid-template-columns:80px minmax(0,1fr); }
+  .post__tag{ display:none; }
+}
+
+/* ---------- 900 — drawer ---------- */
+@media (max-width:900px){
+  .navline{ display:none; }
+  .burger{ display:block; }
+  .topbar__ticker .shell span:nth-child(2){ display:none; }
+  .topbar__main{ padding-block:10px; gap:10px; flex-wrap:wrap; }
+  .brandmark{ margin-right:auto; }
+  .brandmark span{ display:none; }
+  .search{ order:3; flex:1 1 100%; margin-left:0; min-width:0; height:36px; }
+  .search__hint{ display:none; }
+  .hero h1{ font-size:clamp(24px,5vw,34px); line-height:1.38; }
+  .hero__side{ grid-template-columns:1fr; }
+  .hero__side p{ display:none; }
+  .steps{ grid-template-columns:1fr; }
+  .section{ padding-block:clamp(28px,4.4vw,46px); }
+  .sechead{ grid-template-columns:minmax(0,auto) minmax(0,1fr); }
+  .sechead__meta{ display:none; }
+  .row{ grid-template-columns:60px minmax(0,1fr) 84px; }
+  .row__d{ display:none; }
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  body{ font-size:15px; }
+  .shelf{ grid-template-columns:1fr; }
+  .bookgrid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .team{ grid-template-columns:1fr 1fr; }
+  .hero__stats{ grid-template-columns:1fr 1fr; }
+  .quoteblock{ grid-template-columns:1fr; gap:6px; }
+  .quoteblock__mark{ display:none; }
+  .form .row2{ grid-template-columns:1fr; }
+  .ptable td:nth-child(2){ display:none; }
+  .ptable th:nth-child(2){ display:none; }
+  .article > p{ font-size:15px; line-height:2; }
+  .crow{ grid-template-columns:1fr; gap:3px; }
+  .map img{ aspect-ratio:4/3; }
+  .faq__a p{ padding-left:0; }
+  .tl__row{ grid-template-columns:1fr; gap:4px; }
+  .tl__row p{ grid-column:auto; }
+  .footer__top{ grid-template-columns:1fr; gap:18px; }
+  .footer__bottom{ flex-direction:column; gap:5px; }
+  .pick__meta{ grid-template-columns:1fr; }
+  .post{ grid-template-columns:1fr; gap:4px; padding:12px 0; }
+  .row{ grid-template-columns:1fr; gap:2px; }
+  .row__p{ text-align:left; }
+  .to-top{ right:12px; bottom:14px; }
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{ --pad:15px; }
+  .brandmark b{ font-size:16px; letter-spacing:.16em; }
+  .hero h1{ font-size:22px; letter-spacing:.03em; }
+  .hero__stats b{ font-size:14px; }
+  .sechead h2{ font-size:16px; }
+  .pagehead h1{ font-size:21px; }
+  .bookgrid{ grid-template-columns:1fr; }
+  .btn{ min-height:42px; padding:10px 16px; font-size:10px; letter-spacing:.12em; }
+  .drawer nav a{ font-size:16px; }
+  .chip-btn{ font-size:9.5px; padding:5px 9px; }
+  .article li{ font-size:14px; }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "template-007",
+  "name": "Jazz Club",
+  "industryCategory": "餐飲甜點",
+  "industry": ["爵士俱樂部", "Live House", "音樂演出空間", "酒吧", "復古娛樂"],
+  "colors": ["深色底", "赭金", "米黃紙感", "深棕黑"],
+  "backgroundMode": "dark",
+  "features": [
+    "影片海報式首屏與播放按鈕",
+    "右側垂直邊緣導覽（含 active 圓點）",
+    "本月演出海報牆（7 張，hover 3D 傾斜）",
+    "本週演出時刻表",
+    "節目篩選與分類",
+    "會員方案比較表",
+    "觀眾評論與評分條",
+    "FAQ accordion",
+    "訂位購票表單（假送出）",
+    "貼底購票條",
+    "入場流程七步驟",
+    "部落格文章列表與長文",
+    "地圖示意與交通說明",
+    "MusicEvent / FAQPage Schema"
+  ],
+  "layout": ["影音 / 氛圍導向", "垂直邊緣導覽", "海報牆式排列", "印刷品質感"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

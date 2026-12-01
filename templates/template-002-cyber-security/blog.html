@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>資源中心｜資安觀點、白皮書與技術筆記・銳界資安 VEILGRID</title>
+<meta name="description" content="銳界資安資源中心：由 SOC 值班工程師與顧問團隊撰寫的資安觀點、技術筆記與年度白皮書。涵蓋端點偵測、零信任、雲端安全、事件應變與管理層溝通的實務內容。">
+<link rel="canonical" href="https://example.com/templates/template-002-cyber-security/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="資源中心｜銳界資安 VEILGRID">
+<meta property="og:description" content="SOC 工程師與顧問團隊撰寫的資安觀點、技術筆記與白皮書。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-002-cyber-security/blog.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "銳界資安資源中心",
+  "url": "https://example.com/templates/template-002-cyber-security/blog.html",
+  "description": "資安觀點、技術筆記與白皮書，由銳界資安 SOC 與顧問團隊撰寫。",
+  "publisher": { "@type": "Organization", "name": "銳界資安 VEILGRID" },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "為什麼你的 EDR 買了卻沒在跑",
+      "datePublished": "2025-12-08",
+      "author": { "@type": "Person", "name": "周予安" },
+      "url": "https://example.com/templates/template-002-cyber-security/blog-detail.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "2026 年攻擊面預測：供應鏈與 AI 代理",
+      "datePublished": "2025-11-26",
+      "author": { "@type": "Person", "name": "蘇敏慈" },
+      "url": "https://example.com/templates/template-002-cyber-security/blog-detail.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<div class="utilbar">
+  <div class="shell utilbar__in">
+    <div class="utilbar__left">
+      <span class="utilbar__status"><i></i><span>全平台運作正常</span></span>
+      <span class="utilbar__sep"></span>
+      <span class="utilbar__mid">SOC 24/7 · 台北 · 新加坡 · 東京</span>
+    </div>
+    <div class="utilbar__right">
+      <a href="tel:+886277123456">+886 2 7712 3456</a>
+      <a href="contact.html">客戶支援入口</a>
+      <span class="utilbar__lang">繁中</span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="index.html" aria-label="銳界資安 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+          <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+    </a>
+    <nav class="nav__menu" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="services.html">解決方案</a>
+      <a href="about.html">產品特色</a>
+      <a href="portfolio.html">成功案例</a>
+      <a href="blog.html" class="is-active">資源中心</a>
+      <a href="booking.html">預約 Demo</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <div class="nav__right">
+      <a class="nav__login" href="contact.html">客戶登入</a>
+      <a class="nav__cta" href="booking.html">預約 Demo
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" width="12" height="12"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Navigation · 銳界資安</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="services.html"><small>02</small>解決方案</a>
+    <a href="about.html"><small>03</small>產品特色</a>
+    <a href="portfolio.html"><small>04</small>成功案例</a>
+    <a href="blog.html"><small>05</small>資源中心</a>
+    <a href="booking.html"><small>06</small>預約 Demo</a>
+    <a href="contact.html"><small>07</small>聯絡我們</a>
+    <a href="service-detail.html"><small>08</small>零信任架構</a>
+    <a href="reviews.html"><small>09</small>客戶證言</a>
+    <a href="process.html"><small>10</small>導入流程</a>
+    <a href="faq.html"><small>11</small>常見問題</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="tel:+886277123456">+886 2 7712 3456</a>
+    <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+    <span>台北市信義區信義路五段 7 號 18 樓</span>
+    <span>24/7 事件通報：SOC 值班專線</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>資源中心</span></nav>
+      <span class="sec-head__no" style="margin-top:18px;display:block">INSIGHTS / 資源中心</span>
+      <h1>不談恐懼，<br>只談<em>可執行的做法</em></h1>
+      <p class="lede">
+        這裡的文章由值班工程師與顧問輪流撰寫。我們不寫「十大資安趨勢」這種東西，
+        只寫我們在客戶環境裡真的遇到、也真的解決過的問題。
+      </p>
+      <div class="page-head__meta">
+        <div>Articles<b>7 篇公開文章</b></div>
+        <div>Topics<b>技術 / 趨勢 / 實務 / 管理</b></div>
+        <div>Authors<b>5 位輪值</b></div>
+        <div>Updated<b>每月 1–2 篇</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured post -->
+  <section class="section section--tight" aria-labelledby="featured">
+    <div class="shell">
+      <h2 class="h2" id="featured" style="margin-bottom:22px">精選文章</h2>
+
+      <a class="post-featured" href="blog-detail.html" data-reveal>
+        <div class="post-featured__media">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400&q=80"
+               alt="主機板上發光的晶片與密集電路" loading="lazy">
+        </div>
+        <div class="post-featured__body">
+          <div class="post-meta"><b>技術深度</b><span>·</span><span>2025.12.08</span><span>·</span><span>12 分鐘</span></div>
+          <h2 style="margin:14px 0 12px">為什麼你的 EDR 買了卻沒在跑</h2>
+          <p>
+            我們協助 47 家企業導入端點偵測，其中最常見的失敗原因不是產品不好，
+            而是「代理程式覆蓋率」與「例外清單治理」這兩件無聊的事。
+            這篇把我們內部的檢查清單公開，你可以直接拿去對照自己的環境。
+          </p>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:20px">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="作者周予安" style="width:36px;height:36px;object-fit:cover;border-radius:2px">
+            <span class="small" style="color:var(--text-2)">周予安 · 技術長</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- All posts -->
+  <section class="section" style="padding-top:0" aria-labelledby="all">
+    <div class="shell">
+      <h2 class="h2" id="all" style="margin-bottom:22px">全部文章</h2>
+
+      <div class="filters" role="group" aria-label="文章分類">
+        <button class="is-on" aria-pressed="true">全部 7 篇</button>
+        <button aria-pressed="false">技術</button>
+        <button aria-pressed="false">趨勢</button>
+        <button aria-pressed="false">實務</button>
+        <button aria-pressed="false">管理</button>
+      </div>
+
+      <div class="posts">
+
+        <article class="post" data-reveal>
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80" alt="夜晚的地球與網路連線光點" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>趨勢</b><span>2025.11.26</span></div>
+            <h3>2026 年攻擊面預測：供應鏈與 AI 代理</h3>
+            <p>當企業開始讓 AI 代理呼叫內部 API，身分治理的邊界會往哪裡移動？三個我們已在客戶環境看到的徵兆。</p>
+            <div class="post__foot"><span>11 分鐘 · 蘇敏慈</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="60">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="筆電螢幕上的分析報表與圖表" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>實務</b><span>2025.11.09</span></div>
+            <h3>給管理層的資安 KPI：五個真的能看的數字</h3>
+            <p>別再報「攔截了幾次攻擊」。這五個指標才對應到實際的風險下降，而且董事會聽得懂。</p>
+            <div class="post__foot"><span>6 分鐘 · 沈以恆</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="120">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&q=80" alt="深色螢幕上的程式碼與終端機輸出" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>技術</b><span>2025.10.22</span></div>
+            <h3>事件時間軸怎麼建：從六個來源到一句話</h3>
+            <p>我們把端點、網路、雲端與身分的日誌併到同一條時間軸上，中間踩過的時區、格式與順序問題。</p>
+            <div class="post__foot"><span>14 分鐘 · 周予安</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal>
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80" alt="綠色矩陣般的資料流畫面" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>技術</b><span>2025.10.03</span></div>
+            <h3>勒索軟體的三個黃金攔阻點</h3>
+            <p>加密開始前、加密進行中、以及備份被刪除前。這三個時間點各有不同的偵測訊號，我們逐一拆解。</p>
+            <div class="post__foot"><span>9 分鐘 · 廖彥廷</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="60">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="螢幕上的多組數據圖表" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>管理</b><span>2025.09.15</span></div>
+            <h3>資安預算怎麼編：從風險而非從產品開始</h3>
+            <p>我們看過太多「先買再說」的預算書。這篇提供一個反向的做法：先算損失，再決定買什麼。</p>
+            <div class="post__foot"><span>8 分鐘 · 沈以恆</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="120">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="機房內的網路線與交換器端口" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>實務</b><span>2025.08.28</span></div>
+            <h3>OT 環境的資安，從「不要動它」開始</h3>
+            <p>產線設備不能裝代理程式、不能重開機、不能掃描。那要怎麼監控？被動觀察與白名單的實作經驗。</p>
+            <div class="post__foot"><span>10 分鐘 · 廖彥廷</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal>
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80" alt="資安團隊在監控螢幕前討論" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>實務</b><span>2025.07.19</span></div>
+            <h3>值班工程師的第一通電話該怎麼打</h3>
+            <p>凌晨三點打給客戶，講錯一句話就會讓信任崩塌。這篇是我們內部的電話腳本，共 12 句。</p>
+            <div class="post__foot"><span>7 分鐘 · 蘇敏慈</span><a href="blog-detail.html">閱讀 →</a></div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="mt-l" style="display:flex;justify-content:center">
+        <a class="btn btn--ghost" href="blog-detail.html">訂閱每月技術摘要</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Whitepaper band -->
+  <section class="section section--panel section--tight" aria-labelledby="whitepaper">
+    <div class="shell">
+      <div class="cta-band" data-reveal>
+        <div>
+          <span class="label">Whitepaper</span>
+          <h2 id="whitepaper" style="margin-top:12px">《零信任導入白皮書》第 3 版</h2>
+          <p class="lede" style="max-width:48ch">
+            68 頁，含四層架構、六階段流程、五個常見誤解與三份可直接套用的政策範本。
+            填寫表單即可下載 PDF。
+          </p>
+        </div>
+        <div class="cta-band__acts">
+          <a class="btn btn--solid" href="booking.html">下載白皮書</a>
+          <a class="btn btn--ghost" href="faq.html">先看常見問題</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+              <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__txt"><span class="brand__name">VEILGRID</span><span class="brand__sub">銳界資安 · Security Ops</span></span>
+        </a>
+        <p>台灣資安服務公司，2014 年成立。以零信任架構、端點偵測與 24/7 SOC，替中大型企業把攻擊轉換成可追蹤的數據。</p>
+        <div class="footer__badges"><span>ISO 27001</span><span>SOC 2</span><span>NIST CSF</span></div>
+      </div>
+      <div class="footer__col">
+        <h4>Solutions</h4>
+        <a href="services.html">解決方案總覽</a>
+        <a href="service-detail.html">零信任架構</a>
+        <a href="services.html">端點偵測回應</a>
+        <a href="services.html">雲端態勢管理</a>
+        <a href="services.html">事件應變鑑識</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">關於銳界</a>
+        <a href="portfolio.html">成功案例</a>
+        <a href="reviews.html">客戶證言</a>
+        <a href="process.html">導入流程</a>
+        <a href="blog.html">資源中心</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+886277123456">+886 2 7712 3456</a>
+        <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+        <p>台北市信義區信義路五段 7 號 18 樓</p>
+        <p style="margin-top:8px;color:var(--signal);font-family:var(--ff-mono);font-size:10.5px">24/7 事件通報專線</p>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> VEILGRID Security Inc. 銳界資安股份有限公司</span>
+      <nav aria-label="法務連結">
+        <a href="faq.html">服務條款</a><a href="faq.html">隱私政策</a><a href="faq.html">責任揭露政策</a><a href="contact.html">資安事件通報</a>
+      </nav>
+      <span class="footer__status"><i></i>All systems operational</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂部">
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

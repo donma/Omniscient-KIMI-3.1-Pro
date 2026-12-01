@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>車主交車紀錄｜極速汽車 VELOCE Motors・12 段交車故事</title>
+<meta name="description" content="VELOCE Motors 車主交車紀錄：12 段真實交車故事，含車型、選配、交車里程與車主選擇理由。可依車系篩選，看每一台車在台灣被什麼樣的人開著、開去哪裡。">
+<link rel="canonical" href="https://example.com/templates/template-008-premium-car/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="車主交車紀錄｜VELOCE Motors・12 段交車故事">
+<meta property="og:description" content="每一台車都有它的第一段路。12 段交車紀錄，含車型、選配與車主選擇理由。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-008-premium-car/portfolio.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<style>
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:16px;border-block:1px solid var(--line);margin-bottom:clamp(22px,3vw,38px)}
+.filter-btn{border:1px solid var(--line-2);padding:8px 15px;font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);border-radius:1px;transition:all .3s}
+.filter-btn:hover{color:#fff;border-color:var(--line-3)}
+.filter-btn.is-on{background:var(--red);border-color:var(--red);color:#fff}
+.filter-bar__count{margin-left:auto;font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
+.filter-bar__count b{color:var(--steel);font-weight:400}
+
+.deliv{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.dcard{background:var(--bg-2);display:grid;grid-template-columns:210px 1fr;transition:background .4s;min-height:100%}
+.dcard:hover{background:var(--bg-3)}
+.dcard__img{position:relative;overflow:hidden}
+.dcard__img img{width:100%;height:100%;object-fit:cover;filter:grayscale(.4);transition:transform .9s var(--ease-out),filter .5s}
+.dcard:hover .dcard__img img{transform:scale(1.06);filter:grayscale(0)}
+.dcard__no{position:absolute;left:9px;top:9px;font-family:var(--ff-mono);font-size:9px;letter-spacing:.16em;color:#fff;background:rgba(10,11,12,.78);padding:3px 7px}
+.dcard__b{padding:18px 20px;display:flex;flex-direction:column;gap:9px}
+.dcard__top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.dcard__top h3{font-size:16px;letter-spacing:.04em;text-transform:uppercase}
+.dcard__date{font-family:var(--ff-mono);font-size:9.5px;color:var(--muted);letter-spacing:.1em;white-space:nowrap}
+.dcard__owner{font-family:var(--ff-mono);font-size:10px;color:var(--red);letter-spacing:.12em;text-transform:uppercase}
+.dcard__q{font-size:13px;color:var(--dim);line-height:1.82;flex:1}
+.dcard__spec{display:flex;flex-wrap:wrap;gap:5px 14px;padding-top:9px;border-top:1px dotted var(--line-2)}
+.dcard__spec span{font-family:var(--ff-mono);font-size:9.5px;color:var(--muted);letter-spacing:.06em}
+.dcard__spec b{color:var(--steel);font-weight:400}
+
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line);margin-bottom:clamp(24px,3vw,40px)}
+.stat-row > div{background:var(--bg);padding:clamp(16px,2vw,26px)}
+.stat-row b{display:block;font-family:var(--ff-display);font-size:clamp(26px,3vw,36px);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.03em}
+.stat-row span{display:block;font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:8px}
+@media(max-width:1240px){.dcard{grid-template-columns:170px 1fr}}
+@media(max-width:1080px){.deliv{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .dcard{grid-template-columns:1fr}
+  .dcard__img img{aspect-ratio:16/9;height:auto}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .stat-row > div:nth-child(3),.stat-row > div:nth-child(4){border-top:1px solid var(--line)}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "VELOCE Motors 車主交車紀錄",
+  "description": "12 段台灣車主交車故事，含車型、選配與車主選擇理由。",
+  "url": "https://example.com/templates/template-008-premium-car/portfolio.html"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<header class="site-header">
+  <div class="util">
+    <div class="shell">
+      <div class="util__l">
+        <span class="dot" aria-hidden="true"></span>
+        <span>2026 年式全車系到港</span>
+        <span class="util__sep" aria-hidden="true"></span>
+        <span>台北・台中・高雄・台南・桃園</span>
+      </div>
+      <div class="util__r">
+        <a href="contact.html">展示中心</a>
+        <a href="faq.html">常見問題</a>
+        <span class="util__sep" aria-hidden="true"></span>
+        <a href="tel:+886287916800">02 8791 6800</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-main">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="極速汽車 VELOCE Motors 首頁">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+            <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand__name">Veloce</span>
+          <span class="brand__sub">Motors · Taiwan</span>
+        </span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">首頁</a></li>
+        <li class="has-mega">
+          <a href="services.html">車款目錄<span class="caret" aria-hidden="true"></span></a>
+          <div class="mega">
+            <div class="mega__in">
+              <div class="mega__col">
+                <p class="mega__h"><b>GT 系列</b><span>Grand Tourer</span></p>
+                <a class="mega__item" href="service-detail.html">
+                  <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=200&q=70" alt="VELOCE GT 3.0 紅色雙門跑車停於林道旁" loading="lazy">
+                  <span>GT 3.0<small>4.0L V8 雙渦輪 · 620 hp</small></span><em>12,880,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=200&q=70" alt="黃色雙門跑車在草原公路上行駛" loading="lazy">
+                  <span>GT 3.0 Competizione<small>賽道化空力套件 · 680 hp</small></span><em>15,600,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=200&q=70" alt="紅色超跑於展示間內側面入鏡" loading="lazy">
+                  <span>GT 3.0 Spider<small>軟頂敞篷 · 620 hp</small></span><em>14,200,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Sedan / SUV</b><span>Daily Performance</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=200&q=70" alt="藍色雙門轎跑停於白色建築前" loading="lazy">
+                  <span>S8 Coupé<small>3.0L 直六 · 480 hp</small></span><em>8,960,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200&q=70" alt="白色性能轎跑停在棕櫚大道旁" loading="lazy">
+                  <span>S8 Touring<small>五門性能旅行 · 480 hp</small></span><em>9,380,000</em>
+                </a>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=200&q=70" alt="銀灰色休旅車停於城市路旁" loading="lazy">
+                  <span>X7<small>3.0L 直六 · 435 hp · 五人座</small></span><em>7,480,000</em>
+                </a>
+              </div>
+              <div class="mega__col">
+                <p class="mega__h"><b>Limited</b><span>限量與認證中古</span></p>
+                <a class="mega__item" href="services.html">
+                  <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=200&q=70" alt="白色超級跑車停於秋色林地" loading="lazy">
+                  <span>Roadster RS<small>中置引擎 · 680 hp</small></span><em>18,900,000</em>
+                </a>
+                <a class="mega__item" href="portfolio.html">
+                  <img src="https://images.unsplash.com/photo-1612825173281-9a193378527e?w=200&q=70" alt="橘色低身跑車於車庫內" loading="lazy">
+                  <span>Veloce Certified<small>原廠 168 項認證中古</small></span><em>依車況</em>
+                </a>
+                <a class="mega__item" href="process.html">
+                  <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=200&q=70" alt="深灰色性能車在廠區內" loading="lazy">
+                  <span>客製選配 Atelier<small>車漆・內裝・碳纖維套件</small></span><em>+ 380,000 起</em>
+                </a>
+                <a class="link-arrow mt-s" href="services.html">全部 12 款編成 <i aria-hidden="true">→</i></a>
+              </div>
+              <div class="mega__promo">
+                <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=700&q=75" alt="橘色跑車停在棕櫚樹大道上，車頂為黑色" loading="lazy">
+                <div>
+                  <b>2026 GT 3.0</b>
+                  <p>全車系開放賞車，預約試駕可指定車色與路線。</p>
+                  <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="service-detail.html">性能規格</a></li>
+        <li><a href="process.html">客製選配</a></li>
+        <li><a href="contact.html">展示中心</a></li>
+        <li class="is-active"><a href="portfolio.html">車主專區</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="nav-phone" href="tel:+886287916800">02 8791 6800</a>
+        <a class="btn btn--red btn--sm" href="booking.html">預約試駕</a>
+        <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-sheet" aria-hidden="true"></div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__head">
+    <span>Menu · Veloce</span>
+    <button class="drawer__close" type="button" aria-label="關閉選單" data-drawer-close>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 1l12 12M13 1L1 13"/></svg>
+    </button>
+  </div>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>品牌沿革</a>
+    <a href="services.html"><small>03</small>車款目錄</a>
+    <a href="service-detail.html"><small>04</small>性能規格</a>
+    <a href="process.html"><small>05</small>客製選配</a>
+    <a href="contact.html"><small>06</small>展示中心</a>
+    <a href="portfolio.html"><small>07</small>車主專區</a>
+    <a href="booking.html"><small>08</small>預約試駕</a>
+  </nav>
+  <nav class="drawer__sub" aria-label="其他頁面">
+    <a href="reviews.html">車主評價</a>
+    <a href="faq.html">常見問題</a>
+    <a href="blog.html">汽車專欄</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>Showroom</b>
+    <a href="tel:+886287916800">02 8791 6800</a>
+    <a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a>
+    <span>台北市內湖區瑞光路 358 號</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <p class="page-head__crumb"><a href="index.html">首頁</a><span>/</span>車主專區</p>
+      <h1 class="h1">每一台車，<br>都有它的第一段路<em style="color:var(--red);font-style:normal">.</em></h1>
+      <p class="lede mt-m">
+        以下是 2025 年第四季到 2026 年第一季的 12 段交車紀錄。我們請車主自己寫下「為什麼選這台」，
+        只修正標點與錯字。照片為交車當天於展示中心或車主指定的地點拍攝。
+      </p>
+      <div class="page-head__meta mt-m">
+        <span>Deliveries <b>12</b></span>
+        <span>Period <b>2025.10 — 2026.02</b></span>
+        <span>Total km driven <b>184,260</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="shell">
+
+      <div class="stat-row">
+        <div><b>12</b><span>Deliveries in period</span></div>
+        <div><b>184,260</b><span>Total km driven</span></div>
+        <div><b>11.4 週</b><span>Average waiting time</span></div>
+        <div><b>4.8</b><span>Owner rating</span></div>
+      </div>
+
+      <div class="filter-bar" data-filter-group data-target="#deliv-list">
+        <button class="filter-btn is-on" type="button" data-cat="all" aria-pressed="true">全部紀錄</button>
+        <button class="filter-btn" type="button" data-cat="gt" aria-pressed="false">GT 系列</button>
+        <button class="filter-btn" type="button" data-cat="s8" aria-pressed="false">S8 系列</button>
+        <button class="filter-btn" type="button" data-cat="x7" aria-pressed="false">X7 系列</button>
+        <button class="filter-btn" type="button" data-cat="rs" aria-pressed="false">Roadster</button>
+        <span class="filter-bar__count">顯示 <b data-filter-count>12</b> / 12 段</span>
+      </div>
+
+      <div class="deliv" id="deliv-list">
+
+        <article class="dcard" data-cat="gt">
+          <div class="dcard__img">
+            <span class="dcard__no">D-01</span>
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=500&q=78" alt="GT 3.0 紅色跑車交車當天停於林道旁" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>GT 3.0</h3><span class="dcard__date">2026.02.14</span></div>
+            <p class="dcard__owner">台北・林承翰</p>
+            <p class="dcard__q">「本來在看另一家的入門跑車，但試駕完 GT 3.0 的當天就決定了。它的方向盤回饋是那種你放手之後還會想再摸一次的類型。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>極速紅</b></span>
+              <span>里程 <b>3,240 km</b></span>
+              <span>選配 <b>雷射頭燈</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="x7">
+          <div class="dcard__img">
+            <span class="dcard__no">D-02</span>
+            <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=500&q=78" alt="X7 白色休旅車在展示間內交車" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>X7</h3><span class="dcard__date">2026.02.02</span></div>
+            <p class="dcard__owner">台中・陳彥甫</p>
+            <p class="dcard__q">「兩個小孩、一台休旅、一個不需要犧牲駕駛樂趣的選擇。第三排平常收起來，偶爾載爸媽出門空間剛好。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>珍珠白</b></span>
+              <span>里程 <b>6,880 km</b></span>
+              <span>選配 <b>全景天窗</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="s8">
+          <div class="dcard__img">
+            <span class="dcard__no">D-03</span>
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=500&q=78" alt="S8 Coupé 藍色轎跑停於白色建築前" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>S8 Coupé</h3><span class="dcard__date">2026.01.21</span></div>
+            <p class="dcard__owner">新竹・吳柏勳</p>
+            <p class="dcard__q">「每天新竹台北通勤，原本開的是德系房車。換 S8 之後發現一台車可以同時安靜又有力，油耗還比原本那台好。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>藍櫻</b></span>
+              <span>里程 <b>12,460 km</b></span>
+              <span>選配 <b>鍛造輪圈</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="gt">
+          <div class="dcard__img">
+            <span class="dcard__no">D-04</span>
+            <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500&q=78" alt="GT 3.0 Spider 紅色敞篷跑車於展示間" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>GT 3.0 Spider</h3><span class="dcard__date">2026.01.09</span></div>
+            <p class="dcard__owner">高雄・黃薇真</p>
+            <p class="dcard__q">「買敞篷不是為了炫耀，是因為高雄冬天太好了。開篷從市區到墾丁來回一趟，是我今年最快樂的六個小時。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>極速紅</b></span>
+              <span>里程 <b>4,120 km</b></span>
+              <span>選配 <b>消光黑套件</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="rs">
+          <div class="dcard__img">
+            <span class="dcard__no">D-05</span>
+            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=500&q=78" alt="Roadster RS 白色超跑停於秋日林地" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>Roadster RS</h3><span class="dcard__date">2025.12.28</span></div>
+            <p class="dcard__owner">台北・鄭仲倫</p>
+            <p class="dcard__q">「88 台裡的第 27 台。買之前特地飛了一趟德國看實車，回來之後只考慮了一個晚上。它的聲浪不像渦輪車。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>珍珠白</b></span>
+              <span>里程 <b>1,860 km</b></span>
+              <span>選配 <b>賽道桶椅</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="s8">
+          <div class="dcard__img">
+            <span class="dcard__no">D-06</span>
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=78" alt="S8 Touring 白色性能旅行車停於大道旁" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>S8 Touring</h3><span class="dcard__date">2025.12.16</span></div>
+            <p class="dcard__owner">桃園・許家豪</p>
+            <p class="dcard__q">「攝影師，器材很多。試過三台旅行車，只有這台的行李廂深度放得下 3 支腳架加兩顆燈。開起來又不像旅行車。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>石墨灰</b></span>
+              <span>里程 <b>18,740 km</b></span>
+              <span>選配 <b>車頂架</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="x7">
+          <div class="dcard__img">
+            <span class="dcard__no">D-07</span>
+            <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=500&q=78" alt="X7 L 銀灰色休旅車停於城市路旁" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>X7 L</h3><span class="dcard__date">2025.12.03</span></div>
+            <p class="dcard__owner">台南・王麗雯</p>
+            <p class="dcard__q">「三代同堂，七人座是硬需求。但我不想要一台開起來像巴士的車。X7 L 的第二排可以前後滑移 18 公分，這件事很實用。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>鋼銀</b></span>
+              <span>里程 <b>9,320 km</b></span>
+              <span>選配 <b>後座娛樂</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="gt">
+          <div class="dcard__img">
+            <span class="dcard__no">D-08</span>
+            <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=500&q=78" alt="GT 3.0 Competizione 黃色跑車在草原公路" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>GT 3.0 Competizione</h3><span class="dcard__date">2025.11.24</span></div>
+            <p class="dcard__owner">台中・張立群</p>
+            <p class="dcard__q">「每季都參加大鵬灣的賽道日。原廠願意讓我把車開上賽道而且保固不失效，這一點就打動我了。煞車連續十圈沒有軟腳。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>賽車黃</b></span>
+              <span>里程 <b>7,680 km</b></span>
+              <span>選配 <b>碳纖維套件</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="s8">
+          <div class="dcard__img">
+            <span class="dcard__no">D-09</span>
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=500&q=78" alt="S8 L 銀灰色性能房車車頭斜角" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>S8 L</h3><span class="dcard__date">2025.11.11</span></div>
+            <p class="dcard__owner">台北・李政穎</p>
+            <p class="dcard__q">「公司配車，後座要坐客戶。長軸的後座腿部空間比我想像中大，客戶第一次上車都會問這是什麼牌子。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>消光黑</b></span>
+              <span>里程 <b>22,180 km</b></span>
+              <span>選配 <b>後座按摩</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="x7">
+          <div class="dcard__img">
+            <span class="dcard__no">D-10</span>
+            <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=500&q=78" alt="X7 e 白色插電休旅車停於山區公路" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>X7 e</h3><span class="dcard__date">2025.10.29</span></div>
+            <p class="dcard__owner">新北・林佳蓉</p>
+            <p class="dcard__q">「家有充電樁，平常接送小孩都用純電，一個月只加一次油。假日上山露營再切回油電，沒有里程焦慮。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>珍珠白</b></span>
+              <span>里程 <b>14,860 km</b></span>
+              <span>選配 <b>拖車鉤</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="s8">
+          <div class="dcard__img">
+            <span class="dcard__no">D-11</span>
+            <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=500&q=78" alt="S8 d 深灰色性能房車在廠區內" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>S8 d</h3><span class="dcard__date">2025.10.18</span></div>
+            <p class="dcard__owner">雲林・廖建宏</p>
+            <p class="dcard__q">「一年跑四萬公里，柴油是理性選擇。業務一開始建議我買汽油版，但我算過油錢差距，四年就回本了。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>石墨灰</b></span>
+              <span>里程 <b>31,240 km</b></span>
+              <span>選配 <b>無</b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dcard" data-cat="gt">
+          <div class="dcard__img">
+            <span class="dcard__no">D-12</span>
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=500&q=78" alt="GT 2.0 Heritage 黃色復刻跑車在秋日公路" loading="lazy">
+          </div>
+          <div class="dcard__b">
+            <div class="dcard__top"><h3>GT 2.0 Heritage</h3><span class="dcard__date">2025.10.05</span></div>
+            <p class="dcard__owner">台北・周孟哲</p>
+            <p class="dcard__q">「上一台是同世代的自然進氣版本，開了十一年。知道要出復刻版就下訂了。這是最後一次能買到自然進氣 V8 的機會。」</p>
+            <div class="dcard__spec">
+              <span>車色 <b>賽車黃</b></span>
+              <span>里程 <b>5,680 km</b></span>
+              <span>選配 <b>復刻套件</b></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 車主專區服務 -->
+  <section class="section section--edge" style="background:var(--bg-2)">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="sec-head__no">OWNER ZONE</span>
+        <div class="sec-head__main">
+          <h2 class="h2">交車之後，這裡還有四件事<em>after the keys</em></h2>
+          <p>車主專區提供量測報告下載、賽道日報名、原廠保養紀錄與認證中古估價。</p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="card__no">O / 01</span>
+          <h3>個人量測報告</h3>
+          <p>以 VIN 查詢你的車在出廠前的 168 項檢查與三次性能量測原始數據，PDF 下載。</p>
+          <div class="card__spec">
+            <div><span>資料項目</span><b>168 + 3</b></div>
+            <div><span>更新</span><b>每年</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">O / 02</span>
+          <h3>賽道日報名</h3>
+          <p>每季兩場大鵬灣賽道日，含教練、胎壓調整與單圈數據分析。車主優先報名，免費兩次。</p>
+          <div class="card__spec">
+            <div><span>頻率</span><b>每季 2 場</b></div>
+            <div><span>名額</span><b>12 車 / 場</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">O / 03</span>
+          <h3>保養履歷查詢</h3>
+          <p>每一次進廠的工單、更換零件與技師簽核都完整保留，轉售時可匯出為正式履歷。</p>
+          <div class="card__spec">
+            <div><span>保存年限</span><b>永久</b></div>
+            <div><span>匯出格式</span><b>PDF</b></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="card__no">O / 04</span>
+          <h3>原廠認證估價</h3>
+          <p>想換車時，可預約回廠估價。通過 168 項認證的車輛會進入 Certified 庫存，並附 24 個月保固。</p>
+          <div class="card__spec">
+            <div><span>估價時間</span><b>90 分鐘</b></div>
+            <div><span>認證</span><b>168 項</b></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="flex-between mt-l" style="border-top:1px solid var(--line);padding-top:22px">
+        <p class="small">車主專區需以交車時登記的手機號碼登入。忘記密碼請洽原展示中心。</p>
+        <a class="link-arrow" href="contact.html">洽詢展示中心 <i aria-hidden="true">→</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="book">
+    <div class="book__bg">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1800&q=80" alt="白色跑車停放於深色展示空間" loading="lazy">
+    </div>
+    <div class="shell">
+      <div class="book__in" style="grid-template-columns:1fr">
+        <div data-reveal style="max-width:700px">
+          <span class="eyebrow">Your Turn</span>
+          <h2 class="h2 mt-m">下一段紀錄，可能是你的<em>the next delivery</em></h2>
+          <p class="lede mt-m">
+            我們每月平均交車 24 台。如果你想知道自己會是哪一段，先從一場 40 分鐘的試駕開始。
+          </p>
+          <div class="mt-l" style="display:flex;gap:14px;flex-wrap:wrap">
+            <a class="btn btn--red" href="booking.html">預約試駕</a>
+            <a class="btn" href="reviews.html">看車主評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer__locator">
+    <a href="contact.html"><b>TAIPEI</b><span>台北內湖旗艦館</span><small>02 8791 6800</small></a>
+    <a href="contact.html"><b>TAICHUNG</b><span>台中七期展示中心</span><small>04 2259 3300</small></a>
+    <a href="contact.html"><b>KAOHSIUNG</b><span>高雄亞灣展示中心</span><small>07 536 2200</small></a>
+    <a href="contact.html"><b>TAINAN</b><span>台南安平服務中心</span><small>06 298 7700</small></a>
+    <a href="contact.html"><b>TAOYUAN</b><span>桃園藝文特區</span><small>03 356 9900</small></a>
+  </div>
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M3 17h2l2.4-6h9.2L19 17h2"/><path d="M6.6 11 9 5h6l2.4 6"/>
+              <circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand__name">Veloce</span>
+            <span class="brand__sub">Motors · Taiwan</span>
+          </span>
+        </a>
+        <p>以規格說話的豪華性能車品牌。全車系標配碳纖維單體車架，五座展示中心提供試駕與客製選配。</p>
+      </div>
+      <div class="footer__col">
+        <h4>車款</h4>
+        <ul>
+          <li><a href="services.html">車款目錄</a></li>
+          <li><a href="service-detail.html">GT 3.0 規格</a></li>
+          <li><a href="process.html">客製選配</a></li>
+          <li><a href="portfolio.html">車主交車紀錄</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="about.html">品牌沿革</a></li>
+          <li><a href="blog.html">汽車專欄</a></li>
+          <li><a href="reviews.html">車主評價</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>聯絡</h4>
+        <ul>
+          <li><a href="booking.html">預約試駕</a></li>
+          <li><a href="contact.html">展示中心</a></li>
+          <li><a href="tel:+886287916800">02 8791 6800</a></li>
+          <li><a href="mailto:drive@velocemotors.tw">drive@velocemotors.tw</a></li>
+        </ul>
+        <p class="footer__loc" style="margin-top:14px">
+          <b>台北市內湖區瑞光路 358 號</b>
+          週一 — 週五 09:30 — 20:00<br>週六 — 週日 10:00 — 18:00
+        </p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> VELOCE MOTORS 極速汽車 · 全職設計視角 T008</span>
+      <span><a href="faq.html">常見問題</a> · <a href="booking.html">試駕預約</a> · <a href="contact.html">展示中心</a></span>
+      <span>規格與售價依年式調整，以展示中心公告為準</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

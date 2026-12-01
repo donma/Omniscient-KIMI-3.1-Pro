@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>選書流程｜頁間書店 Between Pages Books・一本書怎麼被放上書架</title>
+<meta name="description" content="頁間書店的選書流程：從閱讀、討論、試放到上架，五個步驟與每月的選書會議。也說明退書、代訂與絕版書的處理方式。">
+<link rel="canonical" href="https://example.com/templates/template-022-bookstore/process.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="選書流程｜頁間書店">
+<meta property="og:description" content="頁間書店的選書流程：從閱讀、討論、試放到上架，五個步驟與每月的選書會議。也說明退書、代訂與絕版書的處理方式。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-022-bookstore/process.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f2e7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BookStore",
+  "name":"頁間書店 Between Pages Books",
+  "alternateName":"Between Pages Books",
+  "image":"https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600&q=80",
+  "description":"台北民生社區的獨立書店，以五座分類書架、每月選書與閱讀講座為核心。",
+  "address":{"@type":"PostalAddress","streetAddress":"松山區新中街 12 巷 6 號","addressLocality":"台北市","addressRegion":"台北市","postalCode":"105","addressCountry":"TW"},
+  "geo":{"@type":"GeoCoordinates","latitude":25.0589,"longitude":121.5612},
+  "telephone":"+886-2-2766-0182",
+  "email":"hello@betweenpages.tw",
+  "url":"https://example.com/templates/template-022-bookstore/",
+  "priceRange":"NT$280-1200",
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"20:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"10:30","closes":"21:00"}
+  ],
+  "sameAs":["https://www.instagram.com/","https://www.facebook.com/"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ================= TOPBAR with search ================= -->
+<header class="topbar">
+  <div class="topbar__ticker">
+    <div class="shell">
+      <span>第 96 期書訊・2026.11.28</span>
+      <span>本週講座：12/05 週六 15:00 — 從地方誌到地方學</span>
+      <span>週一公休・週二至週日營業</span>
+    </div>
+  </div>
+
+  <div class="shell topbar__main">
+    <a class="brandmark" href="index.html" aria-label="頁間書店 首頁">
+      <b>頁間書店</b>
+      <span>Between Pages Books</span>
+    </a>
+
+    <form class="search" role="search" onsubmit="return false;">
+      <span class="search__icon" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="6" cy="6" r="4.4"/><path d="M9.4 9.4L13 13"/></svg>
+      </span>
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜尋書名、作者或分類</label>
+      <input id="q" type="search" placeholder="搜尋書名、作者、分類…" data-search autocomplete="off">
+      <span class="search__hint">即時篩選</span>
+    </form>
+
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+
+  <nav class="navline" aria-label="主要選單">
+    <div class="shell navline__in">
+      <a href="index.html" class="">首頁</a>
+      <a href="about.html">關於書店</a>
+      <a href="services.html">選書分類</a>
+      <a href="service-detail.html">本月選書</a>
+      <a href="portfolio.html">活動講座</a>
+      <a href="blog.html">閱讀筆記</a>
+      <a href="contact.html">聯絡我們</a>
+      <span class="navline__r">
+        <a href="booking.html" style="border:1px solid var(--rule-hard);padding:5px 12px;font-size:11px">講座報名</a>
+      </span>
+    </div>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <b>頁間書店</b>
+    <button class="drawer__close" aria-label="關閉選單">CLOSE ✕</button>
+  </div>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="about.html"><small>02</small>關於書店</a>
+    <a href="services.html"><small>03</small>選書分類</a>
+    <a href="service-detail.html"><small>04</small>本月選書</a>
+    <a href="portfolio.html"><small>05</small>活動講座</a>
+    <a href="reviews.html"><small>06</small>讀者回饋</a>
+    <a href="process.html"><small>07</small>選書流程</a>
+    <a href="booking.html"><small>08</small>講座報名</a>
+    <a href="blog.html"><small>09</small>閱讀筆記</a>
+    <a href="faq.html"><small>10</small>常見問題</a>
+    <a href="contact.html"><small>11</small>交通與營業</a>
+  </nav>
+  <div class="drawer__foot">
+    <b>台北市松山區新中街 12 巷 6 號</b>
+    <a href="tel:+886227660182">02 2766 0182</a>
+    <a href="mailto:hello@betweenpages.tw">hello@betweenpages.tw</a>
+    <span>週二 — 週五 11:00 — 20:00・週末 10:30 — 21:00・週一公休</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="pagehead">
+  <div class="shell">
+    <div class="crumb"><a href="index.html">首頁</a><span>/</span><span>選書流程</span></div>
+    <div class="pagehead__grid">
+      <h1>
+        一本書，<br>怎麼被放上我們的書架。
+        <em>how a book gets on the shelf</em>
+      </h1>
+      <div class="pagehead__meta">
+        <span>每月上架 <b>28 — 34 冊</b></span>
+        <span>退書率 <b>9%</b></span>
+        <span>選書會議 <b>每月第一個週一</b></span>
+        <span>參與者 <b>4 人</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="grid" style="grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,3.2vw,46px);align-items:start">
+      <figure class="fig fig--tall" data-reveal>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80" alt="書店內部的書架走道，光線從側面窗戶照進來" loading="lazy">
+        <figcaption><span>The Shelf</span><span>Monthly cycle</span></figcaption>
+      </figure>
+
+      <div data-reveal data-delay="70">
+        <span class="eyebrow">Principle</span>
+        <h2 class="zh" style="font-size:clamp(20px,2.3vw,29px);margin-top:12px;line-height:1.7;font-weight:500">
+          我們不選「會賣的書」，<br>我們選「讀完之後想交給別人」的書。
+        </h2>
+        <p class="lede" style="margin-top:14px">
+          書店只有 24 坪、五座書架、3,240 個位置。這個數字決定了我們的選書方式：
+          每放進一本，就必須有一本離開。所以我們不是「挑好書」，而是「挑掉不夠好的書」。
+        </p>
+        <p class="lede" style="margin-top:12px">
+          每個月我們會收到約 120 本新書與通路的推薦書單，最後上架 28 到 34 本。
+          中間的四分之三，是在選書會議上被我們自己否決的。
+        </p>
+
+        <div class="quoteblock" style="margin-top:22px">
+          <div class="quoteblock__mark" aria-hidden="true">／</div>
+          <div>
+            <p style="font-family:var(--ff-tc);font-size:15px;line-height:2;letter-spacing:.02em">
+              「這本書你會想推薦給誰？」<br>
+              如果我們四個人講不出一個具體的名字，這本書就不會上架。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section class="section" style="background:var(--paper-2);border-block:1px solid var(--rule-soft)">
+  <div class="shell">
+    <div class="sechead">
+      <span class="sechead__no">Procedure</span>
+      <h2>五個步驟<em>five steps, one month</em></h2>
+      <span class="sechead__meta">每月循環</span>
+    </div>
+
+    <div class="steps">
+      <div class="step" data-reveal>
+        <span class="step__n">01</span>
+        <h3>閱讀：先讀完，再談</h3>
+        <p>四人分工，每人每月至少讀完六本候選書。沒讀完的不能投票，這是唯一沒有例外的規則。暢銷榜與出版社推薦會參考，但不佔特別權重。</p>
+        <p class="step__meta">TIME 前三週・每人 6 本</p>
+      </div>
+      <div class="step" data-reveal data-delay="50">
+        <span class="step__n">02</span>
+        <h3>會議：說出一個名字</h3>
+        <p>每月第一個週一，閉店後兩小時。每本書的推薦人必須說明「這本書要給誰」，並回答其他人的三個問題。無法回答的，直接淘汰。</p>
+        <p class="step__meta">TIME 2 小時・4 人</p>
+      </div>
+      <div class="step" data-reveal data-delay="100">
+        <span class="step__n">03</span>
+        <h3>試放：放在書架上兩天</h3>
+        <p>通過的書會先在對應書架放兩天，觀察封面在現場光線下是否看得清楚、書背字級是否可讀。很多書在網路照片好看，放在架上卻找不到。</p>
+        <p class="step__meta">TIME 2 天・實體測試</p>
+      </div>
+      <div class="step" data-reveal data-delay="150">
+        <span class="step__n">04</span>
+        <h3>寫卡：一句話的極限</h3>
+        <p>每本書附一張手寫卡，上限 40 字。不能寫「必讀」「神作」，要寫具體的場景、人物或一句話。這張卡是我們對讀者唯一的推銷。</p>
+        <p class="step__meta">LIMIT 40 字・手寫</p>
+      </div>
+      <div class="step" data-reveal data-delay="200">
+        <span class="step__n">05</span>
+        <h3>上架與退書</h3>
+        <p>上架同時，同分類中銷售最慢的一本會下架退書。退書率維持在 9% 左右，這是我們與通路談定的條件，也是書架不會被塞滿的原因。</p>
+        <p class="step__meta">CYCLE 每月・退書率 9%</p>
+      </div>
+      <div class="step" data-reveal data-delay="250">
+        <span class="step__n">＋</span>
+        <h3>例外：代訂與絕版書</h3>
+        <p>讀者指定但未上架的書，我們可以代訂，通常 3 到 7 個工作日到店。絕版書則協助尋找二手通路，不另收服務費，也不保證找得到。</p>
+        <p class="step__meta">ORDER 3 — 7 天・免服務費</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="sechead">
+      <span class="sechead__no">Reality</span>
+      <h2>我們拒絕過的書<em>what we turned down</em></h2>
+      <span class="sechead__meta">2025 — 2026</span>
+    </div>
+
+    <div class="grid g-3">
+      <article class="box" data-reveal>
+        <span class="mono">CASE 01</span>
+        <h3 style="font-family:var(--ff-tc);font-size:17px;font-weight:500;margin:8px 0 8px">連續 12 週榜首的那本</h3>
+        <p style="font-size:13px;line-height:1.95;color:var(--ink-2)">
+          我們讀完了，也承認它好看。但四個人講不出「要推薦給誰」——它已經不需要我們推薦了。
+          書架上的位置，留給還沒被看見的書。
+        </p>
+      </article>
+      <article class="box" data-reveal data-delay="60">
+        <span class="mono">CASE 02</span>
+        <h3 style="font-family:var(--ff-tc);font-size:17px;font-weight:500;margin:8px 0 8px">裝幀很美，但字太小</h3>
+        <p style="font-size:13px;line-height:1.95;color:var(--ink-2)">
+          一本設計獎入圍的詩集，內文字級只有 8pt。我們在店裡的燈下試讀了十分鐘，
+          眼睛會累。最後沒有上架，但把它推薦給了合作的獨立出版社。
+        </p>
+      </article>
+      <article class="box" data-reveal data-delay="120">
+        <span class="mono">CASE 03</span>
+        <h3 style="font-family:var(--ff-tc);font-size:17px;font-weight:500;margin:8px 0 8px">我們都喜歡，但不屬於任何書架</h3>
+        <p style="font-size:13px;line-height:1.95;color:var(--ink-2)">
+          一本介於自然書寫與哲學之間的書。放 C 區太硬，放 D 區太軟。
+          我們最後把它放在櫃檯旁的「本月選書」，只放三本。
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER: reading list ================= -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <b>頁間書店</b>
+        <span>Between Pages Books — Since 2016</span>
+        <p>台北民生社區的獨立書店。五座分類書架、每月一本選書、每兩週一場講座。</p>
+        <div class="shelflabel" style="margin-top:12px">3,240 books in shelf</div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Shelf</h4>
+        <ul>
+          <li><a href="services.html#literature">A-01 小說與詩</a></li>
+          <li><a href="services.html#society">B-02 社會與歷史</a></li>
+          <li><a href="services.html#nature">C-03 自然與科學</a></li>
+          <li><a href="services.html#living">D-04 生活與工藝</a></li>
+          <li><a href="services.html#children">E-05 童書與繪本</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Read</h4>
+        <ul>
+          <li><a href="service-detail.html">本月選書</a></li>
+          <li><a href="blog.html">閱讀筆記</a></li>
+          <li><a href="portfolio.html">活動紀錄</a></li>
+          <li><a href="reviews.html">讀者回饋</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <ul>
+          <li>台北市松山區新中街 12 巷 6 號</li>
+          <li><a href="tel:+886227660182">02 2766 0182</a></li>
+          <li><a href="mailto:hello@betweenpages.tw">hello@betweenpages.tw</a></li>
+          <li>週二 — 週日・週一公休</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> 頁間書店 Between Pages Books · 全職設計視角 T022</span>
+      <span>第 96 期書訊</span>
+      <span>Images via Unsplash — design mockup only</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂端">
+  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 12V2M2 7l5-5 5 5"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

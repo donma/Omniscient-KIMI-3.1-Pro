@@ -1,0 +1,162 @@
+<!--META
+title: 諮詢預約｜蒔光花事 Shiguang Floral・婚禮花藝諮詢
+desc: 預約蒔光花事的婚禮花藝諮詢：填寫婚期、場地、人數與預算，我們會在兩個工作日內回覆並安排 60 分鐘的面談或視訊。
+ogtitle: 諮詢預約｜蒔光花事
+ogimg: https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1600&q=80
+schema: <script type="application/ld+json">{"@context":"https://schema.org","@type":"ReserveAction","name":"婚禮花藝諮詢預約","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-016-flower-wedding/booking.html"}}</script>
+-->
+<section class="page-head">
+  <div class="page-head__flower" aria-hidden="true">✿</div>
+  <div class="shell">
+    <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>諮詢預約</span></nav>
+    <h1 class="disp" style="font-family:var(--ff-serif-tc);font-weight:300;font-size:clamp(30px,4.6vw,58px);letter-spacing:.16em;line-height:1.5">
+      先聊一小時，<br>再說要怎麼做。
+      <span class="script" style="display:block;margin-top:.2em;color:var(--lotus)">let's talk first</span>
+    </h1>
+    <p class="page-head__sub">
+      諮詢免費，約 60 分鐘，可以面談或視訊。我們會看你的場地照片、問幾個問題，
+      然後告訴你適合哪一種方案，以及大概的預算範圍。
+    </p>
+    <div class="page-head__meta">
+      <span>FREE <b style="color:var(--ink)">60 分鐘</b></span>
+      <span>RESPONSE <b style="color:var(--ink)">2 個工作日</b></span>
+      <span>MODE <b style="color:var(--ink)">面談 / 視訊</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <div class="form-page">
+
+      <div class="form-card" data-reveal>
+        <h2>告訴我們你的婚禮</h2>
+        <p class="small" style="margin-bottom:22px;color:var(--mute)">
+          欄位不多，但每一題都會影響我們的建議。不確定的部分可以先留白。
+        </p>
+
+        <form class="big-form" data-fake data-success="收到了。我們會在兩個工作日內回信，附上可預約的時段。">
+          <div class="row2">
+            <div class="field">
+              <label for="b1">你的名字 *</label>
+              <input id="b1" name="name" type="text" placeholder="王小明" required>
+            </div>
+            <div class="field">
+              <label for="b2">Email *</label>
+              <input id="b2" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="b3">手機</label>
+              <input id="b3" name="phone" type="tel" placeholder="0912 345 678">
+            </div>
+            <div class="field">
+              <label for="b4">婚期</label>
+              <input id="b4" name="date" type="date">
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="b5">場地</label>
+              <input id="b5" name="venue" type="text" placeholder="例：陽明山美軍宿舍群（未定也可）">
+            </div>
+            <div class="field">
+              <label for="b6">賓客人數</label>
+              <select id="b6" name="guests">
+                <option>10 — 30 人</option>
+                <option selected>30 — 60 人</option>
+                <option>60 — 120 人</option>
+                <option>120 — 200 人</option>
+                <option>200 人以上</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>想要的方案</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="plan" value="outdoor" checked><span>戶外證婚</span></label>
+              <label class="chip"><input type="radio" name="plan" value="chapel"><span>教堂儀式</span></label>
+              <label class="chip"><input type="radio" name="plan" value="dinner"><span>家宴</span></label>
+              <label class="chip"><input type="radio" name="plan" value="floral"><span>純花藝</span></label>
+              <label class="chip"><input type="radio" name="plan" value="unknown"><span>還不確定</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>預算範圍</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="budget" value="a"><span>3 — 5 萬</span></label>
+              <label class="chip"><input type="radio" name="budget" value="b" checked><span>5 — 8 萬</span></label>
+              <label class="chip"><input type="radio" name="budget" value="c"><span>8 — 12 萬</span></label>
+              <label class="chip"><input type="radio" name="budget" value="d"><span>12 萬以上</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>偏好的顏色（可複選）</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="color" value="white"><span>白色系</span></label>
+              <label class="chip"><input type="checkbox" name="color" value="pink"><span>粉 / 藕色</span></label>
+              <label class="chip"><input type="checkbox" name="color" value="green"><span>綠意為主</span></label>
+              <label class="chip"><input type="checkbox" name="color" value="warm"><span>秋色 / 大地</span></label>
+              <label class="chip"><input type="checkbox" name="color" value="any"><span>交給你們</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="b7">想說的話</label>
+            <textarea id="b7" name="note" rows="4" placeholder="場地照片連結、想避開的花、長輩的指定、或其他我們該知道的事。" style="font-family:var(--ff-sans);font-size:14px;padding:10px;border:1px solid var(--line);background:var(--paper);width:100%"></textarea>
+          </div>
+
+          <button class="btn btn--solid btn--wide" type="submit">送出諮詢預約</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。送出後我們會在兩個工作日內回信。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside class="side-note" data-reveal data-delay="80">
+        <div class="side-box">
+          <h3>諮詢流程</h3>
+          <ul class="check-list">
+            <li>送出表單，兩個工作日內收到回信</li>
+            <li>選一個時段，面談或視訊 60 分鐘</li>
+            <li>確認方向後，我們提供正式提案</li>
+            <li>提案可修改兩次，確認後簽約付訂</li>
+          </ul>
+        </div>
+
+        <div class="side-box">
+          <h3>諮詢時請準備</h3>
+          <ul class="check-list">
+            <li>場地的照片或連結（含空景）</li>
+            <li>婚期與儀式時間</li>
+            <li>賓客人數</li>
+            <li>你喜歡與不喜歡的參考圖</li>
+          </ul>
+        </div>
+
+        <div class="side-box" style="background:var(--ivory-2)">
+          <h3>需要更快？</h3>
+          <p class="small" style="line-height:2;color:var(--ink-3);margin-bottom:12px">
+            婚期在三個月內，或是有急件需求，請直接打電話，
+            我們會優先處理。
+          </p>
+          <a class="btn btn--sm btn--wide" href="tel:+886223456789">02 2345 6789</a>
+        </div>
+
+        <div class="side-box">
+          <h3>工作室</h3>
+          <p class="small" style="line-height:2;color:var(--ink-3)">
+            台北市大安區永康街 31 巷 8 號<br>
+            週二 — 週六 10:00 — 19:00<br>
+            週日、週一公休（婚禮日除外）
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

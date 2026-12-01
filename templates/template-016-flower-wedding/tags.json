@@ -1,0 +1,30 @@
+{
+  "id": "template-016",
+  "name": "Flower Wedding",
+  "industryCategory": "創意設計",
+  "industry": ["花藝工作室", "婚禮企劃", "婚顧公司", "捧花訂製", "活動佈置"],
+  "colors": ["淺色底", "米白", "藕粉", "墨綠點綴"],
+  "backgroundMode": "light",
+  "features": [
+    "瀑布流作品首屏",
+    "分案型作品牆（可篩選）",
+    "四種服務方案比較",
+    "單一方案深度頁",
+    "新人推薦（含負評）",
+    "諮詢預約表單",
+    "籌備流程六階段",
+    "當日時間表",
+    "花材四季專欄",
+    "FAQ accordion",
+    "地圖與交通",
+    "LocalBusiness Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Masonry / Portfolio 作品牆", "浪漫瀑布流", "細襯線排版", "手寫體點綴"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

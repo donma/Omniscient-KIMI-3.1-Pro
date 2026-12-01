@@ -1,0 +1,233 @@
+@charset "utf-8";
+/* ==========================================================================
+   T020 Pet Clinic · responsive.css
+   斷點：1240 / 1080 / 900 / 760 / 420
+   漢堡固定在最右側（.burger 在 .hdr 內最後）
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  :root{--shell:1060px}
+  .navpill a{padding:0 12px;font-size:.82rem}
+  .hdr__cta{padding:0 17px;font-size:.83rem}
+  .hdr__cta i{display:none}
+  .flow{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+  .flow__s h3{font-size:.9rem}
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  :root{--nav-h:72px;--pad:clamp(16px,4vw,30px)}
+
+  /* navpill 收進抽屜 */
+  .navpill{display:none}
+  .hdr__cta{display:none}
+  .burger{display:grid;margin-left:auto}
+
+  /* hero 仍兩欄，但比例調整 */
+  .hero__grid{grid-template-columns:1.06fr .94fr;gap:clamp(20px,3.6vw,38px)}
+  .hero__card{right:-1%;top:5%;padding:11px 13px;min-width:140px}
+  .hero__badge{right:3%}
+  .hero__sub{left:-3%;width:44%}
+
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .q-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .n-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+  .why{grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,32px)}
+  .why__tag{left:0}
+
+  .pagehead__grid{grid-template-columns:minmax(0,1fr) minmax(0,.66fr)}
+  .pagehead h1{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+
+  .hours{grid-template-columns:1fr}
+  .foot__grid{grid-template-columns:1.3fr .9fr .8fr;gap:24px}
+  .foot__emg{grid-column:1/-1;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .foot__emg b{margin-bottom:0}
+  .foot__emg span{margin-top:0}
+
+  .estrip__r{display:none}
+}
+
+/* ---------- 900 ---------- */
+@media (max-width:900px){
+  .hero{padding-top:clamp(20px,3vw,32px)}
+  .hero__grid{grid-template-columns:1fr;gap:clamp(24px,4.4vw,36px)}
+  .hero__h1{font-size:clamp(2rem,6vw,2.9rem)}
+  .hero__art{order:-1;padding-bottom:0;max-width:520px;margin:0 auto;width:100%}
+  .hero__main{aspect-ratio:4/3.4;border-radius:var(--r-lg)}
+  .hero__sub{display:none}
+  .hero__card{right:2%;top:auto;bottom:12px;left:auto}
+  .hero__badge{right:auto;left:2%;bottom:12px}
+  .hero__trust{flex-wrap:wrap;gap:16px 0}
+  .hero__trust > div{padding-right:18px;margin-right:18px}
+
+  .split,.split--art-left{grid-template-columns:1fr;gap:clamp(20px,3.4vw,30px)}
+  .split--art-left > *:first-child{order:-1}
+  .why{grid-template-columns:1fr}
+  .why__art figure{aspect-ratio:16/10}
+  .why__tag{position:static;margin-top:12px;max-width:none;display:inline-block}
+
+  .sec{padding:clamp(42px,6vw,64px) 0}
+  .head{align-items:flex-start}
+  .head__aside{width:100%}
+
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+
+  .ctaband__in{grid-template-columns:1fr;gap:22px}
+  .ctaband__btns{flex-direction:row}
+  .ctaband__btns .btn{width:auto;flex:1}
+
+  .pagehead__grid{grid-template-columns:1fr;gap:22px;align-items:start}
+  .pagehead__meta{grid-template-columns:1fr 1fr}
+  .pagehead__sub{font-size:.94rem}
+
+  .score{grid-template-columns:1fr;gap:18px}
+  .score__big{padding-right:0;padding-bottom:16px;border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:12px;text-align:left}
+  .score__big b{font-size:2.2rem}
+  .score__big span{margin-top:0}
+
+  .band img{aspect-ratio:16/9}
+  .band{border-radius:var(--r-lg)}
+
+  .foot__grid{grid-template-columns:1fr 1fr;gap:26px 20px}
+  .foot__brand{grid-column:1/-1}
+  .foot__brand p{max-width:none}
+  .foot__emg{grid-column:1/-1}
+
+  .rows__row{grid-template-columns:1fr;gap:5px}
+  .rows__row dt{font-size:.84rem;color:var(--muted-2);font-family:var(--ff-m);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+
+  .tbl th,.tbl td{padding:11px 15px}
+  .tbl{font-size:.84rem}
+  .tbl .n{font-size:.76rem}
+
+  .emergency-bar__t{font-size:.66rem}
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  :root{--pad:clamp(14px,4.4vw,24px);--nav-h:66px}
+  body{font-size:15px;line-height:1.82}
+
+  .brand__mark{width:38px;height:38px}
+  .brand__mark svg{width:19px;height:19px}
+  .brand__cn{font-size:.98rem}
+  .brand__en{font-size:.5rem;letter-spacing:.12em}
+  .burger{width:42px;height:42px}
+
+  .estrip__in{min-height:34px;gap:8px;font-size:.73rem}
+  .estrip__l b{font-size:.73rem}
+
+  .hero__h1{font-size:clamp(1.85rem,7.4vw,2.5rem)}
+  .hero__lede{font-size:.95rem;line-height:1.9;margin-top:18px}
+  .hero__cta{gap:9px;margin-top:22px}
+  .hero__cta .btn{flex:1;min-width:132px;padding:0 16px;font-size:.88rem}
+  .hero__trust{margin-top:26px;padding-top:18px;gap:12px 0}
+  .hero__trust > div{padding-right:14px;margin-right:14px}
+  .hero__trust b{font-size:1.1rem}
+  .hero__trust span{font-size:.68rem}
+  .hero__card{padding:10px 12px;min-width:0}
+  .hero__card b{font-size:.9rem}
+  .hero__card span{font-size:.65rem}
+  .hero__badge{padding:9px 12px}
+  .hero__badge b{font-size:1.06rem}
+
+  .svc-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .doc__b{padding:13px 13px 16px}
+  .doc__b h3{font-size:.94rem}
+  .doc__b p{font-size:.78rem;margin-top:7px}
+
+  .q-grid{grid-template-columns:1fr}
+  .n-grid{grid-template-columns:1fr}
+  .stats{gap:9px}
+  .stats > div{padding:13px 13px 12px}
+  .stats b{font-size:1.34rem}
+  .stats span{font-size:.69rem}
+
+  .flow{grid-template-columns:1fr;gap:20px}
+  .flow__s{padding-top:22px}
+  .flow__s h3{font-size:.98rem}
+
+  .form__row{grid-template-columns:1fr}
+  .opt{grid-template-columns:20px 1fr;padding:12px 13px}
+  .opt > .mono{grid-column:2;font-size:.66rem}
+
+  .faq__q{grid-template-columns:28px 1fr 30px;gap:10px;font-size:.95rem;padding:16px 0}
+  .faq__q i{width:30px;height:30px}
+  .faq__a > div{padding-left:38px;font-size:.87rem}
+
+  .pagehead{padding-top:22px}
+  .pagehead h1{font-size:clamp(1.62rem,6.4vw,2.1rem)}
+  .pagehead__sub{font-size:.9rem;margin-top:12px}
+  .crumbs{font-size:.62rem;margin-bottom:14px}
+  .pagehead__meta{gap:0}
+  .pagehead__meta span{font-size:.8rem}
+
+  .tbl-wrap{border-radius:var(--r-md);overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tbl{min-width:520px}
+  .tbl caption{padding:13px 15px 11px;font-size:.86rem}
+
+  .ctaband{padding:24px 20px;border-radius:var(--r-lg)}
+  .ctaband__btns{flex-direction:column}
+
+  .hours__card{padding:22px 20px;border-radius:var(--r-md)}
+  .hours__phone{font-size:1.4rem;padding-top:16px}
+  .hours__list{padding:18px 18px}
+
+  .foot__grid{grid-template-columns:1fr;gap:24px;padding-bottom:26px}
+  .foot__brand{grid-column:auto}
+  .foot__links{grid-template-columns:1fr 1fr;display:grid;gap:9px 16px}
+  .foot__base{font-size:.7rem;gap:8px}
+  .emergency-bar__t{gap:8px 16px}
+  .emergency-bar__sp{display:none}
+  .emergency-bar__tel{margin-left:auto}
+
+  .pull{font-size:.98rem;padding:18px}
+  .pull::before{font-size:2.6rem;top:-8px;left:10px}
+
+  .totop{width:42px;height:42px}
+  .scale-table{display:block;overflow-x:auto}
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{--pad:14px}
+  .brand__en{display:none}
+  .brand__cn{font-size:.94rem}
+
+  .hero__art{max-width:none}
+  .hero__main{aspect-ratio:4/4.2;border-radius:var(--r-md)}
+  .hero__card{bottom:auto;top:10px;right:8px;transform:scale(.92);transform-origin:top right}
+  .hero__badge{left:8px;bottom:10px;padding:8px 11px}
+  .hero__trust > div{padding-right:11px;margin-right:11px}
+  .hero__trust b{font-size:.98rem}
+
+  .team-grid{grid-template-columns:1fr}
+  .stats b{font-size:1.22rem}
+  .stats span{font-size:.65rem}
+
+  .hero__cta .btn{flex:1 1 100%}
+
+  .pagehead__meta{grid-template-columns:1fr}
+  .pagehead__meta > div:nth-child(odd){padding-right:0}
+
+  .foot__links{grid-template-columns:1fr}
+
+  .btn{min-height:48px;padding:0 20px;font-size:.9rem}
+  .btn--lg{min-height:52px;font-size:.94rem}
+  .btn--sm{min-height:38px;padding:0 15px;font-size:.78rem}
+
+  .h3{font-size:1.06rem}
+  .label{font-size:.64rem;letter-spacing:.14em}
+
+  .svc{padding:18px}
+  .svc__ico{width:42px;height:42px;margin-bottom:13px}
+
+  .emergency-bar__t{display:none}
+  .emergency-bar__l{font-size:.8rem}
+}

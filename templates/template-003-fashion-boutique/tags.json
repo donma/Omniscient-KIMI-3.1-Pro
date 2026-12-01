@@ -1,0 +1,29 @@
+{
+  "id": "template-003",
+  "name": "Fashion Boutique",
+  "industryCategory": "零售商品",
+  "industry": ["精品服飾", "選物店", "設計師品牌", "訂製服", "服飾零售"],
+  "colors": ["深色底", "黑白灰", "暖灰點綴", "低彩度", "高對比襯線"],
+  "backgroundMode": "dark",
+  "features": [
+    "置中 Logo 分割式導覽（左右各 3–4 連結）",
+    "左右分割編輯式 Lookbook 首屏",
+    "季節章節索引（CH.01–04，錯落高低排列）",
+    "Lookbook 橫向捲動影像帶",
+    "商品索引橫列（hover 位移 + 價格右對齊）",
+    "商品詳情頁尺寸／工序／布料三頁籤",
+    "Lookbook 作品牆分類篩選（全部／大衣／針織／日常／皮件／店內）",
+    "顧客評價含店家回覆與星等分佈圖",
+    "FAQ accordion（單開、12 題）",
+    "預約表單含品項 chip 複選與假送出",
+    "地圖示意區塊與三種交通方式說明",
+    "全站無購物車，價格為靜態文字"
+  ],
+  "layout": ["Lookbook Gallery 型", "編輯式左右分割", "髮絲線索引", "錯落章節卡"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

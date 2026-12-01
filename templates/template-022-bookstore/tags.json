@@ -1,0 +1,30 @@
+{
+  "id": "template-022",
+  "name": "Bookstore",
+  "industryCategory": "地方品牌",
+  "industry": ["獨立書店", "出版社", "閱讀空間", "地方刊物", "知識型品牌"],
+  "colors": ["淺色底", "暖棕紙感", "米白", "墨綠點綴"],
+  "backgroundMode": "light",
+  "features": [
+    "書架索引首屏（8 格分類）",
+    "常駐即時搜尋",
+    "選書分類與篩選 chips",
+    "本月選書大卡",
+    "書評長文頁",
+    "講座報名表單",
+    "讀者回饋",
+    "FAQ accordion",
+    "選書流程五步驟",
+    "閱讀筆記專欄",
+    "地圖區塊",
+    "BookStore Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Knowledge Hub 知識中心型", "書架索引", "紙感細線框", "長文閱讀節奏"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

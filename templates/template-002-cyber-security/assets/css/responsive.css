@@ -1,0 +1,211 @@
+/* ==========================================================================
+   T002 Cyber Security — responsive.css
+   Breakpoints only: 1240 / 1080 / 900 / 760 / 420
+   No colors redefined here; only structure, spacing, type scale.
+   ========================================================================== */
+
+/* ---------- ≤ 1240 : slightly tighter shell, 4-col team stays ---------- */
+@media (max-width:1240px){
+  .hero__grid{ gap:36px; }
+  .hero__stats{ gap:0; }
+  .nav__menu{ gap:14px; }
+  .nav__menu a{ font-size:12.5px; }
+  .metrics{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .metric:nth-child(2){ border-right:0; }
+  .metric:nth-child(1), .metric:nth-child(2){ border-bottom:1px solid var(--line); }
+  .footer__top{ grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr)); gap:26px; }
+}
+
+/* ---------- ≤ 1080 : two columns, sidebars collapse ---------- */
+@media (max-width:1080px){
+  :root{ --pad:clamp(18px,4vw,52px); }
+
+  .hero__grid{ grid-template-columns:1fr; gap:30px; }
+  .hero__desc{ max-width:64ch; }
+  .console{ max-width:620px; }
+
+  .split{ grid-template-columns:1fr; gap:26px; }
+  .split--rev .split__media{ order:0; }
+  .figure img{ aspect-ratio:16/9; }
+  .figure--tall img{ aspect-ratio:4/3; }
+
+  .cards{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .steps-flow{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:26px; }
+  .stepf:nth-child(1)::before, .stepf:nth-child(2)::before{ display:block; }
+  .stepf:nth-child(3)::before{ display:none; }
+
+  .posts{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .post-featured{ grid-template-columns:1fr; }
+  .post-featured__media{ min-height:240px; aspect-ratio:16/9; }
+
+  .with-side{ grid-template-columns:1fr; }
+  .side{ position:static; flex-direction:row; flex-wrap:wrap; }
+  .side-box{ flex:1 1 260px; }
+
+  .team{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .cta-band{ grid-template-columns:1fr; }
+  .cta-band__acts{ justify-content:flex-start; }
+
+  .footer__top{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+  .footer__brand{ grid-column:1 / -1; }
+
+  .case-grid{ grid-template-columns:1fr; }
+  .case{ grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); }
+
+  .arch__layer{ grid-template-columns:56px minmax(0,1fr); }
+  .arch__tag{ grid-column:2; justify-self:start; margin-top:6px; }
+}
+
+/* ---------- ≤ 900 : hamburger. Menu hides, burger shows ---------- */
+@media (max-width:900px){
+  :root{ --header-h:60px; }
+
+  .nav__menu, .nav__right{ display:none; }
+  .burger{ display:block; }
+  .nav{ justify-content:space-between; }
+
+  .utilbar__left .utilbar__mid{ display:none; }
+  .utilbar{ font-size:9.5px; letter-spacing:.08em; }
+  .utilbar__right{ gap:12px; }
+
+  .hero{ padding-top:calc(var(--util-h) + var(--header-h) + 34px); }
+
+  .sec-head{ grid-template-columns:1fr; gap:14px; }
+  .sec-head__sub{ text-align:left; max-width:62ch; }
+
+  .hero__stats{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .hero__stat b{ font-size:20px; }
+
+  .strip__in{ gap:14px; }
+  .strip__items{ gap:16px; }
+  .strip__items span{ font-size:11.5px; }
+
+  .tbl{ font-size:12.5px; }
+  .tbl th, .tbl td{ padding:11px 12px; }
+
+  .score{ grid-template-columns:1fr; gap:18px; }
+
+  .tline{ padding-left:56px; }
+  .tline__year{ width:56px; font-size:10px; }
+  .tline__item::before{ left:-31px; }
+  .tline::before{ left:25px; }
+}
+
+/* ---------- ≤ 760 : single column everywhere ---------- */
+@media (max-width:760px){
+  :root{ --pad:18px; }
+
+  body{ font-size:15px; }
+
+  .section{ padding-block:clamp(46px,9vw,64px); }
+  .section--tight{ padding-block:38px; }
+
+  .h1, .hero h1, .page-head h1{ font-size:clamp(29px,8.2vw,40px); line-height:1.14; }
+  .h2, .sec-head h2{ font-size:clamp(22px,6vw,30px); }
+  .lede{ font-size:14.5px; line-height:1.9; }
+
+  .hero__stats{ grid-template-columns:1fr 1fr; gap:14px 0; }
+  .hero__stat:nth-child(2){ border-right:0; }
+  .hero__stat:nth-child(3){ border-right:0; grid-column:1 / -1; padding-top:12px; border-top:1px solid var(--line); }
+
+  .console__body{ padding:12px; }
+  .console__kpi{ grid-template-columns:1fr 1fr; }
+  .console__kpi > div:last-child{ grid-column:1 / -1; border-top:1px solid var(--line); }
+  .feed__row{ grid-template-columns:40px 1fr; }
+  .feed__s{ grid-column:2; justify-self:start; }
+
+  .metrics{ grid-template-columns:1fr 1fr; }
+  .metric{ padding:16px; }
+  .metric__num{ font-size:26px; }
+
+  .cards, .grid-2, .grid-3, .grid-4{ grid-template-columns:1fr; }
+  .steps-flow{ grid-template-columns:1fr; gap:22px; }
+  .stepf{ padding-top:26px; }
+  .stepf::before{ display:none; }
+  .stepf::after{ top:0; }
+
+  .posts{ grid-template-columns:1fr; }
+  .post{ flex-direction:row; }
+  .post__media{ flex:0 0 38%; }
+  .post__media img{ height:100%; aspect-ratio:auto; }
+  .post__body{ flex:1; }
+
+  .team{ grid-template-columns:1fr 1fr; }
+
+  .case{ grid-template-columns:1fr; }
+  .case__media{ aspect-ratio:16/9; }
+
+  .footer__top{ grid-template-columns:1fr; gap:24px; }
+  .footer__col a{ padding:7px 0; }
+
+  .faq__a p{ padding-left:0; }
+  .faq__q{ grid-template-columns:auto 1fr 20px; gap:12px; padding:16px 0; }
+  .faq__q b{ font-size:14px; }
+
+  .field--2{ grid-template-columns:1fr; }
+  .check-grid{ grid-template-columns:1fr; }
+
+  .page-head__meta{ gap:18px 26px; }
+  .page-head__meta div{ font-size:9.5px; }
+  .page-head__meta b{ font-size:13px; }
+
+  .drawer nav a{ font-size:19px; padding:13px 0; }
+
+  .prose p{ font-size:15px; line-height:1.9; }
+  .prose blockquote{ font-size:15px; padding:14px 16px; }
+
+  .photo-band img{ height:210px; }
+
+  .score__big{ font-size:52px; }
+  .score__bars{ gap:6px; }
+
+  .cta-band{ padding:22px 18px; }
+  .cta-band__acts .btn{ flex:1 1 100%; }
+}
+
+/* ---------- ≤ 420 : smallest phones ---------- */
+@media (max-width:420px){
+  :root{ --pad:15px; }
+
+  body{ font-size:14.5px; line-height:1.75; }
+  .h1, .hero h1, .page-head h1{ font-size:26px; letter-spacing:-.01em; }
+  .h2, .sec-head h2{ font-size:21px; }
+  .hero h1 .line2{ font-size:.66em; }
+
+  .brand__name{ font-size:14px; letter-spacing:.14em; }
+  .brand__sub{ font-size:7.5px; letter-spacing:.16em; }
+  .brand__mark{ width:26px; height:26px; }
+
+  .utilbar__left .utilbar__status span{ display:none; }
+  .utilbar__right a:nth-child(2){ display:none; }
+
+  .hero__cta .btn{ width:100%; }
+  .hero__badges .chip{ font-size:9.5px; padding:4px 8px; }
+
+  .console__bar{ font-size:9px; letter-spacing:.08em; padding:9px 10px; }
+  .console__foot{ flex-direction:column; gap:6px; align-items:flex-start; font-size:8.5px; }
+
+  .metrics{ grid-template-columns:1fr; }
+  .metric{ border-right:0; border-bottom:1px solid var(--line); }
+  .metric:last-child{ border-bottom:0; }
+
+  .team{ grid-template-columns:1fr; }
+  .member img{ aspect-ratio:16/10; }
+
+  .post{ flex-direction:column; }
+  .post__media{ flex:none; }
+  .post__media img{ aspect-ratio:16/9; }
+
+  .drawer nav a{ font-size:17.5px; }
+  .drawer{ padding-inline:18px; }
+
+  .footer__legal{ font-size:9px; letter-spacing:.02em; }
+  .footer__legal nav{ gap:10px; }
+
+  .to-top{ right:12px; bottom:12px; width:40px; height:40px; }
+
+  .tline{ padding-left:46px; }
+  .tline__year{ width:46px; font-size:9px; letter-spacing:0; }
+  .tline__item::before{ left:-26px; }
+  .tline::before{ left:20px; }
+}

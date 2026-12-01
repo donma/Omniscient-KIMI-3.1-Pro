@@ -1,0 +1,30 @@
+{
+  "id": "template-019",
+  "name": "Home Decor",
+  "industryCategory": "空間生活",
+  "industry": ["空間生活", "家居選品", "室內軟裝", "家具零售", "空間顧問"],
+  "colors": ["淺色底", "暖白米色", "木質棕", "墨綠點綴", "黑墨文字"],
+  "backgroundMode": "light",
+  "features": [
+    "雜誌式編輯封面（左 2/3 大圖右 1/3 主題文）",
+    "本期目錄索引（含頁碼與引導線）",
+    "Home Tour 長篇圖文（含規格表與小圖組）",
+    "選物清單商品卡（材質、尺寸、價格）",
+    "商品橫列型錄（六分類 24 件）",
+    "空間案例分類篩選",
+    "文章分類篩選（含即時計數）",
+    "FAQ accordion",
+    "預約表單假送出（含 chip 多選）",
+    "搜尋面板展開收合",
+    "顧客回饋評分摘要與關鍵字條",
+    "編輯式頁尾索引（四欄目錄）",
+    "HomeGoodsStore Schema"
+  ],
+  "layout": ["Magazine 雜誌式首頁", "分割式 Header", "直角髮絲線編輯網格", "暖白木質色系"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

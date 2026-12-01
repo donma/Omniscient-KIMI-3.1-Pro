@@ -1,0 +1,29 @@
+{
+  "id": "template-011",
+  "name": "Music Festival",
+  "industryCategory": "活動組織",
+  "industry": ["音樂祭", "戶外演出", "演唱會", "大型活動", "品牌音樂活動"],
+  "colors": ["深色底", "黑紫", "霓虹綠", "螢光點綴"],
+  "backgroundMode": "dark",
+  "features": [
+    "即時倒數計時器",
+    "票根造型導覽",
+    "雙日陣容篩選",
+    "演出時間表",
+    "票種比較與剩餘數量",
+    "樂迷問卷回饋",
+    "FAQ accordion",
+    "交通接駁與合作旅館",
+    "現場報導專欄",
+    "購票表單假送出",
+    "Event Schema",
+    "圖片豐富"
+  ],
+  "layout": ["Event / Campaign 活動型", "倒數計時海報", "票根導覽", "高彩舞台感"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

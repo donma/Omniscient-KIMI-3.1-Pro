@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>銳界資安 VEILGRID｜零信任架構與 24/7 威脅監控，讓攻擊無所遁形</title>
+<meta name="description" content="銳界資安 VEILGRID 提供零信任架構導入、端點偵測回應與 24/7 SOC 威脅監控。以可驗證的數據指標與可視化戰情儀表板，協助台灣中大型企業在 42 毫秒內完成偵測、30 分鐘內完成隔離處置。">
+<link rel="canonical" href="https://example.com/templates/template-002-cyber-security/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="銳界資安 VEILGRID｜零信任架構與 24/7 威脅監控">
+<meta property="og:description" content="看得見的防線。以零信任架構、端點偵測與 24/7 SOC，把每一次攻擊轉成可追蹤的數據。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1600&q=80">
+<meta property="og:url" content="https://example.com/templates/template-002-cyber-security/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "銳界資安 VEILGRID",
+  "alternateName": "VEILGRID Security",
+  "url": "https://example.com/templates/template-002-cyber-security/",
+  "logo": "https://example.com/templates/template-002-cyber-security/assets/img/logo.png",
+  "description": "台灣資安服務公司，提供零信任架構、端點偵測回應（EDR）與 24/7 資安監控中心（SOC）服務。",
+  "foundingDate": "2014",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "信義路五段 7 號 18 樓",
+    "addressLocality": "台北市",
+    "addressRegion": "台北市",
+    "postalCode": "110",
+    "addressCountry": "TW"
+  },
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+886-2-7712-3456",
+    "contactType": "sales",
+    "areaServed": "TW",
+    "availableLanguage": ["zh-TW", "en"]
+  }],
+  "sameAs": ["https://www.linkedin.com/", "https://github.com/"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ============ Utility bar ============ -->
+<div class="utilbar">
+  <div class="shell utilbar__in">
+    <div class="utilbar__left">
+      <span class="utilbar__status"><i></i><span>全平台運作正常</span></span>
+      <span class="utilbar__sep"></span>
+      <span class="utilbar__mid">SOC 24/7 · 台北 · 新加坡 · 東京</span>
+    </div>
+    <div class="utilbar__right">
+      <a href="tel:+886277123456">+886 2 7712 3456</a>
+      <a href="contact.html">客戶支援入口</a>
+      <span class="utilbar__lang">繁中</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Header ============ -->
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="index.html" aria-label="銳界資安 首頁">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+          <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand__txt">
+        <span class="brand__name">VEILGRID</span>
+        <span class="brand__sub">銳界資安 · Security Ops</span>
+      </span>
+    </a>
+
+    <nav class="nav__menu" aria-label="主要選單">
+      <a href="index.html" class="is-active">首頁</a>
+      <a href="services.html">解決方案</a>
+      <a href="about.html">產品特色</a>
+      <a href="portfolio.html">成功案例</a>
+      <a href="blog.html">資源中心</a>
+      <a href="booking.html">預約 Demo</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="nav__login" href="contact.html">客戶登入</a>
+      <a class="nav__cta" href="booking.html">
+        預約 Demo
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" width="12" height="12"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<!-- ============ Drawer ============ -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <p class="drawer__head">Navigation · 銳界資安</p>
+  <nav aria-label="行動版選單">
+    <a href="index.html"><small>01</small>首頁</a>
+    <a href="services.html"><small>02</small>解決方案</a>
+    <a href="about.html"><small>03</small>產品特色</a>
+    <a href="portfolio.html"><small>04</small>成功案例</a>
+    <a href="blog.html"><small>05</small>資源中心</a>
+    <a href="booking.html"><small>06</small>預約 Demo</a>
+    <a href="contact.html"><small>07</small>聯絡我們</a>
+    <a href="service-detail.html"><small>08</small>零信任架構</a>
+    <a href="reviews.html"><small>09</small>客戶證言</a>
+    <a href="process.html"><small>10</small>導入流程</a>
+    <a href="faq.html"><small>11</small>常見問題</a>
+  </nav>
+  <div class="drawer__foot">
+    <a href="tel:+886277123456">+886 2 7712 3456</a>
+    <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+    <span>台北市信義區信義路五段 7 號 18 樓</span>
+    <span>24/7 事件通報：SOC 值班專線</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ Hero: split console ============ -->
+  <section class="hero" aria-label="首屏">
+    <div class="shell">
+      <div class="hero__grid">
+
+        <div class="hero__copy">
+          <div class="hero__badges">
+            <span class="chip"><i></i>ISO 27001 認證</span>
+            <span class="chip"><i></i>SOC 2 Type II</span>
+            <span class="chip"><i></i>政府共同供應契約</span>
+          </div>
+
+          <h1>
+            <span class="line1">看不見的攻擊，</span>
+            <em class="line1b">看得見的防線</em>
+            <span class="line2">Every packet accounted for.</span>
+          </h1>
+
+          <p class="lede hero__desc">
+            銳界資安把企業的每一個連線、每一台端點、每一次登入，都收斂到同一張戰情桌上。
+            不是再加一層設備，而是讓你的團隊第一次能「指著螢幕說出發生了什麼」。
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="booking.html">
+              預約 30 分鐘 Demo
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="service-detail.html">看零信任架構</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <b><span data-count="99.98" data-dec="2">99.98</span><span>%</span></b>
+              <small>惡意流量攔截率</small>
+            </div>
+            <div class="hero__stat">
+              <b><span data-count="42">42</span><span>ms</span></b>
+              <small>平均偵測延遲</small>
+            </div>
+            <div class="hero__stat">
+              <b><span data-count="2400">2400</span><span>+</span></b>
+              <small>保護中的端點</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature element: live threat console -->
+        <aside class="console" aria-label="即時威脅監控儀表板示意">
+          <div class="console__bar">
+            <span class="live"><i></i>LIVE</span>
+            <b>SOC-01 / 台北</b>
+            <span class="spacer"></span>
+            <span>09:41:22 CST</span>
+          </div>
+
+          <div class="console__body">
+            <div class="console__kpi">
+              <div>
+                <small>Blocked / 24h</small>
+                <b class="is-good">18,442</b>
+              </div>
+              <div>
+                <small>Open Incidents</small>
+                <b class="is-bad">3</b>
+              </div>
+              <div>
+                <small>Risk Score</small>
+                <b>12<span style="font-size:.55em;color:var(--text-3)">/100</span></b>
+              </div>
+            </div>
+
+            <div class="console__chart">
+              <div class="console__chart-head">
+                <span>THREAT VOLUME · 14D</span>
+                <em>▼ 31.4%</em>
+              </div>
+              <svg viewBox="0 0 440 128" role="img" aria-label="近十四日威脅流量與攔截量折線圖，攔截率維持高檔">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#43e3b4" stop-opacity=".28"/>
+                    <stop offset="100%" stop-color="#43e3b4" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="#17233a" stroke-width="1">
+                  <line x1="0" y1="20" x2="440" y2="20"/>
+                  <line x1="0" y1="52" x2="440" y2="52"/>
+                  <line x1="0" y1="84" x2="440" y2="84"/>
+                  <line x1="0" y1="116" x2="440" y2="116"/>
+                </g>
+                <path d="M0 96 L34 88 L68 74 L102 80 L136 58 L170 64 L204 44 L238 50 L272 34 L306 40 L340 26 L374 30 L408 18 L440 22 L440 116 L0 116 Z"
+                      fill="url(#areaGrad)"/>
+                <path d="M0 96 L34 88 L68 74 L102 80 L136 58 L170 64 L204 44 L238 50 L272 34 L306 40 L340 26 L374 30 L408 18 L440 22"
+                      fill="none" stroke="#43e3b4" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M0 40 L34 46 L68 38 L102 52 L136 44 L170 56 L204 48 L238 60 L272 52 L306 62 L340 56 L374 66 L408 60 L440 68"
+                      fill="none" stroke="#5c9dff" stroke-width="1.2" stroke-dasharray="3 4" opacity=".85"/>
+                <circle cx="440" cy="22" r="3" fill="#43e3b4"/>
+                <circle cx="440" cy="22" r="6.5" fill="none" stroke="#43e3b4" stroke-opacity=".35"/>
+                <g class="axis">
+                  <text x="0" y="126">D-14</text>
+                  <text x="190" y="126">D-7</text>
+                  <text x="398" y="126">TODAY</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="feed">
+              <div class="feed__row">
+                <span class="feed__t">09:38</span>
+                <span class="feed__n">異常登入 · <span>erp-gw-02</span> · 新加坡</span>
+                <span class="feed__s feed__s--block">BLOCKED</span>
+              </div>
+              <div class="feed__row">
+                <span class="feed__t">09:31</span>
+                <span class="feed__n">C2 連線嘗試 · <span>fin-ws-114</span></span>
+                <span class="feed__s feed__s--iso">ISOLATED</span>
+              </div>
+              <div class="feed__row">
+                <span class="feed__t">09:19</span>
+                <span class="feed__n">權限提升 · <span>k8s-prod</span> · 需人工覆核</span>
+                <span class="feed__s feed__s--watch">REVIEW</span>
+              </div>
+              <div class="feed__row">
+                <span class="feed__t">09:04</span>
+                <span class="feed__n">釣魚郵件 · <span>42 封</span> · 已回收</span>
+                <span class="feed__s feed__s--block">BLOCKED</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="console__foot">
+            <span class="legend">
+              <span><i style="background:#43e3b4"></i>攔截</span>
+              <span><i style="background:#5c9dff"></i>可疑</span>
+            </span>
+            <span>資料示意 · 延遲 1.8s</span>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Standards strip ============ -->
+  <section class="strip" aria-label="合規與認證">
+    <div class="shell strip__in">
+      <span class="strip__label">Compliance</span>
+      <div class="strip__items">
+        <span>ISO 27001</span>
+        <span>SOC 2 TYPE II</span>
+        <span>NIST CSF 2.0</span>
+        <span>GDPR</span>
+        <span>PCI DSS 4.0</span>
+        <span>TWGCB</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Threat metrics ============ -->
+  <section class="section section--tight" aria-labelledby="metrics-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">01 <i>/</i> THREAT LANDSCAPE</span>
+          <h2 id="metrics-title">上一季，我們替客戶擋下了什麼</h2>
+        </div>
+        <p class="sec-head__sub">
+          數字來自 2025 Q4 亞太區託管客戶的實際事件紀錄，已去識別化。
+          我們相信資安不是形容詞，而是可以被稽核的量測值。
+        </p>
+      </div>
+
+      <div class="metrics">
+        <div class="metric" data-reveal>
+          <div class="metric__num"><span data-count="1.84" data-dec="2">1.84</span><i>M</i></div>
+          <span class="metric__k">Events processed / day</span>
+          <p class="metric__d">每日平均處理的安全事件量，含端點、網路與雲端日誌。</p>
+          <svg class="metric__spark" viewBox="0 0 74 26" aria-hidden="true"><polyline points="0,20 12,17 24,19 36,12 48,14 60,7 74,9"/></svg>
+        </div>
+
+        <div class="metric" data-reveal data-delay="70">
+          <div class="metric__num"><span data-count="31" data-dec="0">31</span><i>min</i></div>
+          <span class="metric__k">Mean time to isolate</span>
+          <p class="metric__d">從告警成立到端點隔離的平均時間，較業界中位數快 4.2 倍。</p>
+          <svg class="metric__spark" viewBox="0 0 74 26" aria-hidden="true"><polyline points="0,6 12,9 24,8 36,14 48,13 60,19 74,20"/></svg>
+        </div>
+
+        <div class="metric" data-reveal data-delay="140">
+          <div class="metric__num"><span data-count="99.2" data-dec="1">99.2</span><i>%</i></div>
+          <span class="metric__k">True positive rate</span>
+          <p class="metric__d">告警成立後經客戶確認的真陽性比例，減少值班人員的告警疲勞。</p>
+          <svg class="metric__spark" viewBox="0 0 74 26" aria-hidden="true"><polyline points="0,18 12,15 24,16 36,11 48,10 60,8 74,6"/></svg>
+        </div>
+
+        <div class="metric" data-reveal data-delay="210">
+          <div class="metric__num"><span data-count="0" data-dec="0">0</span><i>breach</i></div>
+          <span class="metric__k">Confirmed breaches</span>
+          <p class="metric__d">2025 年度託管客戶中，資料外洩事件為零；此數字每季公佈。</p>
+          <svg class="metric__spark" viewBox="0 0 74 26" aria-hidden="true"><polyline points="0,22 12,22 24,22 36,22 48,22 60,22 74,22" opacity=".5"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Solutions ============ -->
+  <section class="section section--panel" aria-labelledby="solutions-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">02 <i>/</i> SOLUTIONS</span>
+          <h2 id="solutions-title">六個模組，一套縱深防禦</h2>
+        </div>
+        <p class="sec-head__sub">
+          可單獨導入，也可整組部署。所有模組共用同一份身分圖譜與事件時間軸，
+          避免你買了六套系統卻拼不出一個結論。
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-reveal>
+          <div class="card__no"><span>SOL-01</span><i>ZTNA</i></div>
+          <h3>零信任存取</h3>
+          <p>以裝置狀態、使用者身分與行為基線三重驗證取代傳統 VPN，讓內部服務不再暴露於網路邊界。</p>
+          <ul class="card__list">
+            <li>持續驗證 · 每次請求</li>
+            <li>微隔離 · 最小權限</li>
+            <li>支援混合雲與地端</li>
+          </ul>
+          <div class="card__foot"><span>導入 <b>4–6 週</b></span><span>›</span></div>
+        </article>
+
+        <article class="card" data-reveal data-delay="60">
+          <div class="card__no"><span>SOL-02</span><i>EDR / XDR</i></div>
+          <h3>端點偵測與回應</h3>
+          <p>在端點層記錄行為鏈，不只比對特徵碼。勒索軟體在加密檔案前的橫向移動，會被即時攔停。</p>
+          <ul class="card__list">
+            <li>行為鏈回溯 90 天</li>
+            <li>自動隔離 · 一鍵還原</li>
+            <li>Windows / macOS / Linux</li>
+          </ul>
+          <div class="card__foot"><span>覆蓋 <b>2,400+</b> 端點</span><span>›</span></div>
+        </article>
+
+        <article class="card" data-reveal data-delay="120">
+          <div class="card__no"><span>SOL-03</span><i>SOC 24/7</i></div>
+          <h3>託管監控中心</h3>
+          <p>三地備援的值班團隊，以 MITRE ATT&amp;CK 對齊的偵測規則持續調校，告警不再只是噪音。</p>
+          <ul class="card__list">
+            <li>15 分鐘內首次回應</li>
+            <li>每月偵測規則調校</li>
+            <li>事件報告附時間軸</li>
+          </ul>
+          <div class="card__foot"><span>真陽性 <b>99.2%</b></span><span>›</span></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__no"><span>SOL-04</span><i>CLOUD</i></div>
+          <h3>雲端態勢管理</h3>
+          <p>掃描 AWS、Azure、GCP 的設定漂移與過寬權限，把「公開的 S3 bucket」在變成新聞之前找出來。</p>
+          <ul class="card__list">
+            <li>IaC 掃描 · 上線前把關</li>
+            <li>權限圖譜可視化</li>
+            <li>CIS Benchmark 對照</li>
+          </ul>
+          <div class="card__foot"><span>規則 <b>1,200+</b> 條</span><span>›</span></div>
+        </article>
+
+        <article class="card" data-reveal data-delay="60">
+          <div class="card__no"><span>SOL-05</span><i>IR</i></div>
+          <h3>事件應變與鑑識</h3>
+          <p>事發後的 72 小時最關鍵。我們的鑑識團隊帶著流程與工具進場，先止血，再回答「怎麼進來的」。</p>
+          <ul class="card__list">
+            <li>4 小時到場（大台北）</li>
+            <li>數位證據保全鏈</li>
+            <li>主管機關通報協助</li>
+          </ul>
+          <div class="card__foot"><span>演練 <b>每年 2 次</b></span><span>›</span></div>
+        </article>
+
+        <article class="card" data-reveal data-delay="120">
+          <div class="card__no"><span>SOL-06</span><i>AWARE</i></div>
+          <h3>員工安全意識</h3>
+          <p>釣魚演練、短影音教材與季度風險報告。人是最難修的漏洞，也是最有效的感測器。</p>
+          <ul class="card__list">
+            <li>擬真釣魚 · 每月一波</li>
+            <li>5 分鐘微課程</li>
+            <li>部門風險排名</li>
+          </ul>
+          <div class="card__foot"><span>點擊率 <b>↓ 68%</b></span><span>›</span></div>
+        </article>
+      </div>
+
+      <div class="mt-l">
+        <a class="link-arrow" href="services.html">檢視完整解決方案與規格 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Architecture split ============ -->
+  <section class="section" aria-labelledby="arch-title">
+    <div class="shell">
+      <div class="split">
+        <div class="split__media" data-reveal>
+          <figure class="figure">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80"
+                 alt="資料中心機房內成排的伺服器機櫃與藍色指示燈" loading="lazy">
+            <figcaption><span>FIG. 01 — 託管節點</span><b>TPE / SIN / NRT</b></figcaption>
+          </figure>
+        </div>
+
+        <div data-reveal data-delay="80">
+          <span class="label">Architecture</span>
+          <h2 class="h2" id="arch-title" style="margin:14px 0 16px">四層防線，<br>從身分開始，到證據結束</h2>
+          <p class="lede" style="margin-bottom:22px">
+            多數企業的資安投資集中在第三層（網路），卻忽略第一層的身分。
+            銳界的架構把驗證往前移，讓攻擊者連門牌號碼都看不到。
+          </p>
+
+          <div class="arch">
+            <div class="arch__layer">
+              <span class="arch__id">L01</span>
+              <div>
+                <h4>身分與裝置</h4>
+                <p>每一次請求都重新驗證，不信任任何長期憑證。</p>
+              </div>
+              <span class="arch__tag">IDENTITY</span>
+            </div>
+            <div class="arch__layer">
+              <span class="arch__id">L02</span>
+              <div>
+                <h4>分段與微隔離</h4>
+                <p>以工作負載為單位切分網路，阻斷橫向移動路徑。</p>
+              </div>
+              <span class="arch__tag">SEGMENT</span>
+            </div>
+            <div class="arch__layer">
+              <span class="arch__id">L03</span>
+              <div>
+                <h4>偵測與回應</h4>
+                <p>端點行為、網路流量與雲端日誌匯流至同一時間軸。</p>
+              </div>
+              <span class="arch__tag">DETECT</span>
+            </div>
+            <div class="arch__layer">
+              <span class="arch__id">L04</span>
+              <div>
+                <h4>鑑識與治理</h4>
+                <p>事件結束後留下可稽核的證據鏈與改善建議。</p>
+              </div>
+              <span class="arch__tag">FORENSICS</span>
+            </div>
+          </div>
+
+          <div class="mt-m">
+            <a class="link-arrow" href="service-detail.html">零信任架構完整說明 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Signature block: detection timeline ============ -->
+  <section class="section section--panel" aria-labelledby="timeline-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">03 <i>/</i> SIGNATURE — DETECTION TIMELINE</span>
+          <h2 id="timeline-title">一次真實事件的 47 分鐘</h2>
+        </div>
+        <p class="sec-head__sub">
+          這是 2025 年 11 月某製造業客戶的實際處置紀錄（已去識別化）。
+          我們把時間軸攤開，是因為信任來自透明度。
+        </p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;gap:clamp(22px,3.4vw,48px)">
+        <div class="tline">
+          <div class="tline__item" data-reveal>
+            <span class="tline__year">T+00:00</span>
+            <h3>端點出現異常橫向連線</h3>
+            <p>財務部一台工作站於非上班時段嘗試連線至 17 個內部網段，行為模型判定偏離基線 4.8 個標準差。</p>
+          </div>
+          <div class="tline__item" data-reveal data-delay="70">
+            <span class="tline__year">T+00:04</span>
+            <h3>自動隔離，同時通知值班</h3>
+            <p>EDR 依預先核可的隔離劇本切斷該端點網路，僅保留管理通道。值班工程師手機收到推播。</p>
+          </div>
+          <div class="tline__item" data-reveal data-delay="140">
+            <span class="tline__year">T+00:19</span>
+            <h3>確認入侵來源為供應商帳號</h3>
+            <p>比對身分圖譜後發現，攻擊者使用的是三個月前離職的委外廠商帳號，權限未被回收。</p>
+          </div>
+          <div class="tline__item" data-reveal data-delay="210">
+            <span class="tline__year">T+00:31</span>
+            <h3>擴大清查 62 台同網段主機</h3>
+            <p>以相同 IOC 掃描同網段主機，發現另外兩台存在相同後門，同步隔離並保留記憶體映像。</p>
+          </div>
+          <div class="tline__item" data-reveal data-delay="280">
+            <span class="tline__year">T+00:47</span>
+            <h3>止血完成，進入根因分析</h3>
+            <p>所有受影響主機完成重建，服務於 47 分鐘後恢復。完整事件報告於隔日 10:00 交付。</p>
+          </div>
+        </div>
+
+        <div data-reveal data-delay="120">
+          <figure class="figure">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80"
+                 alt="資安團隊在監控螢幕前討論事件處理流程" loading="lazy">
+            <figcaption><span>FIG. 02 — SOC 值班室</span><b>INC-2025-1187</b></figcaption>
+          </figure>
+
+          <div class="metrics mt-m" style="grid-template-columns:1fr 1fr">
+            <div class="metric">
+              <div class="metric__num">47<i>min</i></div>
+              <span class="metric__k">Containment</span>
+              <p class="metric__d">從告警到完成隔離。</p>
+            </div>
+            <div class="metric" style="border-right:0">
+              <div class="metric__num">0<i>lost</i></div>
+              <span class="metric__k">Data exfiltrated</span>
+              <p class="metric__d">無資料被成功外傳。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Cases ============ -->
+  <section class="section" aria-labelledby="cases-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">04 <i>/</i> CASE FILES</span>
+          <h2 id="cases-title">四個產業，四種攻擊面</h2>
+        </div>
+        <p class="sec-head__sub">
+          我們不挑客戶的產業，只挑願意把資安當工程問題處理的團隊。
+        </p>
+      </div>
+
+      <div class="case-grid">
+        <article class="case" data-reveal>
+          <div class="case__media">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="整齊排列的網路線與交換器端口" loading="lazy">
+          </div>
+          <div class="case__body">
+            <div class="case__meta"><b>製造業</b><span>·</span><span>3,200 人</span></div>
+            <h3>產線 OT 與 IT 網段分離，勒索軟體止步於辦公室</h3>
+            <p>以微隔離重構 14 個廠區網路，將 IT 與 OT 流量納入同一監控平面，攻擊無法跨越產線邊界。</p>
+            <div class="case__res">
+              <span>攻擊攔阻<b>100<i>%</i></b></span>
+              <span>停機時間<b>0<i>hr</i></b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-reveal data-delay="70">
+          <div class="case__media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="螢幕上顯示多組數據圖表與趨勢曲線" loading="lazy">
+          </div>
+          <div class="case__body">
+            <div class="case__meta"><b>金融業</b><span>·</span><span>金控集團</span></div>
+            <h3>把 12 萬則日告警，收斂成每日 9 則可行動事件</h3>
+            <p>重新設計偵測規則與告警分級，讓資安團隊從「追著告警跑」轉為「按風險排序處理」。</p>
+            <div class="case__res">
+              <span>告警量<b>↓93<i>%</i></b></span>
+              <span>回應時間<b>4.2<i>×</i></b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-reveal>
+          <div class="case__media">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&q=80" alt="深色螢幕上的程式碼與終端機輸出" loading="lazy">
+          </div>
+          <div class="case__body">
+            <div class="case__meta"><b>SaaS 新創</b><span>·</span><span>Series B</span></div>
+            <h3>通過 SOC 2 Type II，並在三個月內簽下首家金融客戶</h3>
+            <p>從存取控制、日誌留存到事件應變手冊，建立可被稽核的流程，而不是臨時補文件。</p>
+            <div class="case__res">
+              <span>稽核缺失<b>0</b></span>
+              <span>導入期<b>11<i>週</i></b></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-reveal data-delay="70">
+          <div class="case__media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80" alt="綠色矩陣般的資料流畫面" loading="lazy">
+          </div>
+          <div class="case__body">
+            <div class="case__meta"><b>醫療體系</b><span>·</span><span>6 家院所</span></div>
+            <h3>在不能停機的環境裡，完成零信任改造</h3>
+            <p>以分階段灰度上線，先從掛號與影像系統開始，維持 24 小時門診服務不中斷。</p>
+            <div class="case__res">
+              <span>服務中斷<b>0<i>次</i></b></span>
+              <span>覆蓋率<b>98<i>%</i></b></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-l">
+        <a class="link-arrow" href="portfolio.html">看完整成功案例 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Reviews ============ -->
+  <section class="section section--panel" aria-labelledby="reviews-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">05 <i>/</i> TRUST</span>
+          <h2 id="reviews-title">客戶怎麼說</h2>
+        </div>
+        <p class="sec-head__sub">以下評論來自 2025 年度續約訪談，經客戶同意後節錄。</p>
+      </div>
+
+      <div class="score" data-reveal style="margin-bottom:clamp(18px,2.6vw,28px)">
+        <div class="score__big">4.8<small> / 5.0</small></div>
+        <div class="score__bars">
+          <div class="score__bar"><span>偵測準確</span><i><b style="width:97%"></b></i><span>4.9</span></div>
+          <div class="score__bar"><span>回應速度</span><i><b style="width:98%"></b></i><span>4.9</span></div>
+          <div class="score__bar"><span>報告可讀</span><i><b style="width:92%"></b></i><span>4.6</span></div>
+          <div class="score__bar"><span>導入溝通</span><i><b style="width:94%"></b></i><span>4.7</span></div>
+          <div class="score__bar"><span>整體價值</span><i><b style="width:96%"></b></i><span>4.8</span></div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="review" data-reveal>
+          <div class="review__top">
+            <img class="review__av" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="客戶陳志豪的個人照" loading="lazy">
+            <div class="review__who"><b>陳志豪</b><span>資訊部協理 · 精密機械</span></div>
+            <span class="review__stars">★★★★★</span>
+          </div>
+          <p>「第一次拿到不是 Excel 貼圖的事件報告。時間軸、影響範圍、根因、改善項，四頁講完。董事會聽得懂，這對我們來說比什麼功能都重要。」</p>
+          <span class="review__date">2025.11.18 · 續約第 3 年</span>
+        </article>
+
+        <article class="review" data-reveal data-delay="70">
+          <div class="review__top">
+            <img class="review__av" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="客戶林雅婷的個人照" loading="lazy">
+            <div class="review__who"><b>林雅婷</b><span>資安長 · 中型金控</span></div>
+            <span class="review__stars">★★★★★</span>
+          </div>
+          <p>「告警量掉到原來的 7%，我一開始還懷疑是不是漏偵測。後來抽查三個月，真陽性反而上升。這件事只有真的做過調校的團隊才做得到。」</p>
+          <span class="review__date">2025.09.02 · 續約第 2 年</span>
+        </article>
+
+        <article class="review" data-reveal data-delay="140">
+          <div class="review__top">
+            <img class="review__av" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="客戶黃柏睿的個人照" loading="lazy">
+            <div class="review__who"><b>黃柏睿</b><span>技術長 · B2B SaaS</span></div>
+            <span class="review__stars">★★★★☆</span>
+          </div>
+          <p>「工程師溝通起來沒有障礙，會直接跟我們的 SRE 講 Terraform 怎麼改。唯一小缺點是 Dashboard 自訂欄位還不夠自由，但他們迭代很快。」</p>
+          <span class="review__date">2025.08.21 · 導入 8 個月</span>
+        </article>
+      </div>
+
+      <div class="mt-l">
+        <a class="link-arrow" href="reviews.html">閱讀全部客戶證言 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Process ============ -->
+  <section class="section" aria-labelledby="process-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">06 <i>/</i> ONBOARDING</span>
+          <h2 id="process-title">從簽約到第一次演練，六週</h2>
+        </div>
+        <p class="sec-head__sub">每個階段都有明確產出物，你可以隨時知道我們做到哪裡。</p>
+      </div>
+
+      <div class="steps-flow">
+        <div class="stepf" data-reveal>
+          <span class="stepf__no">WEEK 01</span>
+          <h3>資產盤點</h3>
+          <p>與 IT、OT、雲端團隊共同列出受保護對象，標記關鍵業務流程與相依系統。</p>
+          <span class="stepf__out">→ 資產清冊 v1</span>
+        </div>
+        <div class="stepf" data-reveal data-delay="70">
+          <span class="stepf__no">WEEK 02–03</span>
+          <h3>基線量測</h3>
+          <p>在不改變設定的前提下，先觀察兩週的正常行為，建立可比較的基線。</p>
+          <span class="stepf__out">→ 行為基線報告</span>
+        </div>
+        <div class="stepf" data-reveal data-delay="140">
+          <span class="stepf__no">WEEK 04–05</span>
+          <h3>灰度部署</h3>
+          <p>從一個部門或一個廠區開始，確認不影響既有流程後再擴大。</p>
+          <span class="stepf__out">→ 覆蓋率 ≥ 95%</span>
+        </div>
+        <div class="stepf" data-reveal data-delay="210">
+          <span class="stepf__no">WEEK 06</span>
+          <h3>紅隊演練</h3>
+          <p>由獨立團隊模擬攻擊，驗證偵測規則與通報流程真的會啟動。</p>
+          <span class="stepf__out">→ 演練結案報告</span>
+        </div>
+      </div>
+
+      <div class="mt-l">
+        <a class="link-arrow" href="process.html">看完整導入流程與里程碑 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Blog ============ -->
+  <section class="section section--panel" aria-labelledby="blog-title">
+    <div class="shell">
+      <div class="sec-head">
+        <div>
+          <span class="sec-head__no">07 <i>/</i> INSIGHTS</span>
+          <h2 id="blog-title">資安觀點</h2>
+        </div>
+        <p class="sec-head__sub">由 SOC 值班工程師與顧問團隊撰寫，不談恐懼行銷，只談可執行的做法。</p>
+      </div>
+
+      <div class="posts">
+        <article class="post" data-reveal>
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" alt="主機板上發光的晶片與電路" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>技術</b><span>2025.12.08</span></div>
+            <h3>為什麼你的 EDR 買了卻沒在跑</h3>
+            <p>七成導入失敗不是產品問題，而是代理程式覆蓋率與例外清單的治理問題。</p>
+            <div class="post__foot"><span>8 分鐘</span><span>›</span></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="70">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80" alt="夜晚的地球與網路連線光點" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>趨勢</b><span>2025.11.26</span></div>
+            <h3>2026 年攻擊面預測：供應鏈與 AI 代理</h3>
+            <p>當企業開始讓 AI 代理呼叫內部 API，身分治理的邊界會往哪裡移動？</p>
+            <div class="post__foot"><span>11 分鐘</span><span>›</span></div>
+          </div>
+        </article>
+
+        <article class="post" data-reveal data-delay="140">
+          <div class="post__media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="筆電螢幕上的分析報表與圖表" loading="lazy">
+          </div>
+          <div class="post__body">
+            <div class="post-meta"><b>實務</b><span>2025.11.09</span></div>
+            <h3>給管理層的資安 KPI：五個真的能看的數字</h3>
+            <p>別再報「攔截了幾次攻擊」。這五個指標才對應到實際的風險下降。</p>
+            <div class="post__foot"><span>6 分鐘</span><span>›</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-l">
+        <a class="link-arrow" href="blog.html">前往資源中心 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA band ============ -->
+  <section class="section section--tight" aria-labelledby="cta-title">
+    <div class="shell">
+      <div class="cta-band" data-reveal>
+        <div>
+          <span class="label">Get Started</span>
+          <h2 id="cta-title" style="margin-top:12px">先用 30 分鐘，<br>看你現在的盲區在哪裡</h2>
+          <p class="lede" style="max-width:46ch">
+            Demo 不需要你準備環境。我們會用一個模擬的企業網路，示範一次完整的偵測到處置流程。
+          </p>
+        </div>
+        <div class="cta-band__acts">
+          <a class="btn btn--solid" href="booking.html">預約線上 Demo</a>
+          <a class="btn btn--ghost" href="blog.html">下載資安白皮書</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer: four-column dense legal ============ -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M16 2.5 27.5 7v9.2c0 6.2-4.6 11.4-11.5 13.3C9.1 27.6 4.5 22.4 4.5 16.2V7L16 2.5Z"/>
+              <path d="M10.5 15.8l3.6 3.7 7.2-7.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__txt">
+            <span class="brand__name">VEILGRID</span>
+            <span class="brand__sub">銳界資安 · Security Ops</span>
+          </span>
+        </a>
+        <p>台灣資安服務公司，2014 年成立。以零信任架構、端點偵測與 24/7 SOC，替中大型企業把攻擊轉換成可追蹤的數據。</p>
+        <div class="footer__badges">
+          <span>ISO 27001</span><span>SOC 2</span><span>NIST CSF</span>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Solutions</h4>
+        <a href="services.html">解決方案總覽</a>
+        <a href="service-detail.html">零信任架構</a>
+        <a href="services.html">端點偵測回應</a>
+        <a href="services.html">雲端態勢管理</a>
+        <a href="services.html">事件應變鑑識</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">關於銳界</a>
+        <a href="portfolio.html">成功案例</a>
+        <a href="reviews.html">客戶證言</a>
+        <a href="process.html">導入流程</a>
+        <a href="blog.html">資源中心</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+886277123456">+886 2 7712 3456</a>
+        <a href="mailto:soc@veilgrid.example">soc@veilgrid.example</a>
+        <p>台北市信義區信義路五段 7 號 18 樓</p>
+        <p style="margin-top:8px;color:var(--signal);font-family:var(--ff-mono);font-size:10.5px">24/7 事件通報專線</p>
+      </div>
+    </div>
+
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> VEILGRID Security Inc. 銳界資安股份有限公司</span>
+      <nav aria-label="法務連結">
+        <a href="faq.html">服務條款</a>
+        <a href="faq.html">隱私政策</a>
+        <a href="faq.html">責任揭露政策</a>
+        <a href="contact.html">資安事件通報</a>
+      </nav>
+      <span class="footer__status"><i></i>All systems operational</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="回到頂部">
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

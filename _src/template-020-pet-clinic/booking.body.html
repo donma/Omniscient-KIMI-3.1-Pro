@@ -1,0 +1,228 @@
+<!--META
+title: 預約看診｜毛日子動物醫院・線上選醫師與時段
+desc: 毛日子動物醫院線上預約：選門診類型、醫師、日期時段，填寫毛孩資料與症狀。送出後會收到簡訊確認，急診請直接來電。
+ogtitle: 預約看診｜毛日子動物醫院
+ogimg: https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1600&q=80
+schema: <script type="application/ld+json">{"@context":"https://schema.org","@type":"ReserveAction","name":"毛日子動物醫院 線上預約","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-020-pet-clinic/booking.html"}}</script>
+-->
+
+<section class="pagehead">
+  <div class="shell">
+    <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>預約看診</span></nav>
+    <div class="pagehead__grid">
+      <div>
+        <span class="label">Appointment</span>
+        <h1>預約一個<br>不趕時間的門診</h1>
+        <p class="pagehead__sub">
+          我們每個診次保留 30 分鐘，所以你不需要在候診區等兩個小時。
+          填完表單會收到簡訊，前一天還會再提醒一次。
+        </p>
+      </div>
+      <div class="pagehead__meta">
+        <div><b>Confirm</b><span>30 分鐘內簡訊</span></div>
+        <div><b>Lead time</b><span>最快隔日</span></div>
+        <div><b>Cancel</b><span>前 2 小時免費</span></div>
+        <div><b>Emergency</b><span>請直接來電</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <div class="split split--top" style="gap:clamp(24px,4vw,58px)">
+
+      <div data-reveal>
+        <form class="form" data-fake data-success="預約已送出。我們會在 30 分鐘內傳簡訊確認時段；如果該時段已滿，會提供前後兩個替代時間。">
+
+          <fieldset style="border:0;padding:0;margin:0">
+            <legend class="label" style="margin-bottom:12px">01 / 門診類型</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="radio" name="type" value="general" checked>
+                <span class="opt__txt"><b>一般門診</b><span>內科、皮膚、腸胃、健檢</span></span>
+                <span class="mono">600 起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="dental">
+                <span class="opt__txt"><b>牙科與口腔</b><span>洗牙、拔牙、口臭</span></span>
+                <span class="mono">4,500 起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="surgery">
+                <span class="opt__txt"><b>外科評估</b><span>結紮、腫瘤、骨科</span></span>
+                <span class="mono">8,000 起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="imaging">
+                <span class="opt__txt"><b>影像檢查</b><span>X 光、腹部或心臟超音波</span></span>
+                <span class="mono">1,200 起</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="type" value="unsure">
+                <span class="opt__txt"><b>還不確定</b><span>先讓醫師看，再決定</span></span>
+                <span class="mono">—</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row" style="margin-top:18px">
+            <div class="field">
+              <label for="b-name">飼主姓名 <b>*</b></label>
+              <input id="b-name" name="name" type="text" placeholder="陳小姐" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 <b>*</b></label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="b-pet">毛孩名字 <b>*</b></label>
+              <input id="b-pet" name="pet" type="text" placeholder="多多" required>
+            </div>
+            <div class="field">
+              <label for="b-species">種類 / 年齡</label>
+              <input id="b-species" name="species" type="text" placeholder="犬 · 臘腸 · 8 歲">
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="b-date">希望日期</label>
+              <input id="b-date" name="date" type="date">
+            </div>
+            <div class="field">
+              <label for="b-time">希望時段</label>
+              <select id="b-time" name="time">
+                <option>上午 09:00 — 12:00</option>
+                <option selected>下午 14:00 — 17:00</option>
+                <option>晚上 18:00 — 21:00</option>
+                <option>都可以，請安排</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-doctor">指定醫師</label>
+            <select id="b-doctor" name="doctor">
+              <option>不指定（由當日醫師看診）</option>
+              <option>陳以安 · 外科</option>
+              <option>林孟潔 · 內科</option>
+              <option>吳佳穎 · 貓科</option>
+              <option>許哲瑋 · 影像</option>
+              <option>黃郁婷 · 皮膚 / 牙科</option>
+            </select>
+            <small>指定醫師通常需多等 3 — 7 天。急診無法指定。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-why">這次主要是什麼問題？ <b>*</b></label>
+            <textarea id="b-why" name="why" rows="4" placeholder="例如：三天前開始嘔吐，一天兩次，精神還可以，有吃飯但吃得少。上次驅蟲是去年十月。" required></textarea>
+            <small>寫得越具體，我們越能預留足夠時間與設備。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-med">目前用藥 / 病史</label>
+            <textarea id="b-med" name="med" rows="3" placeholder="例如：有心雜音，正在吃心臟藥；對 penicillin 過敏。"></textarea>
+          </div>
+
+          <label class="form__legal">
+            <input type="checkbox" required>
+            <span>我理解此表單為預約「請求」，實際時段需經簡訊確認。若毛孩出現呼吸困難、抽搐、大量出血，我會直接來電而非等待回覆。</span>
+          </label>
+
+          <button class="btn btn--fill btn--lg btn--block" type="submit">送出預約請求</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:20px">
+
+        <div class="hours__card" style="padding:clamp(20px,2.4vw,28px)">
+          <span class="label">Emergency only</span>
+          <h3 style="font-size:clamp(1.15rem,1.9vw,1.42rem)">如果是這幾種情況，<br>不要填表單</h3>
+          <p style="margin-top:6px">張口呼吸、牙齦發白、持續抽搐、誤食、被車撞、難產。請直接打電話，我們會在電話裡教你怎麼做。</p>
+          <a class="hours__phone" href="tel:+886227095180" style="font-size:1.36rem">02 2709 5180 <span>24h</span></a>
+        </div>
+
+        <div>
+          <span class="label">What happens next</span>
+          <div class="rows" style="margin-top:10px">
+            <div class="rows__row" style="grid-template-columns:1fr;gap:4px">
+              <dt style="font-size:.86rem">01 · 30 分鐘內</dt>
+              <dd style="font-size:.83rem">簡訊確認時段與醫師。若已滿，提供前後兩個替代時間。</dd>
+            </div>
+            <div class="rows__row" style="grid-template-columns:1fr;gap:4px">
+              <dt style="font-size:.86rem">02 · 前一天</dt>
+              <dd style="font-size:.83rem">提醒簡訊，附上「看診前準備」清單與停車資訊。</dd>
+            </div>
+            <div class="rows__row" style="grid-template-columns:1fr;gap:4px">
+              <dt style="font-size:.86rem">03 · 當天</dt>
+              <dd style="font-size:.83rem">報到、秤重，醫師會在預約時間後 10 分鐘內開始問診。</dd>
+            </div>
+          </div>
+        </div>
+
+        <div class="figure ar-43">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=900&q=80" alt="米格魯犬伸出舌頭，正面看向鏡頭" loading="lazy">
+          <figcaption>第一次來，建議提早 10 分鐘填初診表</figcaption>
+        </div>
+
+        <div class="figure ar-43">
+          <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?w=900&q=80" alt="醫院走廊裡，幾位穿白袍的醫護正往診間走去" loading="lazy">
+          <figcaption>院內檢驗室 · 基本血檢 20 分鐘出結果</figcaption>
+        </div>
+
+        <div style="border:1px solid var(--line);border-radius:var(--r-md);padding:16px;background:var(--white)">
+          <span class="label">Bring with you</span>
+          <ul style="display:grid;gap:7px;margin-top:10px;font-size:.83rem;color:var(--muted)">
+            <li>· 最近的檢驗報告（紙本或手機照片）</li>
+            <li>· 目前所有用藥（含保健品）</li>
+            <li>· 牠平常吃的飼料照片</li>
+            <li>· 有用的話：嘔吐物或糞便的照片</li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="label">Direct</span>
+          <table class="tbl tbl--plain" style="margin-top:8px">
+            <tbody>
+              <tr><td>電話</td><td class="n"><a href="tel:+886227095180">02 2709 5180</a></td></tr>
+              <tr><td>Email</td><td class="n"><a href="mailto:hello@furrydays.tw">hello@furrydays.tw</a></td></tr>
+              <tr><td>地址</td><td class="n">復興南路二段 148 巷 6 號</td></tr>
+              <tr><td>門診</td><td class="n">一 — 五 09:00 — 21:30</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--sand">
+  <div class="shell">
+    <div class="head">
+      <div class="head__txt">
+        <span class="label head__k">Cancellation</span>
+        <h2 class="h2">改約與取消</h2>
+        <p class="head__p">我們把每個診次留給一個人，所以取消政策寫得比較明確。但特殊情況我們會通融。</p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap" data-reveal>
+      <table class="tbl">
+        <thead><tr><th scope="col">時間點</th><th scope="col">處理方式</th></tr></thead>
+        <tbody>
+          <tr><td>前 2 小時以上</td><td>免費改約或取消，簡訊回覆即可</td></tr>
+          <tr><td>前 2 小時內</td><td>仍可改約，但會記錄一次。三次未到會暫停線上預約權限</td></tr>
+          <tr><td>未到（No-show）</td><td>當次診察費 600 元仍會計入，需下次就診時結清</td></tr>
+          <tr><td>天災 / 突發</td><td>不計次。我們會主動聯絡改約</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

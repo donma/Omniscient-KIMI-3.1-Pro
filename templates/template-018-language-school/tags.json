@@ -1,0 +1,29 @@
+{
+  "id": "template-018",
+  "name": "Language School — Pricing-first 藍黃分級",
+  "industryCategory": "教育培訓",
+  "industry": ["語言學校", "英文補習班", "檢定補習", "多益課程", "雅思課程", "成人英語"],
+  "colors": ["明亮底", "品牌藍 #1d4ed8", "警示黃 #ffc514", "淺藍分層"],
+  "backgroundMode": "light",
+  "features": [
+    "首屏即三方案完整比較表（非形象大圖）",
+    "導覽列常駐 A1–C1 分級梯小工具",
+    "可互動的四題程度測驗（即時判定 A1–C1）",
+    "成績階梯視覺（ladder）貫穿全站標示程度",
+    "12 門課卡片含程度點、堂數與師資",
+    "本週課表表格含剩餘名額狀態",
+    "方案卡與課程卡分離（課程 × 方案兩層）",
+    "10 位學員成果含分類篩選與起始→結束分數",
+    "8 則評價含 3 星負評與四項分項評分",
+    "FAQ accordion（12 題分三組）",
+    "表單假送出與成功提示",
+    "Course + FAQPage + HowTo Schema"
+  ],
+  "layout": ["Pricing-first 資訊比較版", "比較表模組", "分級階梯視覺", "明亮高彩教育版型"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

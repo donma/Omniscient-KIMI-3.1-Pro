@@ -1,0 +1,141 @@
+/* ==========================================================================
+   T008 VELOCE Motors — responsive.css
+   Breakpoints: 1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- ≤ 1240 : tighten grid, mega to 3 cols ---------- */
+@media (max-width:1240px){
+  .mega__in{ grid-template-columns:1fr 1fr 1fr; }
+  .mega__promo{ display:none; }
+  .hero__grid{ grid-template-columns:minmax(0,1fr) minmax(300px,.62fr); }
+  .opt-grid{ grid-template-columns:repeat(2,1fr); }
+  .rev-grid{ grid-template-columns:repeat(2,1fr); }
+  .dealers{ grid-template-columns:repeat(2,1fr); }
+  .footer__locator{ grid-template-columns:repeat(3,1fr); }
+  .footer__locator > a:nth-child(4), .footer__locator > a:nth-child(5){ border-top:1px solid var(--line); }
+  .idx-head, .idx-row{ grid-template-columns:38px 76px minmax(130px,1.3fr) .9fr .7fr .7fr .8fr 30px; }
+  .idx-row__thumb{ width:76px; height:48px; }
+  .nums{ grid-template-columns:repeat(4,1fr); }
+}
+
+/* ---------- ≤ 1080 : 2 cols, sidebars collapse ---------- */
+@media (max-width:1080px){
+  :root{ --navh:66px; }
+  .nav-menu > li > a{ font-size:13px; }
+  .nav-phone{ display:none; }
+  .hero__grid{ grid-template-columns:1fr; gap:0; }
+  .spec-visual{ min-height:clamp(280px,52vw,430px); }
+  .hero__title h1{ text-transform:uppercase; }
+  .spec-sheet{ border-top:1px solid var(--line-2); margin-top:clamp(18px,3vw,30px); }
+  .spec-row dd{ font-size:clamp(24px,4.4vw,34px); }
+  .split{ grid-template-columns:1fr; gap:26px; }
+  .split__media img{ aspect-ratio:16/9; }
+  .split--rev .split__media{ order:-1; }
+  .opt-grid{ grid-template-columns:repeat(2,1fr); }
+  .book__in{ grid-template-columns:1fr; gap:34px; }
+  .book__side{ border-left:0; border-top:1px solid var(--line); padding-left:0; padding-top:26px; display:grid; grid-template-columns:repeat(2,1fr); gap:0 28px; }
+  .score-band{ grid-template-columns:1fr; gap:20px; }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+  .footer__top{ grid-template-columns:1fr 1fr; gap:26px 40px; }
+  .mini-spec{ grid-template-columns:repeat(2,1fr); }
+  .mini-spec > div:nth-child(2){ border-right:0; }
+  .mini-spec > div:nth-child(3), .mini-spec > div:nth-child(4){ border-top:1px solid var(--line); }
+}
+
+/* ---------- ≤ 900 : burger menu ---------- */
+@media (max-width:900px){
+  :root{ --navh:60px; --bar:34px; }
+  .util__r{ display:none; }
+  .nav-menu{ display:none; }
+  .nav-right{ gap:10px; }
+  .burger{ display:flex; margin-left:0; }
+  .nav-main .shell{ gap:12px; }
+  .brand__name{ font-size:14px; letter-spacing:.24em; }
+  .section{ padding-block:clamp(46px,7vw,72px); }
+  .section--tight{ padding-block:clamp(34px,5vw,56px); }
+  .h-xl{ font-size:clamp(32px,7.4vw,54px); }
+  .grid-3{ grid-template-columns:repeat(2,1fr); }
+  .rev-grid{ grid-template-columns:1fr; }
+  .opt-grid{ grid-template-columns:repeat(2,1fr); }
+  .dealers{ grid-template-columns:1fr; }
+  .rail-item{ grid-template-columns:44px 1fr; padding:12px 12px 13px; min-height:74px; }
+  .rail-item img{ width:44px; height:30px; }
+  .rail-item em{ display:none; }
+  .idx-head{ display:none; }
+  .idx-row{ grid-template-columns:34px 68px 1fr; grid-template-areas:"no thumb name" ". . cells"; gap:8px 12px; padding:13px 0; }
+  .idx-row:hover{ padding-left:0; }
+  .idx-row__no{ grid-area:no; }
+  .idx-row__thumb{ grid-area:thumb; width:68px; height:44px; }
+  .idx-row__name{ grid-area:name; font-size:15px; }
+  .idx-row__cell{ grid-area:cells; font-size:12px; }
+  .idx-row__cell:nth-of-type(3){ display:none; }
+  .idx-row__price{ display:none; }
+  .idx-row__go{ display:none; }
+  .step{ grid-template-columns:44px 1fr; }
+  .step__meta{ grid-column:2; text-align:left; }
+  .page-head h1{ max-width:26ch; }
+  .footer__locator{ grid-template-columns:repeat(2,1fr); }
+}
+
+/* ---------- ≤ 760 : single column ---------- */
+@media (max-width:760px){
+  body{ font-size:15px; }
+  :root{ --pad:16px; }
+  .h1{ font-size:clamp(25px,6.4vw,34px); }
+  .h2{ font-size:clamp(21px,5.2vw,28px); }
+  .grid-2, .grid-3, .grid-4, .opt-grid{ grid-template-columns:1fr; }
+  .rev-grid{ grid-template-columns:1fr; }
+  .nums{ grid-template-columns:repeat(2,1fr); }
+  .nums > div:nth-child(even){ border-left:1px solid var(--line); }
+  .nums > div:nth-child(n+3){ border-top:1px solid var(--line); }
+  .model-rail{ grid-template-columns:1fr 1fr; }
+  .rail-item:nth-child(2){ border-right:0; }
+  .rail-item:nth-child(3), .rail-item:nth-child(4){ border-top:1px solid var(--line); }
+  .rail-item:nth-child(4){ border-right:0; }
+  .spec-sheet__foot{ grid-template-columns:1fr; }
+  .form-grid{ grid-template-columns:1fr; }
+  .sec-head{ gap:12px 20px; grid-template-columns:1fr; }
+  .sec-head__no{ padding-bottom:4px; margin-top:0; margin-bottom:4px; }
+  .cmp{ min-width:620px; }
+  .cmp thead th.cmp__label{ width:118px; }
+  .cmp__model b{ font-size:13px; }
+  .cmp tbody th{ font-size:9.5px; letter-spacing:.1em; }
+  .cmp tbody td{ padding:12px 10px; font-size:13.5px; }
+  .split__media img{ aspect-ratio:4/3; }
+  .book__side{ grid-template-columns:1fr; }
+  .footer__top{ grid-template-columns:1fr; gap:24px; }
+  .footer__locator{ grid-template-columns:1fr 1fr; }
+  .footer__bottom{ font-size:9.5px; letter-spacing:.04em; gap:8px 18px; }
+  .faq__q{ font-size:14.5px; gap:12px; }
+  .faq__a p{ padding-left:0; padding-right:10px; }
+  .article p, .article ul li{ font-size:14.5px; }
+  .step{ grid-template-columns:38px 1fr; gap:10px 14px; }
+  .page-head{ padding-block:30px 26px; }
+  .page-head__meta{ gap:8px 18px; }
+  .drawer{ width:min(100vw,400px); }
+}
+
+/* ---------- ≤ 420 : compact ---------- */
+@media (max-width:420px){
+  :root{ --pad:14px; --navh:56px; }
+  .h-xl{ font-size:clamp(27px,8.6vw,34px); letter-spacing:-.02em; }
+  .h1{ font-size:clamp(22px,7vw,28px); }
+  .spec-visual__name b{ font-size:22px; }
+  .spec-row dd{ font-size:23px; }
+  .spec-row dt{ font-size:9.5px; letter-spacing:.12em; }
+  .mini-spec b{ font-size:14px; }
+  .idx-row{ grid-template-columns:28px 60px 1fr; }
+  .idx-row__thumb{ width:60px; height:40px; }
+  .btn{ padding:11px 18px; font-size:12.5px; }
+  .sec-head__no{ font-size:9.5px; }
+  .brand__name{ font-size:13px; letter-spacing:.18em; }
+  .brand__sub{ font-size:7.5px; letter-spacing:.14em; }
+  .rev{ padding:18px; }
+  .rev__q{ font-size:13.5px; }
+  .footer__locator{ grid-template-columns:1fr; }
+  .footer__locator > a{ padding:14px; }
+  .nums b{ font-size:26px; }
+  .opt-card__b b{ font-size:13.5px; }
+  .drawer nav a{ font-size:17px; }
+  .score-band__big{ font-size:46px; }
+}

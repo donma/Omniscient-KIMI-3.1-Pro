@@ -1,0 +1,213 @@
+<!--META
+title: 季節箱訂閱｜青禾市集 Ching Ho Market・選箱型、週期與配送
+desc: 訂閱青禾市集的季節箱：選箱型（小 / 標準 / 大）、配送日（週二 / 週五）、期間與可排除品項。含價格試算、配送說明與付款方式。
+ogtitle: 季節箱訂閱｜青禾市集
+ogimg: https://images.unsplash.com/photo-1595475038784-bbe439ff41e6?w=1600&q=80
+schema: <script type="application/ld+json">{"@context":"https://schema.org","@type":"SubscribeAction","name":"青禾市集季節箱訂閱","target":{"@type":"EntryPoint","urlTemplate":"https://example.com/templates/template-017-organic-grocery/booking.html"}}</script>
+-->
+
+<section class="phead">
+  <div class="shell">
+    <nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><span>季節箱訂閱</span></nav>
+    <h1 class="h-xl">選一個箱型，<br>每週三十分鐘送到</h1>
+    <p class="phead__sub">
+      第一次建議單週試訂。填完表單後我們會寄一封確認信，
+      信裡有本週預計的品項。不喜歡的話，下一週點連結停掉就好。
+    </p>
+    <div class="phead__meta">
+      <div><b>From</b><span>NT$ 880 / 週</span></div>
+      <div><b>Delivery</b><span>週二 / 週五</span></div>
+      <div><b>Area</b><span>台北市 · 新北六區</span></div>
+      <div><b>Commit</b><span>不綁約</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <div class="split" style="align-items:start;gap:clamp(26px,4.4vw,64px)">
+
+      <div data-reveal>
+        <form class="form" data-fake data-success="收到訂閱資料了。我們會在一個工作日內寄確認信，附上本週預計品項與付款方式。">
+
+          <fieldset>
+            <legend class="label" style="margin-bottom:12px">01 / 選箱型</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="radio" name="plan" value="small">
+                <span class="opt__txt"><b>小箱 · 1 — 2 人</b><span>7 — 9 樣，葉菜 3 把</span></span>
+                <span class="price">NT$ 880</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="plan" value="standard" checked>
+                <span class="opt__txt"><b>標準箱 · 3 — 4 人</b><span>10 — 12 樣，含蛋或豆製品</span></span>
+                <span class="price">NT$ 1,280</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="plan" value="large">
+                <span class="opt__txt"><b>大箱 · 5 人以上</b><span>14 — 16 樣，可要求分裝</span></span>
+                <span class="price">NT$ 1,880</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset style="margin-top:6px">
+            <legend class="label" style="margin-bottom:12px">02 / 配送頻率</legend>
+            <div class="opts">
+              <label class="opt">
+                <input type="radio" name="freq" value="weekly" checked>
+                <span class="opt__txt"><b>每週一次</b><span>最常見，葉菜一週量</span></span>
+                <span class="price">標準</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="freq" value="biweekly">
+                <span class="opt__txt"><b>隔週一次</b><span>小家庭或單身適合</span></span>
+                <span class="price">同價</span>
+              </label>
+              <label class="opt">
+                <input type="radio" name="freq" value="trial">
+                <span class="opt__txt"><b>單週試訂</b><span>只送一次，不續訂</span></span>
+                <span class="price">同價</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset style="margin-top:6px">
+            <legend class="label" style="margin-bottom:12px">03 / 配送日</legend>
+            <div class="chips" style="gap:10px">
+              <label class="opt" style="grid-template-columns:auto 1fr;flex:1 1 200px">
+                <input type="radio" name="day" value="tue" checked>
+                <span class="opt__txt"><b>週二</b><span>上午 9 — 12 或下午 2 — 6</span></span>
+              </label>
+              <label class="opt" style="grid-template-columns:auto 1fr;flex:1 1 200px">
+                <input type="radio" name="day" value="fri">
+                <span class="opt__txt"><b>週五</b><span>上午 9 — 12 或下午 2 — 6</span></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="b-name">姓名 <b>*</b></label>
+              <input id="b-name" name="name" type="text" placeholder="王小明" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">手機 <b>*</b></label>
+              <input id="b-phone" name="phone" type="tel" placeholder="0912 345 678" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-email">Email <b>*</b></label>
+            <input id="b-email" name="email" type="email" placeholder="you@example.com" required>
+            <small>確認信與每週配送通知會寄到這裡。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-addr">配送地址 <b>*</b></label>
+            <input id="b-addr" name="addr" type="text" placeholder="台北市大安區泰順街 40 巷 12 號 3 樓" required>
+            <small>只配送台北市全區與新北六區。其他地區請選門市自取。</small>
+          </div>
+
+          <div class="field">
+            <label for="b-note">不吃的東西（最多三樣）</label>
+            <input id="b-note" name="avoid" type="text" placeholder="例：香菜、苦瓜、茄子">
+          </div>
+
+          <div class="field">
+            <label for="b-msg">想先說的事</label>
+            <textarea id="b-msg" name="msg" rows="3" placeholder="例如：有電梯、管理室可代收、對花生過敏、想多一點水果。"></textarea>
+          </div>
+
+          <label style="display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.8;color:var(--ink-3)">
+            <input type="checkbox" required style="margin-top:5px;accent-color:var(--deep)">
+            <span>我已閱讀並同意配送與退換規則（見右側說明）。</span>
+          </label>
+
+          <button class="btn btn--fill btn--lg btn--block" type="submit">送出訂閱</button>
+          <p class="form-note">本表單為設計示意，不會實際傳送資料。</p>
+          <p class="form-ok" role="status"></p>
+        </form>
+      </div>
+
+      <aside data-reveal data-delay="80" style="display:grid;gap:14px">
+        <div class="crate">
+          <span class="label">Estimated</span>
+          <h3 class="h-md" style="margin:10px 0 4px">這週的箱</h3>
+          <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+            <span class="price" style="font-size:2rem;color:var(--tomato)" data-plan-price>1,280</span>
+            <span class="tiny" data-plan-per>／週</span>
+          </div>
+          <p class="muted" style="font-size:12.5px;margin-top:6px" data-plan-msg>10 — 12 樣，含蛋或豆製品</p>
+          <hr class="hr-d" style="margin:14px 0">
+          <table class="tbl tbl--plain" style="font-size:12.5px">
+            <tbody>
+              <tr><td>箱型</td><td class="n" data-plan-name>標準箱</td></tr>
+              <tr><td>配送</td><td class="n">台北市 · 免運</td></tr>
+              <tr><td>付款</td><td class="n">月結 · 每月 5 號</td></tr>
+              <tr><td>綁約</td><td class="n">無</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="crate">
+          <span class="label">Rules</span>
+          <div class="grid" style="gap:12px;margin-top:10px">
+            <div>
+              <h4 style="font-size:13.5px;font-weight:600;color:var(--ink)">配送</h4>
+              <p class="muted" style="font-size:12.5px;margin-top:3px">週二或週五，上午 9 — 12 或下午 2 — 6。前晚會傳簡訊告知大約時間。</p>
+            </div>
+            <div>
+              <h4 style="font-size:13.5px;font-weight:600;color:var(--ink)">退換</h4>
+              <p class="muted" style="font-size:12.5px;margin-top:3px">收到壞掉的菜，拍照給我們，下一趟補或退錢，不用寄回。</p>
+            </div>
+            <div>
+              <h4 style="font-size:13.5px;font-weight:600;color:var(--ink)">暫停</h4>
+              <p class="muted" style="font-size:12.5px;margin-top:3px">任何一週都能暫停，從通知信的連結操作，不用打電話。</p>
+            </div>
+            <div>
+              <h4 style="font-size:13.5px;font-weight:600;color:var(--ink)">包裝</h4>
+              <p class="muted" style="font-size:12.5px;margin-top:3px">可回收塑膠籃，下次送貨收回。需要紙袋加收 5 元。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="crate crate--deep">
+          <span class="label">No commitment</span>
+          <p style="font-size:13px;line-height:1.95;color:#cfdcc0;margin-top:10px">
+            我們沒有綁約、沒有違約金、沒有自動續約的陷阱。
+            你隨時可以停，我們不會打電話問你為什麼。
+          </p>
+          <a class="link" href="faq.html" style="margin-top:14px;color:#dfe7d2;border-color:rgba(223,231,210,.4)">看常見問題</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper2 sec--line">
+  <div class="shell">
+    <div class="head">
+      <span class="label">04 / What happens next</span>
+      <h2 class="h-lg">送出之後</h2>
+    </div>
+    <div class="grid g-3">
+      <div class="vcard" data-reveal>
+        <span class="label">Step 01</span>
+        <h3 class="h-sm">一個工作日內收到確認信</h3>
+        <p>信裡有本週預計品項、配送日、付款方式。如果我們覺得你的地址不在配送範圍，會直接告訴你。</p>
+      </div>
+      <div class="vcard" data-reveal data-delay="60">
+        <span class="label">Step 02</span>
+        <h3 class="h-sm">配送前一晚收到簡訊</h3>
+        <p>告知隔天大約幾點到。如果沒人在家，我們會放管理室或門口，並拍照通知你。</p>
+      </div>
+      <div class="vcard" data-reveal data-delay="120">
+        <span class="label">Step 03</span>
+        <h3 class="h-sm">開箱，然後告訴我們</h3>
+        <p>箱裡有一張手寫料理卡與一張回饋單。你可以不回，但如果回了，我們每一封都會看。</p>
+      </div>
+    </div>
+  </div>
+</section>

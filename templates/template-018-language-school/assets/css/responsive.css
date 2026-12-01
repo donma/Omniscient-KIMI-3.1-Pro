@@ -1,0 +1,132 @@
+/* ==========================================================================
+   T018 Language School — Responsive
+   1240 / 1080 / 900 / 760 / 420
+   ========================================================================== */
+
+/* ---------- 1240 ---------- */
+@media (max-width:1240px){
+  .nav{ gap:14px; }
+  .nav__menu{ gap:6px; }
+  .nav__menu a{ font-size:13px; }
+  .nav__test{ padding:7px 12px 7px 11px; }
+  .ptable__head,.prow,.ptable__foot{ grid-template-columns:minmax(124px,1.1fr) repeat(3,minmax(0,1fr)); }
+  .ptable__head > div,.prow > div,.ptable__foot > div{ padding-inline:13px; }
+  .footer__top{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .footer__brand{ grid-column:1 / -1; }
+}
+
+/* ---------- 1080 ---------- */
+@media (max-width:1080px){
+  .nav__test{ display:none; }
+  .hero__lead{ grid-template-columns:1fr; align-items:start; gap:16px; }
+  .hero__side{ border-left:0; border-top:2px solid var(--yellow); padding-left:0; padding-top:14px; }
+  .courses{ grid-template-columns:repeat(2,1fr); }
+  .teachers{ grid-template-columns:repeat(2,1fr); }
+  .trust{ grid-template-columns:repeat(2,1fr); }
+  .leveltest{ grid-template-columns:1fr; }
+  .leveltest__aside{ padding:clamp(16px,2vw,24px); }
+  .band__grid{ grid-template-columns:repeat(2,1fr); }
+  .split{ grid-template-columns:1fr; gap:clamp(18px,2.8vw,30px); }
+  .split--rev{ direction:ltr; }
+  .page-head__inner{ grid-template-columns:1fr; align-items:start; }
+  .page-head__side{ max-width:430px; }
+  .booking{ grid-template-columns:1fr; }
+  .contact-grid{ grid-template-columns:1fr; }
+  .feature-post{ grid-template-columns:1fr; }
+  .feature-post__body{ padding:0 clamp(15px,2.6vw,22px) clamp(16px,2.6vw,22px); }
+  .feature-post__img{ min-height:200px; max-height:270px; }
+  .team{ grid-template-columns:repeat(2,1fr); }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+  .review-summary{ grid-template-columns:repeat(2,1fr); }
+  .cta{ grid-template-columns:1fr; align-items:start; }
+  .campus{ grid-template-columns:repeat(2,1fr); }
+  .sched__row{ grid-template-columns:78px 76px minmax(0,1fr) 78px; }
+  .sched__seat{ display:none; }
+  .sched__head .sched__seat{ display:none; }
+}
+
+/* ---------- 900 : hamburger ---------- */
+@media (max-width:900px){
+  .nav__menu{ display:none; }
+  .burger{ display:block; }
+  .nav{ height:66px; grid-template-columns:auto 1fr auto; }
+  .brand__name{ font-size:17px; }
+  .ptable{ overflow-x:auto; }
+  .ptable > *{ min-width:660px; }
+  .courses{ grid-template-columns:1fr; }
+  .works{ grid-template-columns:1fr; }
+  .reviews{ grid-template-columns:1fr; }
+  .campus{ grid-template-columns:1fr; }
+  .post-row{ grid-template-columns:92px minmax(0,1fr); }
+  .post-row__side{ grid-column:2; text-align:left; }
+  .hero__below{ flex-direction:column; align-items:flex-start; gap:12px; }
+  .hero__below .ladder--lg{ width:100%; max-width:none; }
+}
+
+/* ---------- 760 ---------- */
+@media (max-width:760px){
+  body{ font-size:15px; }
+  :root{ --pad:18px; --r:13px; --r-lg:19px; }
+  .section{ padding-block:clamp(40px,7.4vw,60px); }
+  .sec-head{ flex-direction:column; align-items:flex-start; gap:11px; }
+  .grid-2,.grid-3,.grid-4{ grid-template-columns:1fr; }
+  .teachers{ grid-template-columns:1fr 1fr; }
+  .band__grid{ grid-template-columns:1fr 1fr; }
+  .step{ grid-template-columns:1fr; gap:6px; }
+  .step__no{ font-size:18px; }
+  .spec > div{ grid-template-columns:1fr; gap:2px; }
+  .spec dt{ margin-top:5px; }
+  .form .row2{ grid-template-columns:1fr; }
+  .footer__top{ grid-template-columns:1fr 1fr; gap:18px 14px; }
+  .footer__bottom{ flex-direction:column; gap:5px; }
+  .article p{ font-size:14.3px; line-height:1.95; }
+  .post-row p{ display:none; }
+  .review-summary{ grid-template-columns:1fr 1fr; }
+  .map{ aspect-ratio:4/3; }
+  .cta{ padding:21px 17px; }
+  .page-head h1{ font-size:clamp(26px,7.2vw,36px); }
+  .sched__row{ grid-template-columns:1fr; gap:4px; padding:12px 14px; }
+  .sched__head{ display:none; }
+  .sched__row > div{ display:inline; }
+  .sched__name small{ display:inline; margin-left:6px; }
+  .ladder--lg .ladder__step{ height:34px; }
+  .ladder--lg .ladder__step:nth-child(2){ height:40px; }
+  .ladder--lg .ladder__step:nth-child(3){ height:46px; }
+  .ladder--lg .ladder__step:nth-child(4){ height:52px; }
+  .ladder--lg .ladder__step:nth-child(5){ height:58px; }
+}
+
+/* ---------- 420 ---------- */
+@media (max-width:420px){
+  :root{ --pad:15px; }
+  .brand__sub{ display:none; }
+  .teachers{ grid-template-columns:1fr; }
+  .team{ grid-template-columns:1fr; }
+  .footer__top{ grid-template-columns:1fr; }
+  .footer__word{ font-size:clamp(28px,13vw,54px); }
+  .review-summary{ grid-template-columns:1fr; }
+  .post-row{ grid-template-columns:72px minmax(0,1fr); }
+  .to-top{ right:10px; bottom:10px; }
+  .btn{ padding:11px 16px; font-size:13px; }
+  .band__grid{ grid-template-columns:1fr; }
+  .quiz__opt{ padding:9px 12px; font-size:12.8px; }
+  .leveltest__main{ padding:16px 14px; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  [data-reveal]{ opacity:1; transform:none; }
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .site-header,.drawer,.burger,.to-top,.marquee{ display:none !important; }
+  body{ background:#fff; }
+  body::before{ display:none; }
+}
