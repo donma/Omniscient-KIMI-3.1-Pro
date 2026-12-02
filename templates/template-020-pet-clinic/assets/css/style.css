@@ -335,8 +335,8 @@ table{border-collapse:collapse;width:100%}
   isolation:isolate;
 }
 .hero__h1 em::after{
-  content:"";position:absolute;left:-.04em;right:-.04em;bottom:-.02em;height:.19em;
-  background:var(--peach);opacity:.34;border-radius:3px;z-index:-1;
+  content:"";position:absolute;left:-.05em;right:-.05em;bottom:.09em;height:.20em;
+  background:var(--peach);opacity:.32;border-radius:4px;z-index:-1;
 }
 .hero__lede{
   margin-top:22px;max-width:35em;

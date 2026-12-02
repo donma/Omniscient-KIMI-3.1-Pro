@@ -21,6 +21,10 @@
 /* ---------- ≤ 1080 : 2 cols, sidebars collapse ---------- */
 @media (max-width:1080px){
   :root{ --navh:66px; }
+  /* mega 面板改以 header 為定位基準，避免以窄 li 為基準造成水平溢出 */
+  .nav-menu > li.has-mega{ position:static; }
+  .mega{ left:0; right:0; top:100%; }
+  .mega__in{ padding:0 var(--pad); }
   .nav-menu > li > a{ font-size:13px; }
   .nav-phone{ display:none; }
   .hero__grid{ grid-template-columns:1fr; gap:0; }
